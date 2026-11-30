@@ -1,2 +1,745 @@
 # Pricing-page scan: { <tool id>: { hash, checked_at, changed_at } }. Written by the weekly scan.
-{}
+1password-pack:
+  hash: 851e0bb10ff8a0451702aa50f98c8ff987bb4a71507cad983f89eedbbbe93f68
+  checked_at: 2026-11-30
+  changed_at: null
+adobe-creative-cloud-student:
+  hash: 1397017fd6639fda26ff934209c4fba6acdbe14b4a08c7a326de93e004f26fcb
+  checked_at: 2026-11-30
+  changed_at: null
+algolia-docsearch:
+  hash: 17a8692c7d130faec8bcd52c157abec91476f28f6bec283ca1b5ca4ae35dd9d5
+  checked_at: 2026-11-30
+  changed_at: null
+alpha-vantage:
+  hash: 739497853447345d5f457c2e68536bfdb09f367aa6a7918d507b3df05ca8b7cd
+  checked_at: 2026-11-30
+  changed_at: null
+amazon-q-developer:
+  hash: 5bbf905d4d51f025b4bd6634c8c3460f1d21c688fe65e83fb3652de67ba9a748
+  checked_at: 2026-11-30
+  changed_at: null
+anthropic-api:
+  hash: 03573561ffa83525d913e5d0680a8e632be297bb473cfbfe6a51d741c665497c
+  checked_at: 2026-11-30
+  changed_at: null
+appwrite:
+  hash: 72e528e0f56e6662d3d8d77f983cc2bfb879ad1c08b0e79ba0e76fc21c95d3e9
+  checked_at: 2026-11-30
+  changed_at: null
+autodesk-education:
+  hash: 7f48b645889932e67acaa0c3a0ad3cb190bc06765f1970c3d30b317058b8e00c
+  checked_at: 2026-11-30
+  changed_at: null
+awesome-ph-edtech:
+  hash: fc999f42c05d54179414ae4539063a7c2084c1a49da2cde65fe72b3e9a15765b
+  checked_at: 2026-11-30
+  changed_at: null
+awesome-ph-student-life:
+  hash: 60545eec474a8bad951460876c87c6cf55e17268a185564bcfecbc4bd9c1cc48
+  checked_at: 2026-11-30
+  changed_at: null
+aws-activate:
+  hash: 9a33898020fbbf03bd91d9d48b68bf1d6ecf329735cc3e9f2b6e38c0ce6ecd81
+  checked_at: 2026-11-30
+  changed_at: null
+aws-educate:
+  hash: b48844dd7717cc3ae4c3470188eae889e92a2bf8546c568f6af9ae16aa617377
+  checked_at: 2026-11-30
+  changed_at: null
+axiom:
+  hash: 664c2392404b20f99a71cdb574592e3eb4301f0cc08d7d00988f2d75517ad21e
+  checked_at: 2026-11-30
+  changed_at: null
+azure-for-students-starter:
+  hash: 99727d64c98a39503ec50e1c067567d2b760931c02768e354888139dddf4ab18
+  checked_at: 2026-11-30
+  changed_at: null
+azure-students:
+  hash: 4b9ba8326b95c3b6cc9fc52747fbf1914dfd1605d829cb4f56959546a26e9bdf
+  checked_at: 2026-11-30
+  changed_at: null
+backblaze-b2:
+  hash: 927ff8e96d1a32b99e567a19d307185ee3f405f1a98a868ade3829bf9f80494d
+  checked_at: 2026-11-30
+  changed_at: null
+better-auth:
+  hash: 6928731743c52a43b840d0590567c3ca38cd5827519ad5712a20c383fb547c39
+  checked_at: 2026-11-30
+  changed_at: null
+better-stack:
+  hash: f68e85a534658ef57344d0164797f731d336a7e6da93b31774886b25d6610e15
+  checked_at: 2026-11-30
+  changed_at: null
+bitwarden:
+  hash: c5d50cbeb639455cf51150928ae86b9dcfb40c635aa039598869e78a07abc233
+  checked_at: 2026-11-30
+  changed_at: null
+boot-dev-pack:
+  hash: 676eb73e6d5ce5fcd27a0699a1769cb1bbf2b7d46a4594ab5aec8bad36cd72a4
+  checked_at: 2026-11-30
+  changed_at: null
+brevo:
+  hash: 972939d33b1729be694d9d68876638ed3202afe3e90aa268a5c720e8344266d4
+  checked_at: 2026-11-30
+  changed_at: null
+browserbase:
+  hash: fd094f10bed14f86ba32ad6b063ae7dc30647032185e8042501cad5add6a9243
+  checked_at: 2026-11-30
+  changed_at: null
+browserless:
+  hash: 2c3d0c2eb5df28d8ebbfd85a0e90df4146bd23725aad78261aa945a75cc3fa63
+  checked_at: 2026-11-30
+  changed_at: null
+cal-com:
+  hash: c160c0329b6a86f012dfef25e977f692d8d4cbadb967ab6bd59192d617507aa2
+  checked_at: 2026-11-30
+  changed_at: null
+cf-workers:
+  hash: 145a8770afa6799a325d5310cdf19a0b9cc2744744e5dd1dbed32f1665b3b683
+  checked_at: 2026-11-30
+  changed_at: null
+chroma:
+  hash: c1586d9295d07bcb582a2961ddc6f5c68176bc23872993324cb19f3bb2e462c2
+  checked_at: 2026-11-30
+  changed_at: null
+clerk:
+  hash: a6ae4d155f1bae96f31cc1f13ada79782147f8ee88cab0925a0a282b850fd2ad
+  checked_at: 2026-11-30
+  changed_at: null
+clickhouse-cloud:
+  hash: 92eae8d20e18edc2560f4ef56eb6b1cb95796bc05a9133a59d91b5c214791cf1
+  checked_at: 2026-11-30
+  changed_at: null
+cloudflare-turnstile:
+  hash: 469ce4a9f79a26a3b743d44b6ad71752a2c1658eac78d7cef6f6eece7702fca7
+  checked_at: 2026-11-30
+  changed_at: null
+cloudflare-workers-ai:
+  hash: ecb01b40eed496fe8eed9e7e913af05a0f6e6e66bf5a84d9e96fda6f61ad636f
+  checked_at: 2026-11-30
+  changed_at: null
+cloudinary:
+  hash: d98509838ed7ef961bfc320ad146b32f3863708b94e3343895f533a429c50a77
+  checked_at: 2026-11-30
+  changed_at: null
+codechum:
+  hash: 0add7e96ec00409922619577e9ba3f71d10b2bb2979d432ce1b788cd30c6b68a
+  checked_at: 2026-11-30
+  changed_at: null
+cohere:
+  hash: dcd35c43350786ce7aac081920f40053f6461bd7ce5a8e2efa88e23c00da7e86
+  checked_at: 2026-11-30
+  changed_at: null
+continue-dev:
+  hash: d9228c3d79a55cff812e33bcb27509831b7c06ba8ef8b091b4e31d377f723b7f
+  checked_at: 2026-11-30
+  changed_at: null
+convex:
+  hash: 3eb5989df997ddcb2c85d07a8ebb139cdeff36175640820638ba610436cd5e7b
+  checked_at: 2026-11-30
+  changed_at: null
+coolify:
+  hash: 45706e0f6572935433bf6466c0a01ec67f10e78863615ebfe2555230b62313b9
+  checked_at: 2026-11-30
+  changed_at: null
+crisp-chatwoot:
+  hash: 9508808e82d014f5126aec1f770c9fab5444ee176b5825d5c649e0b607281886
+  checked_at: 2026-11-30
+  changed_at: null
+cron-job-org:
+  hash: 1966e7015f894ea8c7cb26de97dc4a48dd042f82675b159deb9aacd6a0f6eaff
+  checked_at: 2026-11-30
+  changed_at: null
+crowdsec:
+  hash: 44f1d57105a7caee570b263c88947f2923efcd142a03af5835e21fed8aa8a945
+  checked_at: 2026-11-30
+  changed_at: null
+cursor:
+  hash: 83dbff72f402854d0c4ff2346851078e7b29820aac1ce3d13c6f45895e930a62
+  checked_at: 2026-11-30
+  changed_at: null
+d1:
+  hash: 8a72c4f93eda03bf4adc16c48c3f29395255a784e7e4687c4dc2ebae59335d20
+  checked_at: 2026-11-30
+  changed_at: null
+datadog-pack:
+  hash: 93d141af4f59ef40e060d12a588d9d9e9c834f317bd1860e930043eef887a767
+  checked_at: 2026-11-30
+  changed_at: null
+deno-deploy:
+  hash: 0839c8b1f1c55aca015b872770b149b8a3da0ff907173b53d93b172b23431df1
+  checked_at: 2026-11-30
+  changed_at: null
+digitalocean-pack:
+  hash: c59d4b293c8ecaafa150bb3417e6583f72173e64a9db5287a82431ed303d594d
+  checked_at: 2026-11-30
+  changed_at: null
+doppler:
+  hash: 4fcb25cc04d6df786b3e5eac88015cf524a2c572bf74c590ddd2d39289641f3f
+  checked_at: 2026-11-30
+  changed_at: null
+dub-co:
+  hash: b570817e3e6f96f20634247e2bf7a0e81945d0d520fe66145113d2a6c2114292
+  checked_at: 2026-11-30
+  changed_at: null
+duckdb:
+  hash: 3b7b7fa569ee6a24baa5409b6d30dbb8cf27e10825fa7fa8c1fb2692c2708aee
+  checked_at: 2026-11-30
+  changed_at: null
+educative-pack:
+  hash: 92ca5b7192253af7a39df92dd1ccd6e107ae93c0bd9d53a42abf317ac41b3d3c
+  checked_at: 2026-11-30
+  changed_at: null
+elbi-gradesim:
+  hash: 0b0c11357778d2cfc88c6dd4140c68a9a5804a690218c7450dddb1151c21b46d
+  checked_at: 2026-11-30
+  changed_at: null
+elevenlabs:
+  hash: bf230faecdd46f9351677fbae138a11fb3974588b540ed40ccc585ca9426db08
+  checked_at: 2026-11-30
+  changed_at: null
+exa:
+  hash: d5475b7ad3e0bc6072f25fd7695ede41a738579d9a25c1757641149d14c75017
+  checked_at: 2026-11-30
+  changed_at: null
+exchangerate-api:
+  hash: 2f80ba8b5700268eded3317eeaebb8d6f73aaf166c920a31a0e2d1eebc3a324c
+  checked_at: 2026-11-30
+  changed_at: null
+figma-starter:
+  hash: f48a0854b6225ee830f54479f3487388b35df473d7e2c119143ca91800044d86
+  checked_at: 2026-11-30
+  changed_at: null
+fireworks-ai:
+  hash: bef96a5fe7153a10f834f1ed5ba51a7b6392016cde13319a277175e7c3662da0
+  checked_at: 2026-11-30
+  changed_at: null
+flowise:
+  hash: 6d7990f410d04590bed54f188d74ed46afdc71bba2b89bdbf161054733038cb4
+  checked_at: 2026-11-30
+  changed_at: null
+fly-io:
+  hash: 2e1151a559ffd6ac4a00db97f3fc3c1484587f81bed0bdbaf94d8a3f334adbc7
+  checked_at: 2026-11-30
+  changed_at: null
+formspree:
+  hash: 874905365ba9cbc9bed16c80db23df14b8ec68609200e459a0f462591b1dc553
+  checked_at: 2026-11-30
+  changed_at: null
+forward-email:
+  hash: f1715d34e57e804d7b39b90ed15c7f5dec27f0175b395eb2ab894c43df42a5e8
+  checked_at: 2026-11-30
+  changed_at: null
+frankfurter:
+  hash: ca4aac9501188b2224285d96a892aeac0e28341d9dff2c47518e3e6ba4581e83
+  checked_at: 2026-11-30
+  changed_at: null
+frontend-masters-pack:
+  hash: 2b270ae03806c1841e5438b789fbde73c9e6c4126c7f2121e91779cd97cf1a7e
+  checked_at: 2026-11-30
+  changed_at: null
+github-codespaces:
+  hash: 81e1a2bea18bd67ba8986a86353e65ec9ef9eb961bfcc45bf6096c3fac45e191
+  checked_at: 2026-11-30
+  changed_at: null
+github-copilot-free:
+  hash: 00d839be0d6272e97867198714d63963afcc25a5c35671d5d40329403997b173
+  checked_at: 2026-11-30
+  changed_at: null
+github-copilot-student:
+  hash: 7ee3adead34544897cbb135d8df1b3264a9542b1576a7e59b18571bbc7a636bc
+  checked_at: 2026-11-30
+  changed_at: null
+github-pro-education:
+  hash: 01ebfcdc8cde1a6f5435263d026c921c707236986188cedf47a5cf43515b2ae9
+  checked_at: 2026-11-30
+  changed_at: null
+github-student-pack:
+  hash: 74b0b9244e31c27931ebd77a76308a306ab76d66a81993c8ed58b9d175e783d4
+  checked_at: 2026-11-30
+  changed_at: null
+gitleaks:
+  hash: 5a15be560331a5b9aad0388640bf5ae82dc099e19e8212c3fd209b96519f16d5
+  checked_at: 2026-11-30
+  changed_at: null
+gnews:
+  hash: e3f6eb1d9c4765bb5417c90384ca9a1bf185f038b168d6128a731d09ae4f76e8
+  checked_at: 2026-11-30
+  changed_at: null
+godot:
+  hash: f442067b0259d1bc05d5257571216524825824c0cf75ab25b3678b9132e1fce2
+  checked_at: 2026-11-30
+  changed_at: null
+google-for-startups-cloud:
+  hash: a68e4190a6a59834d50b3d1a996e85ee683faae60e8e01ba633a470dc411661d
+  checked_at: 2026-11-30
+  changed_at: null
+groq:
+  hash: 9ace7b217e1fdce5099da97a1a089f9761c5b6d0d9405c8f7841ce619e3975b7
+  checked_at: 2026-11-30
+  changed_at: null
+hacker-news:
+  hash: 934da15f2780bcdf61fc120b08bd3f3150238cbbe4a1ae3d1a570b632858d7a7
+  checked_at: 2026-11-30
+  changed_at: null
+have-i-been-pwned-api:
+  hash: fa8794773c3261e7f8e105018ecced2fa07db20d93ab1ed380457abdc4e432a0
+  checked_at: 2026-11-30
+  changed_at: null
+helicone:
+  hash: 83d16578e652d6599ba8e340a67b88c079cfbff902546884474c0c6f2c299e16
+  checked_at: 2026-11-30
+  changed_at: null
+heroku-pack:
+  hash: e01422011730a87bd50b55364087da585cf0ceb7b99fa292a6336859afca9bf0
+  checked_at: 2026-11-30
+  changed_at: null
+hookdeck:
+  hash: 723f724b659b416654c348932e8fe44bc44a9f4ca30158d291e46c8b038674a6
+  checked_at: 2026-11-30
+  changed_at: null
+htmx-go-python-ssr:
+  hash: e40d373a06c8501b7054784feca0e7b868c92c84985097a30573f7b907daa3b0
+  checked_at: 2026-11-30
+  changed_at: null
+hugging-face-inference:
+  hash: 09ba854c3cb8b9eb81ff7c5b79a102c05b29daf348fc86085b5c1476063e2965
+  checked_at: 2026-11-30
+  changed_at: null
+hugging-face-spaces:
+  hash: 3914b8d4ccc257846ac46f3249c6404976eb1ed46e4ca87f5212ae893fbee89f
+  checked_at: 2026-11-30
+  changed_at: null
+infisical:
+  hash: 2ceefe5df9e5a49c58dd19054e72795886f40169cd99de168180314d27e523fb
+  checked_at: 2026-11-30
+  changed_at: null
+inngest:
+  hash: efd9c91769651b3a94cd1ee5b8d3e5a4edee1501d90ce60c13ebbba0e1f234e6
+  checked_at: 2026-11-30
+  changed_at: null
+intercom:
+  hash: 9105343da4a1d2b7b83f318fd5aca1a3470e6c17f9fef20b23c34e2bc5554d57
+  checked_at: 2026-11-30
+  changed_at: null
+ip-api:
+  hash: 764ec9a636c451b2393173e8e88301545b0fb863d02d80a711e9f4b4f1dac7bb
+  checked_at: 2026-11-30
+  changed_at: null
+ipinfo-io:
+  hash: 8744c94c238aa70ed0cec04c88e53776d31a73801aac2cba23ff73ecd6f148a1
+  checked_at: 2026-11-30
+  changed_at: null
+jetbrains-edu:
+  hash: 4b1c9f3caffd06ef38bdd1e6751d48aa303dc523b19db76ad2fde18c09f018f1
+  checked_at: 2026-11-30
+  changed_at: null
+kinde:
+  hash: f255176703ad8bc36d460ae2fac564a6468cbab1c0205dd06c6d155cea272c5b
+  checked_at: 2026-11-30
+  changed_at: null
+kiro:
+  hash: f4768be8db7d1006784aaa2d3041f867837e1e588c61ebac340849b427d9baa0
+  checked_at: 2026-11-30
+  changed_at: null
+koyeb:
+  hash: 8e5c155d5a2d88d9f967ce6d1019e5fb91d59c72a6c4bf3936e7fac909105d8f
+  checked_at: 2026-11-30
+  changed_at: null
+langfuse:
+  hash: 96b6de22110126254ad26146c6b821ac816a5970f1c1ad98ef0727001a3ade78
+  checked_at: 2026-11-30
+  changed_at: null
+langsmith:
+  hash: f59b35a53ee1aecc9d3273d6267913bd43e7d2f8ed6b98ca14118b7ab3bc97a3
+  checked_at: 2026-11-30
+  changed_at: null
+lets-encrypt:
+  hash: 55eac14877395274eb7cf47e2728bc9a8ee07137f0c3e1b0826c922990787e63
+  checked_at: 2026-11-30
+  changed_at: null
+linear:
+  hash: c4aafe5c89335a92afd06f39c12a55b0be7b5e4781d5738b3642494e1fe3630c
+  checked_at: 2026-11-30
+  changed_at: null
+livekit-cloud:
+  hash: b44899212ad775a7e24464bda7d75d77027fcc0f2ffc361142ac10c92d4b6527
+  checked_at: 2026-11-30
+  changed_at: null
+llama-cpp:
+  hash: 57cc7366b0949fdd517c69f9af30ba951b011f5b1d740b45d0d1834bd541c106
+  checked_at: 2026-11-30
+  changed_at: null
+llamaindex:
+  hash: a321092eea9a3dc6788e6081598b2e9dc6b3c13324f64204f3a7dab0c985868a
+  checked_at: 2026-11-30
+  changed_at: null
+lm-studio:
+  hash: 826cdc2c6c2b9704a54b97b021b7d4ce71c55fb760b67dc376408139594102dc
+  checked_at: 2026-11-30
+  changed_at: null
+localstack-pack:
+  hash: 5a844ab9fc2f4a0c7227232386d111630c7ea1802c89ddaa86318c9526dfbf80
+  checked_at: 2026-11-30
+  changed_at: null
+loom-screen-studio-lite-paths:
+  hash: 5a8eb5b9a680e7a1e0fd816b5721fbbfc088f85b30a4d589c91223d81f33e0c5
+  checked_at: 2026-11-30
+  changed_at: null
+loops:
+  hash: c98062e2b0689b7c4b9ed429b22004a3a242ecfd45f3b4ae648a08d8dc2057c8
+  checked_at: 2026-11-30
+  changed_at: null
+meilisearch-cloud:
+  hash: d3b83b4953e7d9817dbb28b71abc3a8fcf0355dcf542f78ccaaf01ff4d2761ab
+  checked_at: 2026-11-30
+  changed_at: null
+mem0:
+  hash: fd171dd6e270212daf4e894c78e0a1dc20a477045dbf128fa5b954f070604078
+  checked_at: 2026-11-30
+  changed_at: null
+microsoft-for-startups:
+  hash: 2626f59407a0561f543586ce8d31c3eb90024e931cdeed920d5906f84c5be804
+  checked_at: 2026-11-30
+  changed_at: null
+milvus:
+  hash: db163b1faf2ccd5a2427a20b608895f3fb97340781e565710fc5b66820093c0b
+  checked_at: 2026-11-30
+  changed_at: null
+modal:
+  hash: b53a9bf22d7e928e71327fab1cda4bc86b2af88dc608421096216f02ad5d32a6
+  checked_at: 2026-11-30
+  changed_at: null
+mongo-atlas:
+  hash: 2f8c0e404a2fb9515b86b1da17769d8cb5260ab55b85a9a6d3f8743b355c7eef
+  checked_at: 2026-11-30
+  changed_at: null
+mongodb-atlas-credits-pack:
+  hash: 2f8c0e404a2fb9515b86b1da17769d8cb5260ab55b85a9a6d3f8743b355c7eef
+  checked_at: 2026-11-30
+  changed_at: null
+motherduck:
+  hash: 52ec758f9aadb5178a0fc489ab6db583dde2df0b78d026d63a0d04dae9691cf9
+  checked_at: 2026-11-30
+  changed_at: null
+n8n-self-host:
+  hash: 4f8d59eb9a98c8b1648e34aa52e649d2d3d1da9d8af032d21328ba61f77d7107
+  checked_at: 2026-11-30
+  changed_at: null
+name-com-pack:
+  hash: 993bd723ae8b3628d5f8967b80ccdd665a1d3ebf074c8dd0f87236c07ca2992c
+  checked_at: 2026-11-30
+  changed_at: null
+neon:
+  hash: fd9c1761ced1f05e6c320c98605bfe356e49bced666e10dc3f7ba7024c50874b
+  checked_at: 2026-11-30
+  changed_at: null
+netlify:
+  hash: 41349c5d49c04bee1e6235c60ebd89a2770ebac5eb8cafbad1ac0f38018e2bde
+  checked_at: 2026-11-30
+  changed_at: null
+new-relic:
+  hash: 341887efdb437a555d6b4f3bd60e3f46ff9f358d934359778135b8e4de70fdaf
+  checked_at: 2026-11-30
+  changed_at: null
+newsapi:
+  hash: b321cfb2bab03e003a9ae128c450366e3aef5fd88ef63254458da22f05b23c44
+  checked_at: 2026-11-30
+  changed_at: null
+nominatim:
+  hash: bc583515e9ebad379d324b6a4040ea796791be7075042a8d9bfd67ca9df2ac61
+  checked_at: 2026-11-30
+  changed_at: null
+notion-education:
+  hash: 83343e0fd324b096cb0a28a9ce417b5e9497b59e6779f3426b48f93de215f243
+  checked_at: 2026-11-30
+  changed_at: null
+notion-team:
+  hash: 1bdbab6bb6d7db5496a353f022211a4b1416df68b4077cdf45fcdb50a81de856
+  checked_at: 2026-11-30
+  changed_at: null
+nvidia-nim:
+  hash: d379b69f9b14a138b2b3f8f490d844a7e45bdc6b527533349090cc2cab9fcb89
+  checked_at: 2026-11-30
+  changed_at: null
+ollama:
+  hash: 261121b7ae2c0fdc933300e9cb1fbec59874f102a51a0617f08891f780108854
+  checked_at: 2026-11-30
+  changed_at: null
+open-library:
+  hash: d329406feb7211b9f55bafd4775a814bc222dd53742a092ae2a803d8ea7bd747
+  checked_at: 2026-11-30
+  changed_at: null
+open-meteo:
+  hash: 22b9b29ddff29d37dad9e498d3aa231521fdbab938aa717a67c94a4130856826
+  checked_at: 2026-11-30
+  changed_at: null
+openrouter:
+  hash: e2a6559554d7102fae2095e6e1f4e8f62b4c81558f61153ea5028a4f9a13389c
+  checked_at: 2026-11-30
+  changed_at: null
+openweathermap:
+  hash: e90b7947011b198062a3c1c903564f18ad13e9e45108d1799b7b876d1bc52c30
+  checked_at: 2026-11-30
+  changed_at: null
+oracle-cloud-always-free:
+  hash: 0a0a4e5ab82be6ead69422682ddce4087dedba8d4569004e9e30d7934a6cebad
+  checked_at: 2026-11-30
+  changed_at: null
+overleaf:
+  hash: 992114da203bfeb46cc90abbda3451de98c07cd2bf7db02b83f6f51b36c79ed9
+  checked_at: 2026-11-30
+  changed_at: null
+paddle-lemon-squeezy:
+  hash: 620597a7dff92ff033f9e266168b7dbba45c95e35e5fbb5d0b0c851151d613c4
+  checked_at: 2026-11-30
+  changed_at: null
+parquet-arrow:
+  hash: bcd4b0a62639fa38f81c1d514bb1aaf4f5eb0c4764ece27713f1368643a7a6ad
+  checked_at: 2026-11-30
+  changed_at: null
+pgvector:
+  hash: 4f55755878dad5bda4a8e8bc84b98a41cba6026646febed5a07789d67d07093a
+  checked_at: 2026-11-30
+  changed_at: null
+pinecone:
+  hash: c86268a8a8ce2fa638eccba4e4e8b0b97a14580f8f4259f5f560fc431fb48dc3
+  checked_at: 2026-11-30
+  changed_at: null
+pipedream-n8n-cloud:
+  hash: 147383c855e886933f384f813f782f04dca6d14e039d4e3263078fc4f3c38b5a
+  checked_at: 2026-11-30
+  changed_at: null
+plain-freshdesk-lite:
+  hash: 2a6205b9c3dd3db6d68baabd519fe34e3700a91f1aa0e49e9ebdae81ec835fae
+  checked_at: 2026-11-30
+  changed_at: null
+plausible-umami:
+  hash: 593dba73d655fa08dd6b86941ac2e9421d4c5180b51312546b7e6279c703134c
+  checked_at: 2026-11-30
+  changed_at: null
+pocketbase:
+  hash: 75746d5d13352ca952e651ec0c124f89e0d9cc5436c9bc052d231793ed97bd60
+  checked_at: 2026-11-30
+  changed_at: null
+posthog:
+  hash: 436f79f261fb93bb9a681a1040ee4653209cdb01573adad21ae975c0cdca4db4
+  checked_at: 2026-11-30
+  changed_at: null
+postmark:
+  hash: 666ca726ecf09a388c85c73d329c99a09c41f5cf24e7c5d1c9070fc8276cfdba
+  checked_at: 2026-11-30
+  changed_at: null
+qdrant:
+  hash: c1a3516b89cb10b7521a644c9ce624149daea4f48753cdb173f2c058f6291ac4
+  checked_at: 2026-11-30
+  changed_at: null
+r2:
+  hash: cfa6cf5ff201aa506eb176daba073a28848234c88e0d930f2c3e5589ab7e0da1
+  checked_at: 2026-11-30
+  changed_at: null
+railway:
+  hash: d6faa803fc02cbe171dc6c1b649fe44cdc51d7418356b479102f9c587a4db0ef
+  checked_at: 2026-11-30
+  changed_at: null
+render:
+  hash: e1ec647baab925dddd58f8859a9618d1f6b8322d5bf7ea0610e020a0513bc807
+  checked_at: 2026-11-30
+  changed_at: null
+replicate:
+  hash: 88659ae031a7d36f6984d8b2b8d90d52b70e26d500c407772a6a9c96bbb276ee
+  checked_at: 2026-11-30
+  changed_at: null
+resend:
+  hash: 0fb79f1bfd26f5ee0104ae94673571c3b938512b9e9446f0aff20808fb4808cd
+  checked_at: 2026-11-30
+  changed_at: null
+rest-countries:
+  hash: 261cd743f82e23ee4c2a507384fb6c741efaf5b34f7be00510773b7dace2f5dc
+  checked_at: 2026-11-30
+  changed_at: null
+room-tba:
+  hash: 8e4ca9a595eef94a9d5f0fc55fb7f961ba981c2585b0580210e002658069a307
+  checked_at: 2026-11-30
+  changed_at: null
+sentry:
+  hash: d4d59b4061266406aca268ffbd1464e0483c0da9a9752145ebfae64df2cab6c6
+  checked_at: 2026-11-30
+  changed_at: null
+sequin:
+  hash: ce2dbd0a9a68828804cf1a6453cbc58c6cce0c5c005c2994d7043dd666127571
+  checked_at: 2026-11-30
+  changed_at: null
+simple-analytics-pack:
+  hash: c752983062e4e01bc302c90c4941220f6fe0a66a45faac68728bf8f6e3dedb9c
+  checked_at: 2026-11-30
+  changed_at: null
+snyk:
+  hash: fe212b04de4d6d7173ce0e0feb5a3b7c5d5378f792673ee51e0402119d277f14
+  checked_at: 2026-11-30
+  changed_at: null
+stability-ai:
+  hash: 7715cd7063033263b5df9a1e8010d96704cc71f2b036c8801cd00ed72bffb194
+  checked_at: 2026-11-30
+  changed_at: null
+stripe-atlas:
+  hash: 14f97d5a57071a5d4cad969a40aae6138cb4d954cdcd0e5b2ec836b0361579ea
+  checked_at: 2026-11-30
+  changed_at: null
+stripe-pack-fee-waiver:
+  hash: 7e509416e74ac3c5d8dd2010f09e1e47ef430e639b4182a38486f0b5f22689e8
+  checked_at: 2026-11-30
+  changed_at: null
+supabase:
+  hash: 372e1250d5a1150b6c598d8709b9f3050e241109547738eb8580a38069b6fa8f
+  checked_at: 2026-11-30
+  changed_at: null
+supertokens:
+  hash: f0426729ecf5f563945edfd3e3c0d074a06b2511e20c0847718387b9be1363be
+  checked_at: 2026-11-30
+  changed_at: null
+svix:
+  hash: fecc0efbf1198d78a4053c32adb9e15747d82f815e791cf85c6fd53392f2dd26
+  checked_at: 2026-11-30
+  changed_at: null
+tailscale:
+  hash: 0cc782d64713da6447e7dc9502044bd6df247ffe17a11f6060184f2cd7488f12
+  checked_at: 2026-11-30
+  changed_at: null
+tally-formspark:
+  hash: 237d01ecf8b28b5743320acbb84a6fc135ce7f0786a3f2a07fd06d29812b9191
+  checked_at: 2026-11-30
+  changed_at: null
+tavily:
+  hash: 5645b4d7af432c9d9ea145c6adfe80c78972e13162cf68378a8fde0e712e22f0
+  checked_at: 2026-11-30
+  changed_at: null
+termius-premium-pack:
+  hash: fbc944ab88bc7c485f1248fcce6a617bd571ef11b12b4ff49955ca04b7280e93
+  checked_at: 2026-11-30
+  changed_at: null
+tigris:
+  hash: 191cc9af7689af7898c6b6c8a34db5f1ec6f50a67d626c202f88ec0c55b65637
+  checked_at: 2026-11-30
+  changed_at: null
+tinybird:
+  hash: 5a9ca3ac90644b71d9e616da61ee5a1b00767d97e905d82ff4e4a19105ab0823
+  checked_at: 2026-11-30
+  changed_at: null
+together-ai:
+  hash: 7a821fc242da0fa4bee7858c215408d0679bb82af287149438da926b92849169
+  checked_at: 2026-11-30
+  changed_at: null
+together-embeddings:
+  hash: 7a821fc242da0fa4bee7858c215408d0679bb82af287149438da926b92849169
+  checked_at: 2026-11-30
+  changed_at: null
+trigger-dev:
+  hash: 1b4958c9f01088fc9f258f4b637dbcb7a3b589ce93d96144939eb5fb4bc9cbc1
+  checked_at: 2026-11-30
+  changed_at: null
+trufflehog:
+  hash: d7ad6a7fc3350d1072ea4b9ebb3868d3aeaa31723152fa6efb1ef776b7c2cd45
+  checked_at: 2026-11-30
+  changed_at: null
+turso:
+  hash: e95e21658fff5d931b41aa618cd21b6face285b861ec8741ca61002374df44f3
+  checked_at: 2026-11-30
+  changed_at: null
+twilio-sendgrid:
+  hash: 985e5c5ec958e9585bcd285a62e73418325656b133df87246972f239323d6f8b
+  checked_at: 2026-11-30
+  changed_at: null
+twilio-trial:
+  hash: b36f519d0836ed77a743ac018a42444535ffd72ec61b715d0e10aec80f994757
+  checked_at: 2026-11-30
+  changed_at: null
+typesense-cloud:
+  hash: fc1c6f7c4d2e3324e8c3a5394a71a0c1249c801ba7d2bdd0753d5ccc924fb47b
+  checked_at: 2026-11-30
+  changed_at: null
+unity-student:
+  hash: 2128d143ec3f1ff04872d06a0c94eb3eeb33a6733a0dbf14a118591367f02722
+  checked_at: 2026-11-30
+  changed_at: null
+university-edu-email:
+  hash: 74b0b9244e31c27931ebd77a76308a306ab76d66a81993c8ed58b9d175e783d4
+  checked_at: 2026-11-30
+  changed_at: null
+uplb-tools:
+  hash: 097df63397826a6beed504e19443d07db45bd0f47bfa7e532f192876932f34d1
+  checked_at: 2026-11-30
+  changed_at: null
+uploadthing:
+  hash: 7cf883ca79331f6d78662df7e273e6011cedd2134e6a41b56a6932c09f1f16b4
+  checked_at: 2026-11-30
+  changed_at: null
+upstash-qstash:
+  hash: 5bece54b716ee74379b0f8ca8bdb4a437136b249f1e73f4eccad7a76d8ad2d81
+  checked_at: 2026-11-30
+  changed_at: null
+upstash-redis:
+  hash: 0197460e5ac34fb65b7bc057a209cb556cd53e6eeddfe50231dbfda1f91fb4f8
+  checked_at: 2026-11-30
+  changed_at: null
+uptimerobot:
+  hash: 6f09d476a3da94db8c0229e182e5e9ee90008b84e2ab16a831788d5ed8fa55c8
+  checked_at: 2026-11-30
+  changed_at: null
+val-town:
+  hash: 374602e12c08635eb2f00cd9c144e54dba50faa6102c58a91936b53dc09df22d
+  checked_at: 2026-11-30
+  changed_at: null
+vercel-ai-sdk:
+  hash: 32b955efaf829973c87aba36d712ec84fd79ac1597b221c6832ae92033b695b4
+  checked_at: 2026-11-30
+  changed_at: null
+vercel-hobby:
+  hash: 944884879d19d78b1086be4e2e615a0971b3160333ee0cdb7ed55ee604940da2
+  checked_at: 2026-11-30
+  changed_at: null
+voyage-ai:
+  hash: 19f851d2ecc9461941ce3182a64532eb2b1aef768af746ebf931ad466746a2d1
+  checked_at: 2026-11-30
+  changed_at: null
+weatherapi:
+  hash: d812c3ba431b32a534f4b7761813f375244fa56e282b5f0b641da8a41c725bee
+  checked_at: 2026-11-30
+  changed_at: null
+weaviate:
+  hash: 29f0c288c06fbc10adb4eb499107f7920936558d1827a1d7ec853f4a1354adbb
+  checked_at: 2026-11-30
+  changed_at: null
+wikipedia-rest:
+  hash: 2f5fe75ce8022fb6376d8405f2f91d7bc998744a3d6721777bd8635d9f2341cf
+  checked_at: 2026-11-30
+  changed_at: null
+windsurf:
+  hash: 4d85a6a180b7f70eed28a10d9a91b26130d55735794cfce993dd1f5dbd2d01d2
+  checked_at: 2026-11-30
+  changed_at: null
+workers-ai-embeddings:
+  hash: 2be9fcbbb7ee34c4e51616976c2288a89f4cf3a5090ed2b52439b4dbb2d567dd
+  checked_at: 2026-11-30
+  changed_at: null
+working-copy-pack:
+  hash: 0f3b466481006040811d5a0e89cff4089ed4268e8a483ee64d66ff8a0879b72b
+  checked_at: 2026-11-30
+  changed_at: null
+workos:
+  hash: 5e5bb1853b2025391b80db24a4e55cd8fb78a9255224ecf2ec28ac2b03651a84
+  checked_at: 2026-11-30
+  changed_at: null
+zilliz-cloud:
+  hash: 3f0e3edb2c311b1977191dec1fe54994ff7eaa128b0d8e1d57fee121226e2e70
+  checked_at: 2026-11-30
+  changed_at: null
+zitadel:
+  hash: 23b612797c52ee5de2663964ff09aaba6af9a68a523dfa144935ce08c66d4936
+  checked_at: 2026-11-30
+  changed_at: null
+zyte-scrapy-cloud-pack:
+  hash: bcb867b3742f2d96f3af13c7bab768cbd68ac27283bbc651aa0c10b1f2bc0e36
+  checked_at: 2026-11-30
+  changed_at: null
