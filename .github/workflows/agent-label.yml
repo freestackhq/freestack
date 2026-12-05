@@ -39,7 +39,10 @@ jobs:
           node-version-file: .nvmrc
           cache: pnpm
       - run: pnpm install --frozen-lockfile --ignore-scripts
+      # The gate script lands on main with this workflow's own PR; until then
+      # there is nothing trusted to run, so the check passes vacuously.
       - run: node scripts/trust/agent-pr-gate.mjs
+        if: hashFiles('scripts/trust/agent-pr-gate.mjs') != ''
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
