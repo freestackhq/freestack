@@ -2,7 +2,12 @@ import { describe, expect, it } from "vitest";
 
 import { AGENT_MARKER, creditWith, isAgentPr } from "../../scripts/trust/agent.mjs";
 import { approvers, stampTool, toolFile as signoffToolFile } from "../../scripts/trust/agent-signoff.mjs";
-import { evidenceProblems, toolFile as gateToolFile, toolFileProblems } from "../../scripts/trust/agent-pr-gate.mjs";
+import {
+  evidenceProblems,
+  scopeProblems,
+  toolFile as gateToolFile,
+  toolFileProblems,
+} from "../../scripts/trust/agent-pr-gate.mjs";
 
 const VALID_TOOL = `id: demo
 name: Demo
@@ -76,6 +81,13 @@ describe("stampTool", () => {
     expect(out).toContain("verified_by: kaoru");
     expect(out).not.toContain("verified_with");
   });
+
+  it("drops a stale verified_with when the new credit is empty", () => {
+    const credited = VALID_TOOL.replace("verified_by: null", "verified_by: someone\nverified_with: [old-bot]");
+    const out = stampTool(credited, { today: "2026-12-05", merger: "kaoru", with: [] });
+    expect(out).not.toContain("verified_with");
+    expect(out).toContain("verified_by: kaoru");
+  });
 });
 
 describe("evidenceProblems", () => {
@@ -127,6 +139,25 @@ describe("toolFileProblems", () => {
     const bad = VALID_TOOL.replace("aisle: databases", "aisle: not-an-aisle!!");
     const problems = toolFileProblems({ path: "data/tools/demo.yaml", baseText: null, headText: bad });
     expect(problems.length).toBeGreaterThan(0);
+  });
+});
+
+describe("scopeProblems", () => {
+  it("passes when every file is a tool yaml", () => {
+    expect(scopeProblems(["data/tools/a.yaml", "data/tools/b.yaml"])).toEqual([]);
+  });
+
+  it("rejects anything outside data/tools", () => {
+    const problems = scopeProblems(["data/tools/a.yaml", "scripts/trust/agent-signoff.mjs", "docs/X.md"]);
+    expect(problems).toHaveLength(1);
+    expect(problems[0]).toContain("scripts/trust/agent-signoff.mjs");
+    expect(problems[0]).toContain("docs/X.md");
+  });
+
+  it("caps the listed offenders", () => {
+    const paths = Array.from({ length: 15 }, (_, i) => `src/f${i}.ts`);
+    const problems = scopeProblems(paths);
+    expect(problems[0]).toContain("and 5 more");
   });
 });
 

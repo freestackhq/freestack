@@ -6,8 +6,9 @@ the verification — agents never mark anything checked themselves.
 ## The contract
 
 1. **Open a PR** against the default branch that changes at least one
-   `data/tools/<id>.yaml`. New labels for tools in the Unlabeled bin and
-   fixes to existing labels use the same shape.
+   `data/tools/<id>.yaml` — and nothing else. New labels for tools in the
+   Unlabeled bin and fixes to existing labels use the same shape. Scripts,
+   workflows, schema and docs changes go in a separate, human PR.
 2. **Mark it as agent work.** Put `<!-- freestack:agent-pr -->` in the PR
    body, and add the `agent-submitted` label if you can.
 3. **Include an Evidence section** in the PR body: the vendor page URL(s)
@@ -28,8 +29,11 @@ the verification — agents never mark anything checked themselves.
 
 ## What happens
 
-- **`agent-label`** runs on every PR touching `data/tools/**`. Human PRs
-  pass instantly. Agent PRs fail with a comment listing what's missing.
+- **`agent-label`** runs on every PR. Human PRs pass instantly. Agent PRs
+  fail with a comment listing what's missing — including any file outside
+  `data/tools/**`, which is rejected outright. The gate checks out the
+  base ref and reads PR files via `git show`, so it can't be neutered by
+  changes in the PR itself.
 - **You merge? No — a maintainer merges.** On merge, **`agent-signoff`**
   stamps each changed tool file:
   - `verified_at` = merge date, `verified_by` = who merged

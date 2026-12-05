@@ -16,21 +16,13 @@
  * the default branch like the label-check flow does, regenerates the
  * snapshot, and dispatches deploy.
  */
-import { spawnSync } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
-import { creditWith, isAgentPr } from "./agent.mjs";
+import { creditWith, isAgentPr, prFiles, prReviews } from "./agent.mjs";
 import { createGitHub, exitWithError, readEvent, readText } from "./github.mjs";
-import { scalar, setScalar } from "./yaml.mjs";
+import { removeScalar, scalar, setScalar } from "./yaml.mjs";
 
 export const toolFile = (p) => /^data\/tools\/[^/]+\.yaml$/.test(p);
-
-function ghJson(args) {
-  const r = spawnSync("gh", args, { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
-  if (r.stderr) process.stderr.write(r.stderr);
-  if (r.status !== 0) throw new Error(`gh ${args.join(" ")} failed (exit ${r.status}): ${(r.stderr ?? "").trim()}`);
-  return JSON.parse(r.stdout || "null");
-}
 
 /** Logins of everyone who approved the PR. */
 export function approvers(reviews) {
@@ -43,6 +35,9 @@ export function stampTool(text, { today, merger, with: credit }) {
   out = setScalar(out, "verified_by", scalar(merger));
   if (credit?.length) {
     out = setScalar(out, "verified_with", `[${credit.map(scalar).join(", ")}]`, { after: "verified_by" });
+  } else {
+    // No credit means no credit line — don't leave a stale verified_with.
+    out = removeScalar(out, "verified_with");
   }
   return out;
 }
@@ -65,7 +60,7 @@ async function main() {
   if (pr.base?.ref !== defaultBranch) return;
 
   const repo = process.env.GH_REPO;
-  const files = ghJson(["api", `repos/${repo}/pulls/${pr.number}/files?per_page=100`]) ?? [];
+  const files = prFiles(repo, pr.number);
   const touched = files.map((f) => f.filename).filter(toolFile);
   if (!touched.length) return;
 
@@ -76,7 +71,7 @@ async function main() {
   const merger = pr.merged_by?.login ?? event.sender?.login;
   if (!merger) throw new Error("could not tell who merged the PR");
 
-  const reviews = ghJson(["api", `repos/${repo}/pulls/${pr.number}/reviews?per_page=100`]) ?? [];
+  const reviews = prReviews(repo, pr.number);
   const credit = creditWith({ author: pr.user?.login, approvers: approvers(reviews), merger });
 
   const stamped = [];

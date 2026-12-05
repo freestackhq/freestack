@@ -4,7 +4,7 @@
  * maintainer can merge it. Human PRs exit green immediately.
  *
  * An agent PR (the `agent-submitted` label or the AGENT_MARKER in the body)
- * that touches data/tools/*.yaml must:
+ * may ONLY change data/tools/<id>.yaml files, and must:
  *
  * - carry the marker and an "Evidence" section in the body: the vendor page
  *   URL(s) checked and the date — the receipts a maintainer signs off on;
@@ -14,13 +14,16 @@
  *   stamped by agent-signoff.mjs when a maintainer merges. That is what
  *   makes a merge mean "checked and signed off", never self-verified.
  *
+ * The workflow checks out the BASE ref, so this script, the schema and the
+ * validator all come from trusted code; PR head contents are read through
+ * `git show <head>:<path>` and never executed.
+ *
  * Failures are listed in one PR comment and the job exits 1.
  */
 import { spawnSync } from "node:child_process";
-import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { parse } from "yaml";
-import { AGENT_MARKER, isAgentPr } from "./agent.mjs";
+import { AGENT_MARKER, isAgentPr, prFiles } from "./agent.mjs";
 import { exitWithError, readEvent } from "./github.mjs";
 import { validateTool } from "../lib/validate.mjs";
 import { readScalar } from "./yaml.mjs";
@@ -38,6 +41,19 @@ function gh(args, input) {
 function gitShow(spec) {
   const r = spawnSync("git", ["show", spec], { encoding: "utf8", maxBuffer: 16 * 1024 * 1024 });
   return r.status === 0 ? r.stdout : null;
+}
+
+/**
+ * File contents at the PR head. The checkout is the base ref, so the head
+ * commit has to be fetched on demand; refs/pull/<n>/head covers forks too.
+ */
+function headFileText(pr, path) {
+  let text = gitShow(`${pr.head?.sha ?? ""}:${path}`);
+  if (text === null) {
+    spawnSync("git", ["fetch", "--depth", "1", "origin", `refs/pull/${pr.number}/head`], { encoding: "utf8" });
+    text = gitShow(`${pr.head?.sha ?? ""}:${path}`);
+  }
+  return text;
 }
 
 /** What the PR body is missing to count as evidence. */
@@ -58,6 +74,25 @@ export function evidenceProblems(body) {
       problems.push("The Evidence section needs the date you checked (YYYY-MM-DD).");
   }
   return problems;
+}
+
+/**
+ * Scope check: an agent PR may touch data/tools/<id>.yaml and nothing else.
+ * Anything wider (scripts, workflows, schema, docs) is how a data PR would
+ * smuggle changes into code the signoff workflow later executes.
+ */
+export function scopeProblems(paths) {
+  const outside = paths.filter((p) => !toolFile(p));
+  if (!outside.length) return [];
+  const shown = outside
+    .slice(0, 10)
+    .map((p) => `\`${p}\``)
+    .join(", ");
+  const more = outside.length > 10 ? ` and ${outside.length - 10} more` : "";
+  return [
+    `Agent PRs may only change \`data/tools/<id>.yaml\` files; out of scope: ${shown}${more}. ` +
+      "Split non-data changes into a separate PR.",
+  ];
 }
 
 /**
@@ -105,19 +140,32 @@ async function main() {
   const problems = evidenceProblems(pr.body);
 
   const repo = process.env.GH_REPO;
-  const files = JSON.parse(gh(["api", `repos/${repo}/pulls/${pr.number}/files?per_page=100`]) || "[]");
-  const touched = (files ?? []).map((f) => f.filename).filter(toolFile);
+  const files = prFiles(repo, pr.number);
+  const paths = (files ?? []).map((f) => f.filename);
+  problems.push(...scopeProblems(paths));
+
+  const touched = (files ?? []).filter((f) => toolFile(f.filename));
   if (!touched.length) {
     problems.push("An agent PR must change at least one `data/tools/<id>.yaml` (new label or fix to an existing one).");
   }
 
-  for (const path of touched) {
-    const headText = readFileSync(path, "utf8");
-    let baseText = gitShow(`${pr.base?.sha ?? ""}:${path}`);
+  for (const f of touched) {
+    const path = f.filename;
+    if (f.status === "removed") {
+      problems.push(`${path}: agent PRs cannot delete tool files — removals are a maintainer decision.`);
+      continue;
+    }
+    const headText = headFileText(pr, path);
+    if (headText === null) {
+      problems.push(`${path}: not readable at the PR head.`);
+      continue;
+    }
+    const basePath = f.previous_filename ?? path;
+    let baseText = gitShow(`${pr.base?.sha ?? ""}:${basePath}`);
     if (baseText === null) {
       // The base commit may not be fetched; try once more after fetching it.
       spawnSync("git", ["fetch", "--depth", "1", "origin", pr.base?.sha], { encoding: "utf8" });
-      baseText = gitShow(`${pr.base?.sha}:${path}`);
+      baseText = gitShow(`${pr.base?.sha}:${basePath}`);
     }
     problems.push(...toolFileProblems({ path, baseText, headText }));
   }
