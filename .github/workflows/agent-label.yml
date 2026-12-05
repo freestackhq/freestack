@@ -1,0 +1,48 @@
+# Agent PR gate (ARCHITECTURE.md "Trust loop"). Human PRs pass instantly;
+# agent-submitted PRs (label `agent-submitted` or the freestack:agent-pr
+# marker) must carry evidence, stay inside data/tools/**, and must not set
+# verification fields — the agent-signoff workflow stamps those when a
+# maintainer merges.
+# The logic lives in scripts/trust/agent-pr-gate.mjs. It runs on EVERY PR
+# (no paths filter) so an agent PR that only touches scripts still gets
+# gated, and it checks out the BASE ref: the gate, the schema and the
+# validator are trusted code, while PR head files are read via git show.
+name: agent-label
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write # the gate's failure comment lands through the issues API
+
+concurrency:
+  group: agent-label-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.base.sha }}
+      # The gate validates yamls against the schema: needs the yaml and ajv packages.
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      # The gate script lands on main with this workflow's own PR; until then
+      # there is nothing trusted to run, so the check passes vacuously.
+      - run: node scripts/trust/agent-pr-gate.mjs
+        if: hashFiles('scripts/trust/agent-pr-gate.mjs') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

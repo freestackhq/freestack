@@ -234,6 +234,7 @@ export function toolYaml(t) {
     `pricing_url: ${scalar(t.pricing_url)}`,
     `verified_at: ${scalar(t.verified_at)}`,
     `verified_by: ${scalar(t.verified_by)}`,
+    ...(t.verified_with?.length ? [`verified_with: [${t.verified_with.map(scalar).join(", ")}]`] : []),
     `source: ${t.source}`,
   ];
   return `${lines.join("\n")}\n`;

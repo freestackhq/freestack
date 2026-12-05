@@ -61,6 +61,7 @@ The site holds no secrets and stores nothing. People send checks and new tools a
   - every line "Still true": it sets `verified_at` (today) and `verified_by` (the GitHub login) in `data/tools/<id>.yaml`, commits, and closes the issue.
   - any line "Changed": it adds `{ tool, issue, opened }` to `data/state/reviews.yaml` (the label shows "A change is waiting for review") and opens a PR that applies the new values and removes that entry, with `Closes #<issue>`. Closing the issue without merging also removes the entry.
 - **Add a tool:** same pattern with `add-tool.yml`. The `add-tool` workflow writes `data/tools/<id>.yaml` from the form and opens a PR. CI validates it against the schema.
+- **Agent PRs:** agents may also open pull requests that add or fix `data/tools/<id>.yaml` directly — and nothing else (contract in `docs/AGENT-PRS.md`). The `agent-label` workflow gates every PR: agent PRs must carry the `<!-- freestack:agent-pr -->` marker (or the `agent-submitted` label), an Evidence section with the checked URL and date, stay inside `data/tools/**`, and must not set `verified_*` itself. The gate runs from the base ref so PR code can't weaken it. When a maintainer merges, `agent-signoff` stamps `verified_at`/`verified_by` (the merger) and `verified_with` (PR author + approvers) — the merge is the signoff, so an agent PR can never self-verify.
 - **Vendor changed:** a weekly GitHub Actions cron fetches each `pricing_url`, hashes the visible text, and records `changed_at` in `data/state/pricing.yaml` when the hash moves. A recheck that lands after `changed_at` clears the state.
 - **Dead links:** a weekly cron (`pnpm ops:link-check`, Thursdays) checks every `url`, `pricing_url` and imported url. 404, 410 and DNS failures are dead; 401, 403, 429 and Cloudflare challenges are unknown, never dead. `dead_since` needs a failure on two runs on different days. The generator drops imported entries with `dead_since` and flags labeled tools with `link_dead` (a person decides what to do; see `docs/link-report.md`).
 - **Staleness:** CI fails if any Suggested tool's `verified_at` is past 90 days.
@@ -73,6 +74,7 @@ The site holds no secrets and stores nothing. People send checks and new tools a
   - Hand-written, stateless Streamable HTTP in `src/lib/mcp/` (no SDK): JSON responses, no sessions or SSE. Serves 2026-07-28 per-request metadata and the older `initialize` handshake.
 - **Plugin:** `.claude-plugin/marketplace.json` and `plugins/freestack/` hold the real address, so `pnpm plugin:build` regenerates them from `SITE_URL` (`--check` fails on drift). Rerun and commit it whenever `SITE_URL` changes. `/skills/pick-free-stack/SKILL.md` serves the skill with the address filled in at build time.
 - `llms.txt`, `llms-full.txt` and `/api/*` stay as they are.
+- **Contributing labels:** agents can also *write* labels via PRs — see the trust loop above and `docs/AGENT-PRS.md`.
 
 ## Migration and compatibility
 

@@ -116,11 +116,12 @@ export function strings(tool: Tool, now: Date) {
   const state = labelState(tool, now);
   const days = tool.verified_at ? daysSince(tool.verified_at, now) : null;
   const by = tool.verified_by ? ` by ${tool.verified_by}` : "";
+  const with_ = tool.verified_with?.length ? ` with ${tool.verified_with.join(", ")}` : "";
   // A check dated ahead of the build clock (another time zone) still reads "today".
   const when = days === null ? "" : days <= 0 ? "today" : days === 1 ? "yesterday" : `${days} days ago`;
   switch (state) {
     case "checked":
-      return { state, text: `Checked ${when}${by}`, link: null };
+      return { state, text: `Checked ${when}${by}${with_}`, link: null };
     case "overdue":
       return { state, text: `Checked ${shortDate(tool.verified_at!)}. Due for a recheck`, link: "Recheck it" };
     case "unchecked":

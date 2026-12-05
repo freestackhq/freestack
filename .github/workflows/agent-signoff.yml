@@ -1,0 +1,37 @@
+# Agent PR signoff (ARCHITECTURE.md "Trust loop"). When an agent-submitted PR
+# merges, the merger's signoff is stamped onto every changed tool file:
+# verified_at/verified_by = merger, verified_with = PR author + approvers.
+# The logic lives in scripts/trust/agent-signoff.mjs; human PRs pass through.
+name: agent-signoff
+
+on:
+  pull_request:
+    types: [closed]
+
+permissions:
+  contents: write
+  issues: write # the signoff comment lands through the issues API
+  pull-requests: write
+  actions: write # dispatch deploy.yml after the data commit (GITHUB_TOKEN pushes start no workflows)
+
+jobs:
+  signoff:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      # Stamping touches data/, so the generator must rebuild the snapshot.
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: node scripts/trust/agent-signoff.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

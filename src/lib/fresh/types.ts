@@ -63,6 +63,8 @@ export interface Tool {
   /** ISO date (YYYY-MM-DD) or null. */
   verified_at: string | null;
   verified_by: string | null;
+  /** Agent/person who drafted the check plus co-reviewers. Stamped on merge. */
+  verified_with?: string[] | null;
   source: Source;
 
   /** One-line summary for the tool page. UI-only. */
