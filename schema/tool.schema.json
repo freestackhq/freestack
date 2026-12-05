@@ -41,6 +41,11 @@
     "pricing_url": { "type": "string", "format": "uri" },
     "verified_at": { "type": ["string", "null"], "format": "date" },
     "verified_by": { "type": ["string", "null"] },
+    "verified_with": {
+      "type": ["array", "null"],
+      "items": { "type": "string" },
+      "description": "Everyone else who checked it: the agent or person who drafted the change plus co-reviewers. Stamped by the agent-signoff workflow on merge."
+    },
     "source": { "enum": ["catalog", "submitted", "imported"] },
 
     "tagline": { "type": "string", "description": "One-line summary for the tool page." },

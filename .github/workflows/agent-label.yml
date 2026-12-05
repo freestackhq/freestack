@@ -1,0 +1,41 @@
+# Agent PR gate (ARCHITECTURE.md "Trust loop"). Human PRs pass instantly;
+# agent-submitted PRs (label `agent-submitted` or the freestack:agent-pr
+# marker) must carry evidence and must not set verification fields — the
+# agent-signoff workflow stamps those when a maintainer merges.
+# The logic lives in scripts/trust/agent-pr-gate.mjs.
+name: agent-label
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, labeled, unlabeled]
+    paths: ["data/tools/**"]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: agent-label-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha }}
+      # The gate validates yamls against the schema: needs the yaml and ajv packages.
+      - uses: pnpm/action-setup@v6
+        with:
+          version: 10.33.0
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+      - run: node scripts/trust/agent-pr-gate.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
