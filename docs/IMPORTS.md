@@ -27,6 +27,7 @@ Decision #3 in `ARCHITECTURE.md`: check every candidate list, and import only th
 | [piyushmaurya23/free-for-student](https://github.com/piyushmaurya23/free-for-student) | MIT | Yes | Notice | 2018-07-29 | small | Medium | **Skip.** Not updated since 2018. |
 | [johnjago/awesome-free-software](https://github.com/johnjago/awesome-free-software) | CC0-1.0 | Yes | None | 2025-04-29 | ~165 | None | **Skip.** Desktop free software, no aisle fits. |
 | [mezod/awesome-indie](https://github.com/mezod/awesome-indie) | CC-BY-SA-3.0 | Yes, with share-alike | Attribution, share-alike | 2024-06-12 | small | None | **Skip.** Indie-maker reading, not tools. |
+| [midudev/itsfree.dev](https://github.com/midudev/itsfree.dev) | none | Facts only | n/a | 2026-12-05 | 145 | Strong | **Import (facts only)** as `itsfree` via `scripts/import-itsfree.mjs`. No license granted, so only names, URLs and aisle assignments are stored — no prose. Ask the maintainer to add a license. |
 
 ## What we import
 
@@ -43,4 +44,4 @@ Decision #3 in `ARCHITECTURE.md`: check every candidate list, and import only th
 - **In the data.** Every `data/imported/<list-id>.yaml` starts with a comment naming the source repo, the pinned commit and the license. For MIT lists the full license text with its copyright line is copied in, as MIT requires. For CC0 lists the header names the license and links its text. The `list` block repeats `url`, `license`, `license_url` (the LICENSE file at the pinned commit) and `commit`.
 - **On the site.** An imported entry's label shows the list it came from ("From free-for-life. No numbers yet"), linked to `list.url` (see `docs/SCREENS.md`, "From an awesome list"). The tool page and the API carry `list.name`, `list.url` and `list.license`.
 - **Share-alike lists, if one is ever imported.** The YAML file keeps the list's license (for example CC BY-SA 3.0), not MIT. The header and the `list` block say so, and the site credits the list and links the license next to each entry. Only that file is under share-alike; the MIT code that reads it is not.
-- **Lists without a license** are never imported, however useful. Ask the maintainer to add one first.
+- **Lists without a license** are never imported with their prose, however useful. Ask the maintainer to add one first. The single exception is `itsfree` (`scripts/import-itsfree.mjs`): the repo grants no license, so only uncopyrightable facts — product names, URLs, aisle assignments — are stored, and the YAML header says so. If midudev adds a license, rerun the script with full attribution.
