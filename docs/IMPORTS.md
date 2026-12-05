@@ -28,6 +28,7 @@ Decision #3 in `ARCHITECTURE.md`: check every candidate list, and import only th
 | [johnjago/awesome-free-software](https://github.com/johnjago/awesome-free-software) | CC0-1.0 | Yes | None | 2025-04-29 | ~165 | None | **Skip.** Desktop free software, no aisle fits. |
 | [mezod/awesome-indie](https://github.com/mezod/awesome-indie) | CC-BY-SA-3.0 | Yes, with share-alike | Attribution, share-alike | 2024-06-12 | small | None | **Skip.** Indie-maker reading, not tools. |
 | [midudev/itsfree.dev](https://github.com/midudev/itsfree.dev) | none | Facts only | n/a | 2026-12-05 | 145 | Strong | **Import (facts only)** as `itsfree` via `scripts/import-itsfree.mjs`. No license granted, so only names, URLs and aisle assignments are stored — no prose. Ask the maintainer to add a license. |
+| [barestack-labs/quality-free-ai-providers](https://github.com/barestack-labs/quality-free-ai-providers) | MIT | Yes | Keep the copyright and permission notice | 2026-12-05 | 6 providers | Strong (Inference) | **Import** as `barestack` via `scripts/import-barestack.mjs`. Community-tested free endpoints for agent harnesses; Kilo Gateway and OpenCode Zen dedupe against existing imports, OmniRoute has no public URL. |
 
 ## What we import
 
