@@ -16,7 +16,7 @@
  * the default branch like the label-check flow does, regenerates the
  * snapshot, and dispatches deploy.
  */
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 import { creditWith, isAgentPr, prFiles, prReviews } from "./agent.mjs";
 import { createGitHub, exitWithError, readEvent, readText } from "./github.mjs";
@@ -42,7 +42,7 @@ export function stampTool(text, { today, merger, with: credit }) {
   return out;
 }
 
-export function signoffComment({ pr, merger, today, stamped, with: credit }) {
+export function signoffComment({ merger, today, stamped, with: credit }) {
   const who = credit?.length ? ` with ${credit.join(", ")}` : "";
   return [
     `Signed off by @${merger}: ${stamped.length ? stamped.map((f) => `\`${f}\``).join(", ") : "no tool files"} marked checked ${today}${who}.`,
