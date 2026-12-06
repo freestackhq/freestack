@@ -18,6 +18,14 @@ test.describe("For coding agents (Agents.dc.html)", () => {
     await expect(skill.locator("code").first()).toHaveText("npx skills add https://github.com/freestackhq/freestack");
     await expect(skill).toContainText("Claude Code plugin");
     await expect(skill.locator("code").nth(1)).toHaveText("/plugin marketplace add freestackhq/freestack");
+    await expect(skill).toContainText("Antigravity plugin");
+    await expect(skill.locator("code").nth(2)).toHaveText(
+      "agy plugin install https://github.com/freestackhq/freestack",
+    );
+    await expect(skill).toContainText("Gemini CLI extension");
+    await expect(skill.locator("code").nth(3)).toHaveText(
+      "gemini extensions install https://github.com/freestackhq/freestack",
+    );
   });
 
   test("MCP address is this site's /mcp, with no placeholder", async ({ page }) => {

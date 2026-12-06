@@ -38,14 +38,20 @@ const compareIds = firstAisle
     <div class="install">
       <section class="box" aria-labelledby="i1">
         <h2 id="i1">Install the skill</h2>
-        <p class="muted">Claude Code, Cursor, Codex, OpenCode. No setup after this.</p>
+        <p class="muted">Claude Code, Cursor, Codex, OpenCode, Antigravity. No setup after this.</p>
         <code class="cmd">npx skills add {REPO_URL}</code>
         <p class="sub">Claude Code plugin</p>
         <code class="cmd">/plugin marketplace add {GITHUB_REPO}</code>
+        <p class="sub">Antigravity plugin</p>
+        <code class="cmd">agy plugin install {REPO_URL}</code>
+        <p class="sub">Gemini CLI extension</p>
+        <code class="cmd">gemini extensions install {REPO_URL}</code>
       </section>
       <section class="box" aria-labelledby="i2">
         <h2 id="i2">Or add the MCP server</h2>
-        <p class="muted">Read only, public, no login. Already inside the plugin.</p>
+        <p class="muted">
+          Read only, public, no login. Already inside the plugin (Cursor, Codex, OpenCode, Antigravity).
+        </p>
         <code class="cmd">{`{ "mcpServers": { "freestack": {\n  "url": "${MCP_URL}" } } }`}</code>
       </section>
     </div>

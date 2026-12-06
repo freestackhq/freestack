@@ -53,3 +53,29 @@ describe("Claude Code plugin marketplace", () => {
     expect(read(`${dir}/skills/pick-free-stack/SKILL.md`)).toBe(fillSkill(source, origin));
   });
 });
+
+describe("Multi-agent plugin manifests (Antigravity, Cursor, Gemini CLI)", () => {
+  const claudeMcp = JSON.parse(read("plugins/freestack/.mcp.json"));
+  const expectedMcpUrl = claudeMcp.mcpServers.freestack.url;
+
+  it("ships an Antigravity plugin.json and mcp_config.json at the repo root", () => {
+    const manifest = JSON.parse(read("plugin.json"));
+    const mcpConfig = JSON.parse(read("mcp_config.json"));
+    expect(manifest.name).toBe("freestack");
+    expect(manifest.skills).toBe("./plugins/freestack/skills");
+    expect(mcpConfig.mcpServers.freestack.serverUrl).toBe(expectedMcpUrl);
+  });
+
+  it("ships a Cursor plugin manifest pointing at the generated skill and MCP config", () => {
+    const cursor = JSON.parse(read(".cursor-plugin/plugin.json"));
+    expect(cursor.name).toBe("freestack");
+    expect(cursor.skills).toBe("./plugins/freestack/skills/");
+    expect(cursor.mcpServers).toBe("./plugins/freestack/.mcp.json");
+  });
+
+  it("ships a Gemini CLI extension manifest pointing at <site>/mcp", () => {
+    const gemini = JSON.parse(read("gemini-extension.json"));
+    expect(gemini.name).toBe("freestack");
+    expect(gemini.mcpServers.freestack.httpUrl).toBe(expectedMcpUrl);
+  });
+});

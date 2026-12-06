@@ -12,6 +12,10 @@ pnpm-lock.yaml
 src/data/*.generated.json
 **/.generated/
 .claude-plugin/marketplace.json
+.cursor-plugin/
+gemini-extension.json
+mcp_config.json
+plugin.json
 plugins/
 
 # Data YAML is written by workflows and scripts (add-tool, label-check, import:lists,

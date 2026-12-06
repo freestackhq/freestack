@@ -1,0 +1,10 @@
+{
+  "name": "freestack",
+  "version": "0.0.1",
+  "description": "Check free-tier labels (limits, catches, can you sell, card needed) before your agent adds anything paid.",
+  "mcpServers": {
+    "freestack": {
+      "httpUrl": "https://freestack.kuyacarlo.dev/mcp"
+    }
+  }
+}
