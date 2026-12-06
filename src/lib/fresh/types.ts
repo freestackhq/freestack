@@ -183,3 +183,25 @@ export interface Part {
   /** Always shown in Build a stack, even when empty. */
   core?: boolean;
 }
+
+export type EventCategory = "hackathon" | "conference" | "workshop" | "meetup";
+export type EventAudience = "student" | "startup" | "indie" | "anyone";
+export type EventStatus = "active" | "past" | "upcoming";
+
+export interface Event {
+  id: string;
+  name: string;
+  org: string;
+  url: string;
+  date_start: string;
+  date_end: string | null;
+  location: string;
+  category: EventCategory;
+  audience: EventAudience;
+  featured_tools: string[];
+  description_short: string;
+  description_long: string;
+  image: string;
+  order: number;
+  status: EventStatus;
+}

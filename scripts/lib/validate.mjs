@@ -23,3 +23,16 @@ export function validateTool(tool) {
       `${e.instancePath || "/"} ${e.message}${e.params?.additionalProperty ? `: ${e.params.additionalProperty}` : ""}`,
   );
 }
+
+// ---------- Event validation ----------
+const eventSchema = JSON.parse(readFileSync(join(root, "schema/event.schema.json"), "utf8"));
+const eventCheck = ajv.compile(eventSchema);
+
+/** Errors for one event object, as "path message" strings. Empty when valid. */
+export function validateEvent(event) {
+  if (eventCheck(event)) return [];
+  return eventCheck.errors.map(
+    (e) =>
+      `${e.instancePath || "/"} ${e.message}${e.params?.additionalProperty ? `: ${e.params.additionalProperty}` : ""}`,
+  );
+}

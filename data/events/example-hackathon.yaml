@@ -1,0 +1,16 @@
+id: example-hackathon
+name: Example Hackathon 2025
+org: Example Org
+url: https://example.org
+date_start: 2025-06-15
+date_end: 2025-06-22
+location: Online
+category: hackathon
+audience: student
+featured_tools:
+  - neon
+  - cloudflare-workers-ai
+description_short: A sample hackathon event for testing the events feature.
+description_long: This is a placeholder event to test the events partnership feature. Participants can claim cloud credits, hosting, and AI tools for their projects.
+order: 1
+status: active

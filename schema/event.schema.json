@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "freestack event",
+  "type": "object",
+  "required": ["id", "name", "org", "url", "date_start", "category", "description_short"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "org": { "type": "string" },
+    "url": { "type": "string", "format": "uri" },
+    "date_start": { "type": "string", "format": "date" },
+    "date_end": { "type": ["string", "null"], "format": "date" },
+    "location": { "type": "string" },
+    "category": { "enum": ["hackathon", "conference", "workshop", "meetup"] },
+    "audience": { "enum": ["student", "startup", "indie", "anyone"] },
+    "featured_tools": { "type": "array", "items": { "type": "string" } },
+    "description_short": { "type": "string", "maxLength": 120 },
+    "description_long": { "type": "string" },
+    "image": { "type": "string", "format": "uri" },
+    "order": { "type": "integer", "minimum": 1 },
+    "status": { "enum": ["active", "past", "upcoming"] }
+  }
+}

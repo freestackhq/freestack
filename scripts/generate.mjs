@@ -20,7 +20,7 @@ import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
 
 import { aisleMax, scaleStep, RECHECK_DAYS, isSuggested } from "../src/lib/fresh/label.ts";
-import { validateTool } from "./lib/validate.mjs";
+import { validateTool, validateEvent } from "./lib/validate.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const fixture = Boolean(process.env.FREESTACK_DATA);
@@ -190,6 +190,20 @@ for (const { file, data } of yamlFiles("imported")) {
 }
 const allIds = new Set(tools.map((t) => t.id));
 
+// ---------- Events ----------
+const events = [];
+for (const { file, data } of yamlFiles("events")) {
+  const e = resolveRelative({ ...data }, file);
+  const errors = validateEvent(e);
+  if (errors.length) fail(`${file}: ${errors.join("; ")}`);
+  if (`events/${e.id}.yaml` !== file) fail(`${file}: id ${e.id} does not match the file name`);
+  // Validate featured_tools exist
+  for (const toolId of e.featured_tools || []) {
+    if (!allIds.has(toolId)) fail(`${file}: featured_tools references unknown tool ${toolId}`);
+  }
+  events.push(e);
+}
+
 // skip_if.use must point at a tool we list.
 for (const t of tools)
   for (const s of t.skip_if)
@@ -271,6 +285,7 @@ const snapshot = {
   aisles: aisles.map((a) => ({ ...a, max: maxByAisle[a.id] })),
   tools,
   lists,
+  events,
   situations: situations.list,
   defaultSituation: situations.default,
   parts,
