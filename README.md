@@ -3,7 +3,7 @@
 Directory of free developer tools, student unlocks, free public APIs, and AI models — with hard limits, eligibility, and commercial permissions. Numbers first.
 
 * **Domain**: set by `SITE_URL` (see [`.env.example`](.env.example)); nothing in the code names it
-* **Coverage**: 205 labeled tools in 31 aisles, plus 120 unlabeled entries from 7 awesome lists
+* **Coverage**: 203 labeled tools in 31 aisles, plus 1,028 unlabeled entries from 10 awesome lists
 * **GEO & AI**: `/llms.txt`, `/llms-full.txt`, a read-only MCP server at `/mcp`, and the `pick-free-stack` skill
 * **Stack**: Astro 7, Cloudflare Workers runtime
 

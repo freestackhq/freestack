@@ -110,5 +110,5 @@ Locally, lefthook runs the same checks before a commit and a push (README, "Deve
 
 1. Domain: an env var (`SITE_URL`), not code.
 2. Check a label and Add a tool: GitHub issue forms (sign-in by GitHub), processed by workflows.
-3. Awesome lists: every candidate list is checked; only lists whose license allows reuse are imported, with the license recorded in `data/imported/<list>.yaml`.
+3. Awesome lists: every candidate list is checked; only lists whose license allows reuse are imported, with the license recorded in `data/imported/<list>.yaml`. Unlicensed lists are skipped, except a facts-only import of names, URLs and aisle assignments (no prose), used for `itsfree` and `free-for-dev`; those files say so and entries are removed on request.
 4. Aisle metrics: each aisle measures what its tools list. Hosting is split into Sites and functions (`bandwidth_gb_month`) and Always-on servers (`ram_gb`); Email uses `emails_per_day`; Inference uses `requests_per_day`.

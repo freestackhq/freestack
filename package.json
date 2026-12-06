@@ -19,6 +19,7 @@
     "astro": "astro",
     "catalog:generate": "node scripts/generate.mjs",
     "import:lists": "node scripts/import-lists.mjs",
+    "import:free-for-dev": "node scripts/import-free-for-dev.mjs",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "format": "prettier --write .",
