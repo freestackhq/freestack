@@ -11,12 +11,20 @@ import { snapshot, tool } from "../../lib/fresh/catalog";
 
 export const prerender = true;
 
+export async function getStaticPaths() {
+  const snap = snapshot();
+  const events = snap.events || [];
+  return events.map((event) => ({
+    params: { id: event.id },
+  }));
+}
+
 const { id } = Astro.params;
 const snap = snapshot();
 const event = snap.events?.find((e) => e.id === id);
 
 if (!event) {
-  return Astro.redirect("/404", 404);
+  return Astro.redirect("/404");
 }
 
 // Resolve featured tools to their names
