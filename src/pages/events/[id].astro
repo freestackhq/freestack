@@ -1,0 +1,250 @@
+---
+/**
+ * Event detail page (template for writeups).
+ *
+ * This page displays a detailed writeup for a specific event.
+ * Currently a template - actual content will be added later.
+ */
+import Shell from "../../layouts/Shell.astro";
+import Icon from "../../components/fresh/Icon.astro";
+import { snapshot, tool } from "../../lib/fresh/catalog";
+
+export const prerender = true;
+
+const { id } = Astro.params;
+const snap = snapshot();
+const event = snap.events?.find((e) => e.id === id);
+
+if (!event) {
+  return Astro.redirect("/404", 404);
+}
+
+// Resolve featured tools to their names
+const featuredTools = (event.featured_tools || []).map((toolId) => tool(toolId)).filter((t) => t !== undefined);
+---
+
+<Shell title={`freestack: ${event.name}`}>
+  <div class="wrap">
+    <header class="event-header">
+      <div class="breadcrumb">
+        <a href="/">freestack</a>
+        <span class="sep">/</span>
+        <a href="/">Partner events</a>
+        <span class="sep">/</span>
+        <span>{event.name}</span>
+      </div>
+      <h1>{event.name}</h1>
+      <div class="event-meta">
+        <div class="meta-item">
+          <Icon name="calendar" size={18} />
+          <span>{event.date_start}</span>
+          {event.date_end && event.date_end !== event.date_start && (
+            <>
+              <span class="sep">–</span>
+              <span>{event.date_end}</span>
+            </>
+          )}
+        </div>
+        {event.location && (
+          <div class="meta-item">
+            <Icon name="location" size={18} />
+            <span>{event.location}</span>
+          </div>
+        )}
+        <div class="meta-item">
+          <span class="org">{event.org}</span>
+        </div>
+      </div>
+    </header>
+
+    <article class="event-content">
+      <section class="event-description">
+        <h2>About this event</h2>
+        <p>{event.description_long || event.description_short}</p>
+      </section>
+
+      {featuredTools.length > 0 && (
+        <section class="featured-tools">
+          <h2>Featured tools</h2>
+          <p>Participants can claim these free tiers for their projects:</p>
+          <ul class="tool-list">
+            {featuredTools.map((t) => (
+              <li>
+                <a href={`/${t.aisle}/${t.id}`}>{t.name}</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      <section class="event-writeup">
+        <h2>Event writeup</h2>
+        <p class="placeholder">
+          Writeup content for this event will be added here. This template shows the structure for featuring event
+          details, outcomes, and participant stories.
+        </p>
+      </section>
+
+      {event.url && (
+        <section class="event-cta">
+          <a href={event.url} target="_blank" rel="noopener noreferrer" class="btn btn-promo">
+            Visit event website
+            <Icon name="arrow-right" size={18} />
+          </a>
+        </section>
+      )}
+    </article>
+  </div>
+</Shell>
+
+<style>
+  .wrap {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 40px 16px 88px;
+  }
+
+  .event-header {
+    margin-bottom: 48px;
+  }
+
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+
+  .breadcrumb a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+
+  .breadcrumb a:hover {
+    color: var(--ink);
+    text-decoration: underline;
+  }
+
+  .breadcrumb .sep {
+    color: var(--muted);
+  }
+
+  .breadcrumb span:last-child {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  h1 {
+    margin: 0 0 24px;
+    font-weight: 900;
+    font-stretch: 62%;
+    font-size: clamp(48px, 6.4vw, 72px);
+    line-height: 1;
+  }
+
+  .event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  .meta-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .meta-item .org {
+    font-weight: 700;
+  }
+
+  .event-content {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .event-content h2 {
+    margin: 0 0 16px;
+    font-weight: 900;
+    font-stretch: 62%;
+    font-size: clamp(32px, 4vw, 40px);
+    line-height: 1;
+  }
+
+  .event-content p {
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 64ch;
+  }
+
+  .tool-list {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+  }
+
+  .tool-list li {
+    border-bottom: 1px solid var(--shelf);
+  }
+
+  .tool-list a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: var(--target);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .tool-list a:hover {
+    text-decoration: underline;
+  }
+
+  .placeholder {
+    color: var(--muted);
+    font-style: italic;
+  }
+
+  .event-cta {
+    margin-top: 24px;
+  }
+
+  .event-cta .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 52px;
+    padding: 0 28px;
+    font-size: 17px;
+  }
+
+  @media (max-width: 640px) {
+    .wrap {
+      padding: 24px 16px 64px;
+    }
+
+    h1 {
+      font-size: 44px;
+    }
+
+    .event-meta {
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .event-content h2 {
+      font-size: 32px;
+    }
+
+    .event-content p {
+      font-size: 15px;
+    }
+  }
+</style>

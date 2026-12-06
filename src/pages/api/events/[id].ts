@@ -1,6 +1,6 @@
 import type { APIRoute } from "astro";
-import { snapshot } from "../../../../lib/fresh/catalog";
-import { json, options } from "../../../../lib/http";
+import { snapshot } from "../../../lib/fresh/catalog";
+import { json, options } from "../../../lib/http";
 
 export const prerender = false;
 
