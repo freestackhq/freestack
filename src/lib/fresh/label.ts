@@ -137,7 +137,7 @@ export function strings(tool: Tool, now: Date) {
     case "imported":
       return {
         state,
-        text: `From ${tool.imported_from ?? "an awesome list"}. No numbers yet`,
+        text: `Unverified. From ${tool.imported_from ?? "an awesome list"}`,
         link: "Write its label",
       };
   }

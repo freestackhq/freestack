@@ -29,7 +29,7 @@ Claude Code should ask in the PR rather than guess, but these block whole phases
 1. **The domain.** Redirects, share links and the MCP URL need it (phases 0.5 and 6).
 2. **The metrics marked "decide" in `data/aisles.yaml`.** Hosting, Email and Inference (phase 0.3).
 3. **Check a label sign-in.** Anonymous with Turnstile or GitHub sign-in (phase 4.1).
-4. **Which awesome lists to import, and their licenses** (the unlabeled bin).
+4. **Which awesome lists to import, and their licenses** (the unverified list).
 
 ## 3. File the issues
 

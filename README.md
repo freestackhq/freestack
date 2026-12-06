@@ -3,7 +3,7 @@
 Directory of free developer tools, student unlocks, free public APIs, and AI models — with hard limits, eligibility, and commercial permissions. Numbers first.
 
 * **Domain**: set by `SITE_URL` (see [`.env.example`](.env.example)); nothing in the code names it
-* **Coverage**: 203 labeled tools in 31 aisles, plus 1,028 unlabeled entries from 10 awesome lists
+* **Coverage**: 203 labeled tools in 31 aisles, plus 1,028 unverified entries from 10 awesome lists
 * **GEO & AI**: `/llms.txt`, `/llms-full.txt`, a read-only MCP server at `/mcp`, and the `pick-free-stack` skill
 * **Stack**: Astro 7, Cloudflare Workers runtime
 
@@ -101,7 +101,7 @@ The one-time Prettier commit is listed in `.git-blame-ignore-revs`; run `git con
 
 ## Catalogs & Content
 
-Data lives in [`data/`](data/): one YAML file per tool in [`data/tools/`](data/tools/) (validated by [`schema/tool.schema.json`](schema/tool.schema.json)), aisles and their headline metric in [`data/aisles.yaml`](data/aisles.yaml), stack rules in [`data/rules.yaml`](data/rules.yaml), unlabeled entries from awesome lists in [`data/imported/`](data/imported/), and trust-loop state in [`data/state/`](data/state/). The old Markdown catalogs were migrated once; see [`docs/migration-report.md`](docs/migration-report.md).
+Data lives in [`data/`](data/): one YAML file per tool in [`data/tools/`](data/tools/) (validated by [`schema/tool.schema.json`](schema/tool.schema.json)), aisles and their headline metric in [`data/aisles.yaml`](data/aisles.yaml), stack rules in [`data/rules.yaml`](data/rules.yaml), unverified entries from awesome lists in [`data/imported/`](data/imported/), and trust-loop state in [`data/state/`](data/state/). The old Markdown catalogs were migrated once; see [`docs/migration-report.md`](docs/migration-report.md).
 
 ### Adding or Updating Tools
 

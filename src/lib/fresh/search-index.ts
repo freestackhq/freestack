@@ -44,7 +44,7 @@ export function buildSearchIndex(): SearchEntry[] {
     const a = getAisle(t.aisle);
     let sub: string;
     if (t.source === "imported") {
-      sub = `${a?.name ?? t.aisle}. From ${t.imported_from ?? "an awesome list"}. No numbers yet`;
+      sub = `${a?.name ?? t.aisle}. Unverified, from ${t.imported_from ?? "an awesome list"}. No numbers yet`;
     } else if (a) {
       const h = headline(t, a);
       sub = `${a.name}. ${h.known ? [h.big, h.sub].filter(Boolean).join(" ") : "Not listed"}`;

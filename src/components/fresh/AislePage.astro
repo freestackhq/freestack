@@ -12,13 +12,14 @@ import {
   aisles,
   checkHref,
   now as currentDate,
+  toolHref,
   tools as allTools,
   toolsInAisle,
   unlabeledInAisle,
   writeLabelHref,
 } from "../../lib/fresh/catalog";
 import { labelState } from "../../lib/fresh/label";
-import { MUST, countLine, labelsText, one } from "../../lib/fresh/aisle-page";
+import { MUST, aisleCountLine, labelsText, one } from "../../lib/fresh/aisle-page";
 import type { Aisle } from "../../lib/fresh/types";
 
 interface Props {
@@ -28,7 +29,7 @@ interface Props {
 const { aisle } = Astro.props;
 const now = currentDate();
 const list = toolsInAisle(aisle.id, now);
-const bin = unlabeledInAisle(aisle.id);
+const unverified = unlabeledInAisle(aisle.id);
 const noun = aisle.noun ?? "tools";
 const types = aisle.types ?? [];
 
@@ -40,7 +41,7 @@ const target =
   list.find((t) => labelState(t, now) === "unchecked") ??
   list.find((t) => ["overdue", "vendor-changed"].includes(labelState(t, now)));
 
-const BIN_SHOWN = 5;
+const UNVERIFIED_SHOWN = 5;
 const host = (url: string) => {
   try {
     return new URL(url).hostname.replace(/^www\./, "");
@@ -63,10 +64,14 @@ const data = {
   ),
 };
 const json = JSON.stringify(data).replace(/</g, "\\u003c");
-const binNoun = bin.length === 1 ? one(noun) : noun;
+const unverifiedNoun = unverified.length === 1 ? one(noun) : noun;
 ---
 
-<Shell title={`${aisle.name} · freestack`} description={countLine(list.length, noun, aisle.label)} aisle={aisle.id}>
+<Shell
+  title={`${aisle.name} · freestack`}
+  description={aisleCountLine(list.length, unverified.length, noun, aisle.label)}
+  aisle={aisle.id}
+>
   <div class="wrap page">
     <div class="head">
       <div class="head-main">
@@ -85,7 +90,7 @@ const binNoun = bin.length === 1 ? one(noun) : noun;
         </div>
       </div>
       <p class="count-line" data-count-line>
-        {countLine(list.length, noun, aisle.label)}
+        {aisleCountLine(list.length, unverified.length, noun, aisle.label)}
         {aisle.seeAlso && (
           <>
             {" "}
@@ -229,54 +234,60 @@ const binNoun = bin.length === 1 ? one(noun) : noun;
           <Label tool={t} now={now} level={2} />
         ))}
       </div>
-    </div>
 
-    {bin.length > 0 && (
-      <section class="bin" aria-labelledby="bin-h">
-        <div class="bin-head">
-          <h2 id="bin-h" class="title-md">
-            The unlabeled bin
-          </h2>
-          <p class="muted">
-            {bin.length} more {binNoun} pulled from community awesome lists. No limits checked yet, so{" "}
-            {bin.length === 1 ? "it is" : "they are"} search-only.
-          </p>
-        </div>
-        <ul class="bin-list">
-          {bin.slice(0, BIN_SHOWN).map((t) => (
-            <li data-bin={t.id}>
-              <span class="bin-name">{t.name}</span>
-              <span class="muted">{host(t.url)}</span>
-              <span class="bin-from muted">
-                From {t.imported_from ?? "an awesome list"}.{" "}
-                <a href={writeLabelHref(t)}>
-                  Write its label<span class="sr-only"> for {t.name}</span>
+      {unverified.length > 0 && (
+        <section class="unverified" aria-labelledby="unverified-h">
+          <div class="unverified-head">
+            <h2 id="unverified-h" class="title-md">
+              Unverified
+            </h2>
+            <p class="muted">
+              {unverified.length} more {unverifiedNoun} from community awesome lists. No limits checked yet, so{" "}
+              {unverified.length === 1 ? "it is" : "they are"} listed, not ranked.
+            </p>
+          </div>
+          <ul class="unverified-list">
+            {unverified.slice(0, UNVERIFIED_SHOWN).map((t) => (
+              <li data-unverified={t.id}>
+                <span class="tag-unverified">Unverified</span>
+                <a class="u-name" href={toolHref(t)}>
+                  {t.name}
                 </a>
-              </span>
-            </li>
-          ))}
-        </ul>
-        {bin.length > BIN_SHOWN && (
-          <details class="bin-more">
-            <summary>Show all {bin.length}</summary>
-            <ul class="bin-list">
-              {bin.slice(BIN_SHOWN).map((t) => (
-                <li data-bin={t.id}>
-                  <span class="bin-name">{t.name}</span>
-                  <span class="muted">{host(t.url)}</span>
-                  <span class="bin-from muted">
-                    From {t.imported_from ?? "an awesome list"}.{" "}
-                    <a href={writeLabelHref(t)}>
-                      Write its label<span class="sr-only"> for {t.name}</span>
+                <span class="muted">{host(t.url)}</span>
+                <span class="u-from muted">
+                  From {t.imported_from ?? "an awesome list"}.{" "}
+                  <a href={writeLabelHref(t)}>
+                    Write its label<span class="sr-only"> for {t.name}</span>
+                  </a>
+                </span>
+              </li>
+            ))}
+          </ul>
+          {unverified.length > UNVERIFIED_SHOWN && (
+            <details class="unverified-more">
+              <summary>Show all {unverified.length}</summary>
+              <ul class="unverified-list">
+                {unverified.slice(UNVERIFIED_SHOWN).map((t) => (
+                  <li data-unverified={t.id}>
+                    <span class="tag-unverified">Unverified</span>
+                    <a class="u-name" href={toolHref(t)}>
+                      {t.name}
                     </a>
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </details>
-        )}
-      </section>
-    )}
+                    <span class="muted">{host(t.url)}</span>
+                    <span class="u-from muted">
+                      From {t.imported_from ?? "an awesome list"}.{" "}
+                      <a href={writeLabelHref(t)}>
+                        Write its label<span class="sr-only"> for {t.name}</span>
+                      </a>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          )}
+        </section>
+      )}
+    </div>
   </div>
 
   <div role="region" aria-label="Compare tray" class="tray on-ink" data-tray hidden>
@@ -755,6 +766,7 @@ const binNoun = bin.length === 1 ? one(noun) : noun;
     display: grid;
   }
   .results[data-pending] .grid,
+  .results[data-pending] .unverified,
   .results[data-pending] [data-nomatch] {
     display: none;
   }
@@ -793,51 +805,63 @@ const binNoun = bin.length === 1 ? one(noun) : noun;
     font-size: 44px;
   }
 
-  /* Unlabeled bin */
-  .bin {
-    margin-top: 64px;
-    padding: 28px;
-    border: 3px dashed var(--rule);
+  /* Unverified: imported entries, listed after the ranked labels */
+  .unverified {
+    padding-top: 24px;
+    border-top: 3px solid var(--ink);
   }
-  .bin-head {
+  .unverified-head {
     display: flex;
     flex-wrap: wrap;
     gap: 8px 24px;
     align-items: baseline;
   }
-  .bin-head p {
+  .unverified-head p {
     margin: 0;
     font-size: 15px;
   }
-  .bin-list {
+  .unverified-list {
     list-style: none;
-    margin: 20px 0 0;
+    margin: 12px 0 0;
     padding: 0;
     font-size: 15px;
   }
-  .bin-list li {
+  .unverified-list li {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 6px 16px;
-    padding: 4px 0;
+    padding: 8px 0;
     border-top: 1px solid var(--rule);
   }
-  .bin-name {
+  .tag-unverified {
+    flex: 0 0 auto;
+    padding: 3px 6px 2px;
+    border: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .u-name {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--target);
     font-weight: 700;
     min-width: min(220px, 100%);
   }
-  .bin-from {
+  .u-from {
     margin-left: auto;
   }
-  .bin-from a {
+  .u-from a {
     display: inline-flex;
     align-items: center;
     min-height: var(--target);
     color: var(--ink);
     font-weight: 600;
   }
-  .bin-more summary {
+  .unverified-more summary {
     min-height: var(--target);
     display: flex;
     align-items: center;
@@ -1047,20 +1071,23 @@ const binNoun = bin.length === 1 ? one(noun) : noun;
     .state .state-title {
       font-size: 36px;
     }
-    .bin {
-      margin-top: 40px;
-      padding: 16px;
+    .unverified {
+      margin-top: 16px;
+      padding-top: 16px;
     }
     /* Long real names and hosts: stack name, host, source the same way every row. */
-    .bin-list li {
+    .unverified-list li {
       display: grid;
-      gap: 0;
-      padding-top: 10px;
+      gap: 2px;
+      padding-top: 12px;
     }
-    .bin-list li > span {
+    .unverified-list li > * {
       overflow-wrap: anywhere;
     }
-    .bin-from {
+    .tag-unverified {
+      justify-self: start;
+    }
+    .u-from {
       margin-left: 0;
     }
     .tray-list {
