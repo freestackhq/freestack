@@ -3,6 +3,7 @@ import {
   MAX_COMPARE,
   MUST,
   activeCount,
+  aisleCountLine,
   compareHref,
   countLine,
   crossAisle,
@@ -123,6 +124,13 @@ describe("copy", () => {
     expect(countLine(8, "databases", "free storage")).toBe("8 free databases, by free storage.");
     expect(countLine(1, "inference APIs", "requests")).toBe("1 free inference API, by requests.");
     expect(countLine(0, "hosts", "requests")).toBe("No labels here yet.");
+  });
+
+  it("count line with unverified entries", () => {
+    expect(aisleCountLine(13, 35, "databases", "free storage")).toBe("13 labeled · 35 unverified, by free storage.");
+    expect(aisleCountLine(1, 1, "databases", "free storage")).toBe("1 labeled · 1 unverified, by free storage.");
+    expect(aisleCountLine(8, 0, "databases", "free storage")).toBe("8 free databases, by free storage.");
+    expect(aisleCountLine(0, 0, "databases", "free storage")).toBe("No labels here yet.");
   });
 
   it("tray hint", () => {

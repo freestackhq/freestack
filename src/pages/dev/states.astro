@@ -14,7 +14,7 @@ const states = [
   { title: "Over 90 days", id: "supabase" },
   { title: "Change waiting for review", id: "d1" },
   { title: "Vendor page changed", id: "turso" },
-  { title: "From an awesome list", id: "xata-lite" },
+  { title: "Unverified (from an awesome list)", id: "xata-lite" },
 ].flatMap((s) => {
   const t = tool(s.id);
   return t ? [{ ...s, t }] : [];

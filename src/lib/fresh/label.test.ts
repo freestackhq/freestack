@@ -147,7 +147,7 @@ describe("strings", () => {
       "Neon changed its pricing page on 12 Nov",
     );
     expect(strings(make({ source: "imported", imported_from: "free-for-dev" }), NOW).text).toBe(
-      "From free-for-dev. No numbers yet",
+      "Unverified. From free-for-dev",
     );
   });
 });

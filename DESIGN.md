@@ -45,7 +45,7 @@ Top to bottom:
 | Overdue | Orange, "Checked 24 Jul. Due for a recheck", and "Recheck it" | Last check over 90 days old. Shown, never suggested. |
 | Change waiting for review | Light gray with a wrench, "A change is waiting for review" | Someone marked a line "Changed". Lasts until a maintainer applies or rejects it. |
 | Vendor changed | Navy with a yellow wrench, plus a "Recheck this label" link | The weekly scan saw the pricing page change |
-| From an awesome list | Gray "?" number, "From free-for-dev. No numbers yet" | Imported, unlabeled. Search only, no filters. |
+| Unverified | Gray "?" number, "Unverified. From free-for-dev" | Imported, unlabeled. Listed in the aisle, unranked; no filters. |
 
 Every strip is at least 44px tall, because most of them hold a link.
 

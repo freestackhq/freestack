@@ -92,10 +92,11 @@ const addToCompare = compareHref([t.id]);
           <span class="q" aria-hidden="true">
             ?
           </span>
-          <span class="muted">No numbers yet. From {t.imported_from ?? "an awesome list"}.</span>
+          <span class="muted">Unverified. No numbers yet. From {t.imported_from ?? "an awesome list"}.</span>
         </p>
         <p class="imp-copy">
-          Nobody has written its label. Until someone does, it shows up in search only, not in filters or stacks.
+          Nobody has written its label. Until someone does, it is listed here as unverified, but it is not in filters or
+          stacks.
         </p>
         <div class="actions">
           <a class="btn" href={writeLabelHref(t)}>

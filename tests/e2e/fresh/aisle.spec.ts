@@ -6,6 +6,7 @@ import { labelState } from "../../../src/lib/fresh/label";
 // Expected values come from the catalog, never from the boards.
 const db = aisle("databases")!;
 const dbTools = toolsInAisle("databases");
+const dbUnverified = unlabeledInAisle("databases");
 const grid = (page: Page) => page.locator("[data-grid]");
 const visibleIds = (page: Page) =>
   grid(page)
@@ -23,18 +24,32 @@ test.describe("aisle page, desktop (Aisle.dc.html)", () => {
     await expect(crumbs.getByRole("link", { name: "All aisles" })).toHaveAttribute("href", "/");
     await expect(crumbs).toContainText("Build");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Databases");
-    await expect(page.locator("[data-count-line]")).toContainText(`${dbTools.length} free databases, by free storage.`);
+    await expect(page.locator("[data-count-line]")).toContainText(
+      `${dbTools.length} labeled · ${dbUnverified.length} unverified, by free storage.`,
+    );
     await expect(page.locator("[data-count-line]").getByRole("link", { name: db.seeAlso!.name })).toHaveAttribute(
       "href",
       `/${db.seeAlso!.aisle}`,
     );
   });
 
-  test("grid follows the catalog order, imported entries stay out", async ({ page }) => {
+  test("grid follows the catalog order; unverified entries follow it unranked", async ({ page }) => {
     await page.goto("/databases");
     expect(await visibleIds(page)).toEqual(dbTools.map((t) => t.id));
-    for (const u of unlabeledInAisle("databases"))
-      await expect(grid(page).locator(`[data-tool="${u.id}"]`)).toHaveCount(0);
+    const section = page.getByRole("region", { name: "Unverified" });
+    await expect(section).toBeVisible();
+    for (const u of dbUnverified.slice(0, 5)) {
+      const row = section.locator(`[data-unverified="${u.id}"]`);
+      await expect(row).toContainText(u.name);
+      await expect(row.locator(".tag-unverified")).toHaveText("Unverified");
+      await expect(row.locator("a.u-name")).toHaveText(u.name);
+      await expect(row.locator("a.u-name")).toHaveAttribute("href", `/databases/${u.id}`);
+    }
+    if (dbUnverified.length > 5) {
+      await expect(section.getByText(`Show all ${dbUnverified.length}`)).toBeVisible();
+    }
+    // They are listed, never ranked in the label grid.
+    await expect(grid(page).locator(`[data-tool="${dbUnverified[0].id}"]`)).toHaveCount(0);
   });
 
   test("other aisles render, Claim Once aisles are not built here", async ({ page }) => {
@@ -206,22 +221,21 @@ test.describe("aisle page, desktop (Aisle.dc.html)", () => {
     await expect(toggle(page, a.id)).toHaveAttribute("aria-pressed", "true");
   });
 
-  test("unlabeled bin lists imported entries with Write its label, and ignores filters", async ({ page }) => {
-    const bin = unlabeledInAisle("databases");
+  test("unverified entries keep their source and Write its label, and ignore filters", async ({ page }) => {
     await page.goto("/databases?type=documents");
-    const section = page.getByRole("region", { name: "The unlabeled bin" });
+    const section = page.getByRole("region", { name: "Unverified" });
     await expect(section).toBeVisible();
-    for (const u of bin) {
-      const row = section.locator(`[data-bin="${u.id}"]`);
+    for (const u of dbUnverified.slice(0, 5)) {
+      const row = section.locator(`[data-unverified="${u.id}"]`);
       await expect(row).toContainText(u.name);
       await expect(row).toContainText(new URL(u.url).hostname);
       await expect(row.getByRole("link", { name: /Write its label/ })).toHaveAttribute("href", /^\/add\?/);
     }
   });
 
-  test("no bin when an aisle has no imported entries", async ({ page }) => {
-    await page.goto("/hosting");
-    await expect(page.getByRole("region", { name: "The unlabeled bin" })).toHaveCount(0);
+  test("no Unverified section when an aisle has no imported entries", async ({ page }) => {
+    await page.goto("/embeddings");
+    await expect(page.getByRole("region", { name: "Unverified" })).toHaveCount(0);
   });
 
   test("loading skeleton while URL filters apply, then could not load", async ({ page }) => {

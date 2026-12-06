@@ -22,9 +22,7 @@ test.describe("label states (States.dc.html)", () => {
       "Turso changed its pricing page on",
     );
     await expect(cell("turso").getByRole("link", { name: "Recheck this label" })).toBeVisible();
-    await expect(cell("xata-lite").locator('[data-state="imported"]')).toContainText(
-      "From free-for-dev. No numbers yet",
-    );
+    await expect(cell("xata-lite").locator('[data-state="imported"]')).toContainText("Unverified. From free-for-dev");
     await expect(cell("xata-lite").getByRole("link", { name: /Write its label/ })).toHaveAttribute("href", /^\/add\?/);
   });
 

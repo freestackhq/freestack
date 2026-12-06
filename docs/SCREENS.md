@@ -27,7 +27,7 @@ The canvas is laid out the same way as this file: main pages, side pages and sec
 - Headline metric from `aisles.yaml`. Labels sorted: Suggested, then checked, then the rest, by metric.
 - Filters live in the URL. Compare tray: starts empty, max 4, Clear, a message at the cap.
 - The check line above the grid: "N of M checked against the vendor's page." with a "Check one" link.
-- Unlabeled bin: imported entries, search-only, "Write its label".
+- Unverified: imported entries follow the ranked labels, unnumbered and tagged "Unverified", with "Write its label".
 - States: no matches (offer to drop one filter, with the count it would give), could not load, loading, compare across aisles. See `States.dc.html`.
 
 ### Tool
@@ -93,7 +93,7 @@ The canvas is laid out the same way as this file: main pages, side pages and sec
 | Overdue (over 90 days) | Orange, "Checked 24 Jul. Due for a recheck", "Recheck it" | Check a label |
 | Change waiting for review | Light gray, wrench, "A change is waiting for review" | the review item |
 | Vendor page changed | Navy, yellow wrench, "Neon changed its pricing page on 12 Nov", "Recheck this label" | Check a label |
-| From an awesome list | Gray "?", "From free-for-dev. No numbers yet", "Write its label" | Add a tool, prefilled |
+| Unverified (from an awesome list) | Gray "?", "Unverified. From free-for-dev", "Write its label" | Add a tool, prefilled |
 
 ## Shared rules for every screen
 

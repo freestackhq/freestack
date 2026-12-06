@@ -51,7 +51,7 @@ Every page issue is done when:
 
 ### 2.1 Aisle page **parallel**
 - Boards: `Aisle.dc.html`, `Phone.dc.html`, `PhoneSheet.dc.html`. Filters and tray in the URL.
-- Edge cases: no matches, could not load, loading, compare across aisles, unlabeled bin.
+- Edge cases: no matches, could not load, loading, compare across aisles, unverified entries.
 
 ### 2.2 Tool page **parallel**
 - Boards: `Tool.dc.html`, `PhoneTool.dc.html`.

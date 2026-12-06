@@ -161,7 +161,7 @@ test.describe("tool page, desktop", () => {
     const crumbs = page.getByRole("navigation", { name: "Breadcrumb" });
     await expect(crumbs.getByRole("link", { name: "Databases" })).toHaveAttribute("href", "/databases");
     await expect(crumbs).toContainText("From an awesome list");
-    await expect(page.locator("[data-imported]")).toContainText("No numbers yet. From free-for-dev.");
+    await expect(page.locator("[data-imported]")).toContainText("Unverified. No numbers yet. From free-for-dev.");
     await expect(page.locator("[data-imported]")).toContainText("Nobody has written its label.");
     await expect(page.getByRole("link", { name: "Write its label" })).toHaveAttribute(
       "href",

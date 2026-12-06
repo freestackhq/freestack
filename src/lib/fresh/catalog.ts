@@ -106,7 +106,7 @@ export function toolsInAisle(aisleId: string, at = now()): Tool[] {
   );
 }
 
-/** Imported, unlabeled entries for an aisle: search only, no filters. */
+/** Imported, unverified entries for an aisle: listed after the ranked labels, no filters. */
 export function unlabeledInAisle(aisleId: string): Tool[] {
   return data().tools.filter((t) => t.aisle === aisleId && t.source === "imported");
 }

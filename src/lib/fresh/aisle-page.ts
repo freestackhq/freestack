@@ -150,6 +150,13 @@ export function countLine(n: number, noun: string, metricLabel: string): string 
   return `${n} free ${n === 1 ? one(noun) : noun}, by ${metricLabel}.`;
 }
 
+/** "13 labeled · 35 unverified, by free storage." */
+export function aisleCountLine(labeled: number, unverified: number, noun: string, metricLabel: string): string {
+  if (unverified === 0) return countLine(labeled, noun, metricLabel);
+  const labels = labeled === 1 ? "1 labeled" : `${labeled} labeled`;
+  return `${labels} · ${unverified} unverified, by ${metricLabel}.`;
+}
+
 export function labelsText(n: number): string {
   return n === 1 ? "1 label" : `${n} labels`;
 }
