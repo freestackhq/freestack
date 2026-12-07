@@ -92,6 +92,29 @@ const countText = (n: number) => `${n} ${n === 1 ? "program" : "programs"} you c
             </div>
             <p class="big">{p.lasts_big}</p>
             <p class="sub">{p.lasts_sub}</p>
+            {t.who.length > 0 ? (
+              <p class="who">
+                Who can claim it:{" "}
+                {t.who
+                  .map((w) => {
+                    const wmap: Record<string, string> = {
+                      student_any_id: "Students, any ID",
+                      student_school_email: "Students, school email",
+                      anyone: "Anyone",
+                      startup_proof: "Startups, with proof",
+                    };
+                    return wmap[w] ?? w;
+                  })
+                  .join(", ")}
+              </p>
+            ) : null}
+            {p.limits.length > 0 ? (
+              <ul class="limits">
+                {p.limits.map((l) => (
+                  <li>{l}</li>
+                ))}
+              </ul>
+            ) : null}
             <ul class="perks">
               {p.perks.map((perk) => (
                 <li>{perk}</li>
@@ -311,6 +334,21 @@ const countText = (n: number) => `${n} ${n === 1 ? "program" : "programs"} you c
     font-size: 13px;
     font-weight: 600;
     line-height: 1.45;
+  }
+  .who {
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .limits {
+    margin: 8px 0 0;
+    padding: 10px 0 0 18px;
+    border-top: 1px solid var(--ink);
+    font-size: 13px;
+    line-height: 1.3;
+    display: grid;
+    align-content: start;
+    gap: 3px;
   }
   .catch {
     margin: 0;
