@@ -175,6 +175,16 @@ describe("search_tools", () => {
     expect(out.tools.some((t: { source: string }) => t.source === "imported")).toBe(false);
   });
 
+  it("excludes self_host tools (no hosted free tier)", () => {
+    const out = result("search_tools", { limit: 50 });
+    for (const t of out.tools) {
+      if (t.source !== "imported") {
+        const tool = catalog.tool(t.id);
+        if (tool) expect(tool.free_via).not.toBe("self_host");
+      }
+    }
+  });
+
   it("a situation keeps only tools that fit it", () => {
     for (const s of catalog.situations()) {
       const out = result("search_tools", { situation: s.id, limit: 50 });
@@ -277,6 +287,14 @@ describe("suggest_stack", () => {
       { part: "hosting", id: db.id, reason: "cannot fill this part" },
     ]);
     expect(out.picks).toEqual([]);
+  });
+
+  it("excludes self_host tools (no hosted free tier)", () => {
+    const out = result("suggest_stack", { situation: "indie" });
+    for (const p of out.picks) {
+      const tool = catalog.tool(p.id);
+      if (tool) expect(tool.free_via).not.toBe("self_host");
+    }
   });
 
   it("needs a known situation and known part keys", () => {

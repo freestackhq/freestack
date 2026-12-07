@@ -16,11 +16,18 @@ card: unknown
 cost: free
 catches: []
 use_if:
-  - You want the simplest possible self-hosted backend — one binary, no Docker required, zero monthly cost on a free-tier VPS — and your app is small-to-medium scale where SQLite's single-writer model is fine.
+  - You want the simplest possible self-hosted backend — one binary, no Docker
+    required, zero monthly cost on a free-tier VPS — and your app is
+    small-to-medium scale where SQLite's single-writer model is fine.
 skip_if:
-  - reason: Pick PocketBase when you want total ownership with no cloud dependency and your traffic fits one machine. Pick Supabase when you need horizontal scale, managed infra, and Postgres features.
+  - reason: Pick PocketBase when you want total ownership with no cloud dependency
+      and your traffic fits one machine. Pick Supabase when you need horizontal
+      scale, managed infra, and Postgres features.
     use: supabase
-  - reason: "Appwrite: Both are open-source BaaS. Pick PocketBase for radical simplicity (single Go binary, embed in your app). Pick Appwrite for a richer feature set (multiple function runtimes, team collaboration, managed cloud option)."
+  - reason: "Appwrite: Both are open-source BaaS. Pick PocketBase for radical
+      simplicity (single Go binary, embed in your app). Pick Appwrite for a
+      richer feature set (multiple function runtimes, team collaboration,
+      managed cloud option)."
 pricing_url: https://pocketbase.io
 verified_at: 2026-07-24
 verified_by: null
@@ -32,3 +39,4 @@ tags:
   - oss
   - baas
   - sqlite
+free_via: self_host

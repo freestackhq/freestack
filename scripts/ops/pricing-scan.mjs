@@ -84,9 +84,9 @@ export function serializeState(state) {
 }
 
 // ---------- Fetch + scan ----------
-/** Curated tools with a pricing page. Imported entries are skipped. */
+/** Curated tools with a pricing page. Imported entries are skipped. Self_host tools have no pricing page. */
 export function scannable(tools) {
-  return tools.filter((t) => t.pricing_url && t.source !== "imported");
+  return tools.filter((t) => t.pricing_url && t.source !== "imported" && t.free_via !== "self_host");
 }
 
 /**
