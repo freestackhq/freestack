@@ -31243,7 +31243,7 @@
       ],
       "region": null,
       "sell": "no",
-      "card": "unknown",
+      "card": "no",
       "cost": "student",
       "catches": [
         "Not for client work"
@@ -31258,8 +31258,8 @@
         }
       ],
       "pricing_url": "https://www.figma.com/education/apply",
-      "verified_at": null,
-      "verified_by": null,
+      "verified_at": "2026-12-07",
+      "verified_by": "kuyacarlo",
       "source": "catalog",
       "tagline": "Professional plan free for higher-ed students.",
       "about": "Professional plan free for higher-ed students.",
@@ -31278,9 +31278,6 @@
         "lasts": "Not listed",
         "claim_url": "https://www.figma.com/education/apply"
       },
-      "review_pending": true,
-      "review_issue": 44,
-      "review_opened": "2026-12-07",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
