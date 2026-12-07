@@ -94,6 +94,7 @@ The canvas is laid out the same way as this file: main pages, side pages and sec
 | Change waiting for review | Light gray, wrench, "A change is waiting for review" | the review item |
 | Vendor page changed | Navy, yellow wrench, "Neon changed its pricing page on 12 Nov", "Recheck this label" | Check a label |
 | Unverified (from an awesome list) | Gray "?", "Unverified. From free-for-dev", "Write its label" | Add a tool, prefilled |
+| Self-host only (`free_via: self_host`) | Label shows "No hosted free tier" instead of "?". Never suggested. | |
 
 ## Shared rules for every screen
 

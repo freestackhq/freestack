@@ -96,6 +96,10 @@ for (const { file, data } of yamlFiles("tools")) {
   if (`tools/${t.id}.yaml` !== file) fail(`${file}: id ${t.id} does not match the file name`);
   if (!aisleById.has(t.aisle)) fail(`${file}: unknown aisle ${t.aisle}`);
   if (t.metric === null && !t.metric_note) fail(`${file}: metric is null without a metric_note`);
+  // free_via: self_host must have an explanation (no hosted free tier)
+  if (t.free_via === "self_host" && !t.limits?.length && !t.metric_note) {
+    fail(`${file}: free_via self_host requires limits or metric_note explaining no hosted free tier`);
+  }
   tools.push(t);
 }
 const curatedIds = new Set(tools.map((t) => t.id));

@@ -106,6 +106,7 @@ export function headline(tool: Tool, aisle: Aisle): HeadlineParts {
   if (tool.source === "imported") return { big: "?", sub: null, known: false };
   if (tool.program) return { big: tool.program.lasts_big, sub: tool.program.lasts_sub, known: true };
   if (isUnlimited(tool)) return { big: "No limit", sub: tool.metric_note ?? null, known: true };
+  if (tool.free_via === "self_host") return { big: "No hosted free tier", sub: "Self-host only", known: false };
   if (tool.metric === null) return { big: "?", sub: "Not listed", known: false };
   const n = compactNumber(tool.metric);
   const { big, sub } = metricParts(n, aisle);

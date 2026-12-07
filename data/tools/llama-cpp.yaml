@@ -15,16 +15,21 @@ card: unknown
 cost: free
 catches: []
 use_if:
-  - You need maximum control over inference parameters, custom builds, or are embedding inference into a larger system.
+  - You need maximum control over inference parameters, custom builds, or are
+    embedding inference into a larger system.
 skip_if:
-  - reason: Llama.cpp is the engine; Ollama wraps it with model management and ease-of-use. Use llama.cpp directly for custom builds or performance tuning.
+  - reason: Llama.cpp is the engine; Ollama wraps it with model management and
+      ease-of-use. Use llama.cpp directly for custom builds or performance
+      tuning.
     use: ollama
 pricing_url: https://github.com/ggerganov/llama.cpp
 verified_at: null
 verified_by: null
 source: catalog
 tagline: The foundational C++ inference engine that Ollama and LM Studio are built on.
-about: The foundational C++ inference engine that Ollama and LM Studio are built on. Direct control over quantization, context length, batch size, GPU layers. Maximum performance tuning at the cost of more manual setup.
+about: The foundational C++ inference engine that Ollama and LM Studio are built
+  on. Direct control over quantization, context length, batch size, GPU layers.
+  Maximum performance tuning at the cost of more manual setup.
 api:
   base_url: http://localhost:8080/v1 (server mode)
   docs: https://github.com/ggerganov/llama.cpp
@@ -34,3 +39,4 @@ api:
   streaming: yes
   self_host: yes
   status: active
+free_via: self_host

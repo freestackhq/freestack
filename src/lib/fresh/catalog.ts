@@ -156,9 +156,12 @@ export interface PresetEntry extends PresetRow {
  * Preset rows for a situation. Rows whose tool is not checked are kept
  * (the page shows them) but flagged by labelState; the next data build
  * drops them. Returns [] when the situation has no valid preset.
+ * Excludes self_host tools (no hosted free tier).
  */
 export function preset(id: SituationId): PresetEntry[] {
-  return (SNAPSHOT.presets[id] ?? []).map((row) => ({ ...row, t: tool(row.tool)! })).filter((row) => row.t);
+  return (SNAPSHOT.presets[id] ?? [])
+    .map((row) => ({ ...row, t: tool(row.tool)! }))
+    .filter((row) => row.t && row.t.free_via !== "self_host");
 }
 
 export function presetIsValid(rows: PresetEntry[], at = now()): boolean {
@@ -200,9 +203,9 @@ export function partForJob(job: string): Part | undefined {
   return SNAPSHOT.parts.find((p) => p.label === job);
 }
 
-/** Labeled tools that can fill a part, in aisle order. */
+/** Labeled tools that can fill a part, in aisle order. Excludes self_host tools. */
 export function partOptions(p: Part, at = now()): Tool[] {
-  return toolsInAisle(p.aisle, at).filter((t) => !p.kinds || p.kinds.includes(t.kind));
+  return toolsInAisle(p.aisle, at).filter((t) => (!p.kinds || p.kinds.includes(t.kind)) && t.free_via !== "self_host");
 }
 
 /** Catch pages about a tool. */
