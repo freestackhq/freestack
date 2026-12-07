@@ -13,7 +13,7 @@ who:
   - student_school_email
 region: null
 sell: no
-card: unknown
+card: no
 cost: student
 catches:
   - Not for client work
@@ -23,8 +23,8 @@ skip_if:
   - reason: Starter caps you at 3 Figma files and 3 FigJam files per team; Education unlocks unlimited files, shared libraries, and dev-mode — the tools you actually need for group capstone work.
     use: figma-starter
 pricing_url: https://www.figma.com/education/apply
-verified_at: null
-verified_by: null
+verified_at: "2026-12-07"
+verified_by: kuyacarlo
 source: catalog
 tagline: Professional plan free for higher-ed students.
 about: Professional plan free for higher-ed students.
