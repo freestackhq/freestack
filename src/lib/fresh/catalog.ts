@@ -9,7 +9,7 @@
  */
 import generated from "../../data/catalog.generated.json" with { type: "json" };
 import { labelState, sortForAisle } from "./label";
-import type { Aisle, AisleGroup, Catch, Part, PresetRow, Situation, SituationId, Tool } from "./types";
+import type { Aisle, AisleGroup, Catch, Event, Part, PresetRow, Situation, SituationId, Tool } from "./types";
 
 export interface Snapshot {
   version: number;
@@ -26,6 +26,7 @@ export interface Snapshot {
     fetched_at?: string;
     count: number;
   }[];
+  events: Event[];
   situations: Situation[];
   defaultSituation: SituationId;
   parts: Part[];
@@ -208,4 +209,16 @@ export function partOptions(p: Part, at = now()): Tool[] {
 /** Catch pages about a tool. */
 export function catchesForTool(toolId: string): Catch[] {
   return data().catches.filter((c) => c.tool === toolId);
+}
+
+// ---------- Events ----------
+export function events(): Event[] {
+  return SNAPSHOT.events ?? [];
+}
+
+/** Active events, sorted by order then date. */
+export function activeEvents(): Event[] {
+  return events()
+    .filter((e) => e.status === "active")
+    .sort((a, b) => a.order - b.order || a.date_start.localeCompare(b.date_start));
 }
