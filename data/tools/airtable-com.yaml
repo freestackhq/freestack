@@ -1,0 +1,22 @@
+id: airtable-com
+name: Airtable
+kind: Spreadsheet/database hybrid
+url: https://airtable.com/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Online spreadsheet-database hybrid for team collaboration
+about: Airtable is an online spreadsheet-database hybrid with a low-code platform for building collaborative apps. Free tier includes 1,250 rows per base and 2GB attachment size.
+pricing_url: https://airtable.com/pricing
+source: catalog

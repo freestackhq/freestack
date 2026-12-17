@@ -1,0 +1,22 @@
+id: evalship
+name: Evalship
+kind: AI monitoring tool
+url: https://evalship.com/
+aisle: ai-tooling
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: AI monitoring and evaluation platform
+about: Evalship catches AI issues in production and on every pull request, and proposes the fix. Lightweight AI monitoring and evals.
+pricing_url: https://evalship.com/
+source: catalog

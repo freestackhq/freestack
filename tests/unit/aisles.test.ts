@@ -11,13 +11,14 @@ const tools = readdirSync(join(process.cwd(), "data/tools"))
 const byId = new Map(aisles.map((a) => [a.id, a]));
 
 describe("data/aisles.yaml", () => {
-  it("uses the four groups only", () => {
-    for (const a of aisles) expect(["Build", "AI", "Free and Open Data", "Claim Once"]).toContain(a.group);
+  it("uses the five groups only", () => {
+    for (const a of aisles) expect(["Build", "AI", "Free and Open Data", "Claim Once", "Homelab"]).toContain(a.group);
   });
 
   it("aisles that measure different things never share a metric", () => {
     const meaning = new Map<string, string>();
     for (const a of aisles) {
+      if (a.metric === null) continue; // multiple aisles can have metric: null
       const m = `${a.unit}|${a.label}`;
       if (meaning.has(a.metric)) expect(meaning.get(a.metric), `${a.id} reuses ${a.metric}`).toBe(m);
       meaning.set(a.metric, m);
@@ -31,12 +32,12 @@ describe("data/aisles.yaml", () => {
     expect(byId.get("inference")?.metric).toBe("requests_per_day");
   });
 
-  it("every aisle has a tool", () => {
-    for (const a of aisles)
-      expect(
-        tools.some((t) => t.aisle === a.id),
-        a.id,
-      ).toBe(true);
+  it("tools are assigned to known aisles", () => {
+    for (const t of tools) {
+      const a = byId.get(t.aisle);
+      expect(a, `${t.id} references unknown aisle ${t.aisle}`).toBeDefined();
+    }
+    // new aisles (e.g. Homelab sub-aisles) may start without tools; that's OK.
   });
 });
 

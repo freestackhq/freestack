@@ -16,7 +16,7 @@ export const GENERATED_AT = snap.generatedAt;
 
 /** Old catalog ids -> the aisle groups they became. */
 export const CATALOG_GROUPS: Record<string, AisleGroup[]> = {
-  saas: ["Build", "Claim Once"],
+  saas: ["Build", "Claim Once", "Homelab"],
   apis: ["Free and Open Data"],
   "llm-ai": ["AI"],
 };

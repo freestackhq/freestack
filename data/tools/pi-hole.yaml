@@ -1,0 +1,25 @@
+id: pi-hole
+name: Pi-hole
+kind: self-hosted
+url: https://pi-hole.net/
+aisle: homelab-network
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags:
+  - dns
+  - ad-blocking
+  - network
+tagline: Free network-wide ad blocking via DNS sinkhole
+about: Pi-hole is a DNS sinkhole that blocks ads and trackers at the network level. Runs on any hardware (Raspberry Pi, x86, Docker, Kubernetes.).
+pricing_url: https://pi-hole.net/
+source: catalog
