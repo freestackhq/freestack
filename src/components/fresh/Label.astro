@@ -108,6 +108,19 @@ const catchLine = tool.catches[0];
         </>
       )}
       {!imported && <Facts tool={tool} class="facts-row" />}
+      {tool.free_via === "both" && tool.self_hosted && (
+        <div class="self-host-block">
+          <p class="self-host-title">Run it yourself</p>
+          <p class="self-host-detail">
+            Deploy: {tool.self_hosted.deploy}
+            {tool.self_hosted.memory_mb && ` · ${tool.self_hosted.memory_mb} MB RAM`}
+            {tool.self_hosted.note && ` · ${tool.self_hosted.note}`}
+          </p>
+          <a href={tool.self_hosted.url} target="_blank" rel="noopener" class="self-host-link">
+            Self-host guide
+          </a>
+        </div>
+      )}
       {catchLine && !imported && (
         <p class="catch">
           <Icon name="wrench" />
@@ -262,6 +275,33 @@ const catchLine = tool.catches[0];
     margin-top: 14px;
     padding: 10px 18px;
     background: var(--fill);
+  }
+  .self-host-block {
+    margin: 14px 18px 0;
+    padding: 10px 12px;
+    background: var(--fill);
+    border: 1px solid var(--ink);
+  }
+  .self-host-title {
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--ink);
+  }
+  .self-host-detail {
+    margin: 0 0 8px;
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .self-host-link {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .self-host-link:hover {
+    text-decoration: underline;
   }
   .catch {
     margin: 0;
