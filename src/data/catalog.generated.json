@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-07T00:00:00.000Z",
+  "generatedAt": "2026-12-17T00:00:00.000Z",
   "aisles": [
     {
       "id": "databases",
@@ -181,6 +181,21 @@
       "max": 0
     },
     {
+      "id": "homelab",
+      "group": "Build",
+      "name": "Homelab",
+      "metric": "services",
+      "unit": "",
+      "label": "free services",
+      "noun": "homelab services",
+      "seeAlso": {
+        "text": "Servers that stay up are in",
+        "aisle": "servers",
+        "name": "Always-on servers"
+      },
+      "max": 0
+    },
+    {
       "id": "inference",
       "group": "AI",
       "name": "Inference APIs",
@@ -316,6 +331,76 @@
       "max": 0
     },
     {
+      "id": "homelab-network",
+      "group": "Homelab",
+      "name": "Network and DNS",
+      "metric": null,
+      "unit": "",
+      "label": "free network services",
+      "noun": "network services",
+      "max": 0
+    },
+    {
+      "id": "homelab-monitoring",
+      "group": "Homelab",
+      "name": "Monitoring and Observability",
+      "metric": null,
+      "unit": "",
+      "label": "free monitoring",
+      "noun": "monitoring tools",
+      "max": 0
+    },
+    {
+      "id": "homelab-storage",
+      "group": "Homelab",
+      "name": "Storage and Databases",
+      "metric": "storage_gb",
+      "unit": "GB",
+      "label": "free storage",
+      "noun": "storage services",
+      "max": 0
+    },
+    {
+      "id": "homelab-vpn",
+      "group": "Homelab",
+      "name": "VPN and Mesh",
+      "metric": null,
+      "unit": "",
+      "label": "free VPN",
+      "noun": "VPN services",
+      "max": 0
+    },
+    {
+      "id": "homelab-automation",
+      "group": "Homelab",
+      "name": "Automation and Workflows",
+      "metric": null,
+      "unit": "",
+      "label": "free automation",
+      "noun": "automation tools",
+      "max": 0
+    },
+    {
+      "id": "homelab-containers",
+      "group": "Homelab",
+      "name": "Containers and Orchestration",
+      "metric": null,
+      "unit": "",
+      "label": "free container hosts",
+      "noun": "container services",
+      "max": 0
+    },
+    {
+      "id": "homelab-selfhost",
+      "group": "Homelab",
+      "name": "Self-Hosted Applications",
+      "metric": null,
+      "unit": "",
+      "label": "free self-hosted apps",
+      "noun": "self-hosted apps",
+      "max": 0
+    },
+    {
       "id": "student-programs",
       "group": "Claim Once",
       "name": "Student programs",
@@ -361,6 +446,64 @@
     }
   ],
   "tools": [
+    {
+      "id": "8base-com",
+      "name": "8base",
+      "kind": "BaaS",
+      "url": "https://8base.com/",
+      "aisle": "databases",
+      "metric": null,
+      "metric_note": "no limit",
+      "limits": [],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "unknown",
+      "cost": "free",
+      "catches": [],
+      "use_if": [],
+      "skip_if": [],
+      "tags": [],
+      "tagline": "No-code backend platform with database, API, and auth",
+      "about": "8base is a no-code platform for building scalable applications with a database, GraphQL API, and authentication. Free tier includes 1GB storage and 1M records.",
+      "pricing_url": "https://8base.com/pricing",
+      "source": "catalog",
+      "scale": {
+        "kind": "unlimited",
+        "word": "Your own disk"
+      }
+    },
+    {
+      "id": "airtable-com",
+      "name": "Airtable",
+      "kind": "Spreadsheet/database hybrid",
+      "url": "https://airtable.com/",
+      "aisle": "databases",
+      "metric": null,
+      "metric_note": "no limit",
+      "limits": [],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "unknown",
+      "cost": "free",
+      "catches": [],
+      "use_if": [],
+      "skip_if": [],
+      "tags": [],
+      "tagline": "Online spreadsheet-database hybrid for team collaboration",
+      "about": "Airtable is an online spreadsheet-database hybrid with a low-code platform for building collaborative apps. Free tier includes 1,250 rows per base and 2GB attachment size.",
+      "pricing_url": "https://airtable.com/pricing",
+      "source": "catalog",
+      "scale": {
+        "kind": "unlimited",
+        "word": "Your own disk"
+      }
+    },
     {
       "id": "appwrite",
       "name": "Appwrite Cloud",
@@ -986,52 +1129,6 @@
         "step": 3,
         "word": "Medium"
       }
-    },
-    {
-      "id": "8base-com",
-      "name": "8base.com",
-      "kind": "From an awesome list",
-      "url": "https://www.8base.com/",
-      "aisle": "databases",
-      "metric": null,
-      "metric_note": "Not listed",
-      "limits": [],
-      "who": [],
-      "region": null,
-      "sell": "unknown",
-      "card": "unknown",
-      "catches": [],
-      "use_if": [],
-      "skip_if": [],
-      "pricing_url": "https://www.8base.com/",
-      "verified_at": null,
-      "verified_by": null,
-      "source": "imported",
-      "imported_from": "Free for Developers",
-      "imported_list": "free-for-dev"
-    },
-    {
-      "id": "airtable-com",
-      "name": "airtable.com",
-      "kind": "From an awesome list",
-      "url": "https://airtable.com/",
-      "aisle": "databases",
-      "metric": null,
-      "metric_note": "Not listed",
-      "limits": [],
-      "who": [],
-      "region": null,
-      "sell": "unknown",
-      "card": "unknown",
-      "catches": [],
-      "use_if": [],
-      "skip_if": [],
-      "pricing_url": "https://airtable.com/",
-      "verified_at": null,
-      "verified_by": null,
-      "source": "imported",
-      "imported_from": "Free for Developers",
-      "imported_list": "free-for-dev"
     },
     {
       "id": "aiven",
@@ -27452,6 +27549,35 @@
       }
     },
     {
+      "id": "evalship",
+      "name": "Evalship",
+      "kind": "AI monitoring tool",
+      "url": "https://evalship.com/",
+      "aisle": "ai-tooling",
+      "metric": null,
+      "metric_note": "no limit",
+      "limits": [],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "unknown",
+      "cost": "free",
+      "catches": [],
+      "use_if": [],
+      "skip_if": [],
+      "tags": [],
+      "tagline": "AI monitoring and evaluation platform",
+      "about": "Evalship catches AI issues in production and on every pull request, and proposes the fix. Lightweight AI monitoring and evals.",
+      "pricing_url": "https://evalship.com/",
+      "source": "catalog",
+      "scale": {
+        "kind": "unlimited",
+        "word": "Your own disk"
+      }
+    },
+    {
       "id": "exa",
       "name": "Exa",
       "kind": "Web search for agents",
@@ -27529,6 +27655,35 @@
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
+      }
+    },
+    {
+      "id": "future-agi",
+      "name": "Future AGI",
+      "kind": "AI infrastructure tool",
+      "url": "https://futureagi.com/",
+      "aisle": "ai-tooling",
+      "metric": null,
+      "metric_note": "no limit",
+      "limits": [],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "unknown",
+      "cost": "free",
+      "catches": [],
+      "use_if": [],
+      "skip_if": [],
+      "tags": [],
+      "tagline": "Infrastructure to own your intelligence",
+      "about": "Future AGI helps teams build, run, evaluate, observe and improve long-running AI agents. Build with Omega, our open-source framework, or your own.",
+      "pricing_url": "https://futureagi.com/",
+      "source": "catalog",
+      "scale": {
+        "kind": "unlimited",
+        "word": "Your own disk"
       }
     },
     {
@@ -27948,52 +28103,6 @@
       "source": "imported",
       "imported_from": "it's free.dev",
       "imported_list": "itsfree"
-    },
-    {
-      "id": "evalship",
-      "name": "Evalship",
-      "kind": "From an awesome list",
-      "url": "https://evalship.com/",
-      "aisle": "ai-tooling",
-      "metric": null,
-      "metric_note": "Not listed",
-      "limits": [],
-      "who": [],
-      "region": null,
-      "sell": "unknown",
-      "card": "unknown",
-      "catches": [],
-      "use_if": [],
-      "skip_if": [],
-      "pricing_url": "https://evalship.com/",
-      "verified_at": null,
-      "verified_by": null,
-      "source": "imported",
-      "imported_from": "Free for Developers",
-      "imported_list": "free-for-dev"
-    },
-    {
-      "id": "future-agi",
-      "name": "Future AGI",
-      "kind": "From an awesome list",
-      "url": "https://futureagi.com/",
-      "aisle": "ai-tooling",
-      "metric": null,
-      "metric_note": "Not listed",
-      "limits": [],
-      "who": [],
-      "region": null,
-      "sell": "unknown",
-      "card": "unknown",
-      "catches": [],
-      "use_if": [],
-      "skip_if": [],
-      "pricing_url": "https://futureagi.com/",
-      "verified_at": null,
-      "verified_by": null,
-      "source": "imported",
-      "imported_from": "Free for Developers",
-      "imported_list": "free-for-dev"
     },
     {
       "id": "keywords-ai",
@@ -30862,6 +30971,39 @@
       }
     },
     {
+      "id": "pi-hole",
+      "name": "Pi-hole",
+      "kind": "self-hosted",
+      "url": "https://pi-hole.net/",
+      "aisle": "homelab-network",
+      "metric": null,
+      "metric_note": "no limit",
+      "limits": [],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "unknown",
+      "cost": "free",
+      "catches": [],
+      "use_if": [],
+      "skip_if": [],
+      "tags": [
+        "dns",
+        "ad-blocking",
+        "network"
+      ],
+      "tagline": "Free network-wide ad blocking via DNS sinkhole",
+      "about": "Pi-hole is a DNS sinkhole that blocks ads and trackers at the network level. Runs on any hardware (Raspberry Pi, x86, Docker, Kubernetes.).",
+      "pricing_url": "https://pi-hole.net/",
+      "source": "catalog",
+      "scale": {
+        "kind": "unlimited",
+        "word": "Your own disk"
+      }
+    },
+    {
       "id": "1password-pack",
       "name": "1Password (Pack)",
       "kind": "Student offer",
@@ -33233,7 +33375,7 @@
       "license": "CC0-1.0",
       "license_url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis/blob/91863d8e7fa9a6dfe5092c7c1cd2f2cf846eccc5/LICENSE",
       "commit": "91863d8e7fa9a6dfe5092c7c1cd2f2cf846eccc5",
-      "fetched_at": "2026-11-13T12:18:29.668Z",
+      "fetched_at": "2026-12-17T17:57:50.294Z",
       "count": 6
     },
     {
@@ -33243,7 +33385,7 @@
       "license": "CC0-1.0",
       "license_url": "https://github.com/mnfst/awesome-free-llm-apis/blob/7fccf7d57bc96331f1f3cd7918e03363227608c7/license",
       "commit": "7fccf7d57bc96331f1f3cd7918e03363227608c7",
-      "fetched_at": "2026-11-13T12:18:29.668Z",
+      "fetched_at": "2026-12-17T17:57:50.294Z",
       "count": 8
     },
     {
@@ -33253,7 +33395,7 @@
       "license": "MIT",
       "license_url": "https://github.com/open-free-llm-api/awesome-freellm-apis/blob/ce5332685c9c078cdd58636e649a331ef9ef1e4c/LICENSE",
       "commit": "ce5332685c9c078cdd58636e649a331ef9ef1e4c",
-      "fetched_at": "2026-11-13T12:18:29.668Z",
+      "fetched_at": "2026-12-17T17:57:50.294Z",
       "count": 10
     },
     {
@@ -33283,7 +33425,7 @@
       "license": "MIT",
       "license_url": "https://github.com/wdhdev/free-for-life/blob/697b8d92db259ab25256b72daf50920dc5935b9c/LICENSE",
       "commit": "697b8d92db259ab25256b72daf50920dc5935b9c",
-      "fetched_at": "2026-11-13T12:18:29.668Z",
+      "fetched_at": "2026-12-17T17:57:50.294Z",
       "count": 16
     },
     {
@@ -33303,7 +33445,7 @@
       "license": "MIT",
       "license_url": "https://github.com/marcelscruz/public-apis/blob/38b654cb00a4b42e54b5e2a85b193a4ad3eff989/LICENSE",
       "commit": "38b654cb00a4b42e54b5e2a85b193a4ad3eff989",
-      "fetched_at": "2026-11-13T12:18:29.668Z",
+      "fetched_at": "2026-12-17T17:57:50.294Z",
       "count": 7
     },
     {
@@ -33313,7 +33455,7 @@
       "license": "MIT",
       "license_url": "https://github.com/public-apis/public-apis/blob/cb581147b5e7c808cc2db43c5c590b51679dd44c/LICENSE",
       "commit": "cb581147b5e7c808cc2db43c5c590b51679dd44c",
-      "fetched_at": "2026-11-13T12:18:29.668Z",
+      "fetched_at": "2026-12-17T17:57:50.294Z",
       "count": 14
     },
     {
@@ -33323,7 +33465,7 @@
       "license": "MIT",
       "license_url": "https://github.com/255kb/stack-on-a-budget/blob/81bcbd445b4dc00eaa190a7b27a1bdc072aadbbd/LICENSE.md",
       "commit": "81bcbd445b4dc00eaa190a7b27a1bdc072aadbbd",
-      "fetched_at": "2026-11-13T12:18:29.668Z",
+      "fetched_at": "2026-12-17T17:57:50.294Z",
       "count": 49
     }
   ],
