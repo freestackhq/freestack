@@ -1,0 +1,22 @@
+id: observability-analytics
+name: Observability Analytics
+kind: Monitoring tool
+url: https://observability-analytics.com/
+aisle: observability
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Observability and monitoring dashboard
+about: Observability Analytics provides a dashboard for monitoring system health, deployment frequency, and SRE metrics. Free tier includes 100 metrics and 1 user.
+pricing_url: https://observability-analytics.com/pricing
+source: catalog

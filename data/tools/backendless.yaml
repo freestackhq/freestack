@@ -1,0 +1,22 @@
+id: backendless
+name: Backendless
+kind: Database
+url: https://backendless.com/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: No-code backend platform
+about: Backendless is a no-code backend platform with free tier for databases. Free tier includes 1GB storage and 10K API calls per month.
+pricing_url: https://backendless.com/pricing
+source: catalog

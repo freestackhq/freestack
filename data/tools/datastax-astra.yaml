@@ -1,0 +1,22 @@
+id: datastax-astra
+name: DataStax Astra
+kind: Database
+url: https://www.datastax.com/cloud/databases
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Cassandra database
+about: DataStax Astra is a Cassandra database with free tier for cloud. Free tier includes 5GB storage and 1M operations per month.
+pricing_url: https://www.datastax.com/cloud/databases/pricing
+source: catalog

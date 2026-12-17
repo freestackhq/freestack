@@ -1,0 +1,22 @@
+id: leancloud
+name: LeanCloud
+kind: Database
+url: https://leancloud.cn/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: BaaS platform
+about: LeanCloud is a BaaS platform with free tier for app development. Free tier includes 1GB storage and 1M API calls per month.
+pricing_url: https://leancloud.cn/pricing
+source: catalog

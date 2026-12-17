@@ -1,0 +1,22 @@
+id: google-cloud-datastore
+name: Google Cloud Datastore
+kind: Database
+url: https://cloud.google.com/datastore
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: NoSQL document database
+about: Google Cloud Datastore is a NoSQL document database with free tier for app development. Free tier includes 1GB storage and 50K operations per month.
+pricing_url: https://cloud.google.com/datastore/pricing
+source: catalog

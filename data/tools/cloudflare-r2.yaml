@@ -1,0 +1,22 @@
+id: cloudflare-r2
+name: Cloudflare R2
+kind: Storage
+url: https://developers.cloudflare.com/r2/
+aisle: hosting
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Object storage for developers
+about: Cloudflare R2 is an object storage service that eliminates egress fees. Free tier includes 10GB storage and unlimited bandwidth.
+pricing_url: https://developers.cloudflare.com/r2/
+source: catalog

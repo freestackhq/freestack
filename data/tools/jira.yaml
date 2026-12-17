@@ -1,0 +1,22 @@
+id: jira
+name: Jira
+kind: Project management
+url: https://jira.atlassian.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Issue tracking and project management
+about: Jira is a issue tracking and project management tool. Free tier includes 10 users and 2GB attachment size.
+pricing_url: https://www.atlassian.com/software/jira/pricing
+source: catalog

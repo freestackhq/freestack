@@ -1,0 +1,22 @@
+id: elephantdb
+name: ElephantSQL
+kind: Database
+url: https://www.elephantsql.com/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: PostgreSQL hosting
+about: ElephantSQL is a PostgreSQL hosting service with free tier for development. Free tier includes 1GB storage and 10MB per query.
+pricing_url: https://www.elephantsql.com/pricing
+source: catalog

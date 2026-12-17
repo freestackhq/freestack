@@ -1,0 +1,22 @@
+id: newrelic
+name: New Relic
+kind: Observability
+url: https://newrelic.com/
+aisle: observability
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Observability platform
+about: New Relic is an observability platform with free tier for application monitoring. Free tier includes 100 GB/month and 1 million events.
+pricing_url: https://newrelic.com/pricing
+source: catalog

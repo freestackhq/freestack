@@ -1,0 +1,22 @@
+id: activepieces
+name: Activepieces
+kind: Automation platform
+url: https://www.activepieces.com/
+aisle: hosting
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Open source automation platform
+about: Activepieces is an open source automation platform with free tier for workflow automation. Free tier includes 1,000 operations per month and 5 active flows.
+pricing_url: https://activepieces.com/pricing
+source: catalog

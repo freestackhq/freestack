@@ -1,0 +1,22 @@
+id: github
+name: GitHub
+kind: Code hosting
+url: https://github.com/
+aisle: coding
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Code hosting platform
+about: GitHub is a code hosting platform with free tier for public and private repositories. Free tier includes unlimited public repositories and limited private repositories.
+pricing_url: https://github.com/pricing
+source: catalog

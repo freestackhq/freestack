@@ -1,0 +1,22 @@
+id: aikido-dev
+name: Aikido Dev
+kind: Security tool
+url: https://www.aikido.dev/
+aisle: security
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Security scanning and vulnerability detection
+about: Aikido Dev is a security scanning tool for developers. Free tier includes 10 scans per month and 1 project.
+pricing_url: https://www.aikido.dev/pricing
+source: catalog

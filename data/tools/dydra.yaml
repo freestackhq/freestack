@@ -1,0 +1,22 @@
+id: dydra
+name: Dydra
+kind: Database
+url: https://dydra.com/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Graph database
+about: Dydra is a graph database with free tier for development. Free tier includes 1GB storage and 10K triples per month.
+pricing_url: https://dydra.com/pricing
+source: catalog

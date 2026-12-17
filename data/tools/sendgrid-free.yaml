@@ -1,0 +1,22 @@
+id: sendgrid-free
+name: SendGrid Free
+kind: Email delivery
+url: https://sendgrid.com/free/
+aisle: email
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Transactional email API
+about: SendGrid Free is a transactional email API with free tier for sending emails. Free tier includes 100 emails per day.
+pricing_url: https://sendgrid.com/pricing
+source: catalog

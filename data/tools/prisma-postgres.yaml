@@ -1,0 +1,22 @@
+id: prisma-postgres
+name: Prisma Postgres
+kind: Database
+url: https://www.prisma.io/postgres/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: PostgreSQL database
+about: Prisma Postgres is a PostgreSQL database with free tier for app development. Free tier includes 1GB storage and 10K API calls per month.
+pricing_url: https://www.prisma.io/postgres/pricing
+source: catalog

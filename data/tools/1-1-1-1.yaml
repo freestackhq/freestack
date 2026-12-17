@@ -1,0 +1,22 @@
+id: 1-1-1-1
+name: 1.1.1.1
+kind: DNS resolver
+url: https://developers.cloudflare.com/1.1.1.1/
+aisle: security
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: DNS resolver for privacy
+about: 1.1.1.1 is a DNS resolver that provides privacy-first internet browsing. Free tier includes unlimited queries and no logging.
+pricing_url: https://developers.cloudflare.com/1.1.1.1/
+source: catalog

@@ -1,0 +1,22 @@
+id: cratedb
+name: CrateDB
+kind: Database
+url: https://www.cratedb.com/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: SQL database for time series and event data
+about: CrateDB is a SQL database for time series and event data with free tier for cloud. Free tier includes 1GB storage and 1M rows per month.
+pricing_url: https://www.cratedb.com/pricing
+source: catalog

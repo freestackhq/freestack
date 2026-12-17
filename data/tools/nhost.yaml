@@ -1,0 +1,22 @@
+id: nhost
+name: Nhost
+kind: Database
+url: https://nhost.io/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Supabase alternative
+about: Nhost is a Supabase alternative with free tier for app development. Free tier includes 1GB storage and 1M API calls per month.
+pricing_url: https://nhost.io/pricing
+source: catalog

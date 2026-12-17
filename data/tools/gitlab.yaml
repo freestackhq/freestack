@@ -1,0 +1,22 @@
+id: gitlab
+name: GitLab
+kind: Code hosting
+url: https://gitlab.com/
+aisle: coding
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: DevOps platform
+about: GitLab is a DevOps platform with free tier for source code management and CI/CD. Free tier includes unlimited private repositories and CI/CD minutes.
+pricing_url: https://about.gitlab.com/pricing
+source: catalog

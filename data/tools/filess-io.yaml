@@ -1,0 +1,22 @@
+id: filess-io
+name: filess.io
+kind: Database
+url: https://filess.io/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: File-based database
+about: filess.io is a file-based database with free tier for development. Free tier includes 1GB storage and 1K files.
+pricing_url: https://filess.io/pricing
+source: catalog

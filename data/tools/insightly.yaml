@@ -1,0 +1,22 @@
+id: insightly
+name: Insightly
+kind: CRM
+url: https://www.insightly.com/
+aisle: observability
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: CRM with project management
+about: Insightly is a CRM with project management features. Free tier includes 2 users and 2,000 contacts.
+pricing_url: https://www.insightly.com/pricing
+source: catalog

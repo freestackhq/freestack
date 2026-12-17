@@ -1,0 +1,22 @@
+id: revive-db
+name: ReviveDB
+kind: Database
+url: https://revivedb.com/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Database backup
+about: ReviveDB is a database backup service with free tier for app development. Free tier includes 1GB storage and 1K backups per month.
+pricing_url: https://revivedb.com/pricing
+source: catalog

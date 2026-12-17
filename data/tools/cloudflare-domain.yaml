@@ -1,0 +1,22 @@
+id: cloudflare-domain
+name: Cloudflare Domain
+kind: Security tool
+url: https://developers.cloudflare.com/domain/
+aisle: security
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Domain security and management
+about: Cloudflare Domain is a domain security and management tool. Free tier includes 1 domain and basic security features.
+pricing_url: https://developers.cloudflare.com/domain/
+source: catalog

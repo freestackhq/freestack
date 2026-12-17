@@ -1,0 +1,22 @@
+id: aiven
+name: Aiven
+kind: Database
+url: https://aiven.io/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Managed open source databases
+about: Aiven provides managed open source databases (PostgreSQL, MySQL, Redis, Kafka). Free tier includes 1GB storage and 1GB bandwidth.
+pricing_url: https://aiven.io/pricing
+source: catalog

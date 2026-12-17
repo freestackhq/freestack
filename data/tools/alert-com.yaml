@@ -1,0 +1,22 @@
+id: alert-com
+name: Alert
+kind: Monitoring tool
+url: https://alert.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Team alerting and incident management
+about: Alert is a team alerting and incident management platform with free tier for small teams. Free tier includes 100 alerts per month and 5 team members.
+pricing_url: https://alert.com/pricing
+source: catalog
