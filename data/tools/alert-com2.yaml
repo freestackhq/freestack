@@ -1,0 +1,22 @@
+id: alert-com2
+name: Alert2
+kind: Monitoring tool
+url: https://alert.com/
+aisle: observability
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Team alerting platform
+about: Alert is a team alerting platform with free tier for incident management. Free tier includes 50 alerts per month and 10 team members.
+pricing_url: https://alert.com/pricing
+source: catalog

@@ -1,0 +1,22 @@
+id: 8base-com
+name: 8base
+kind: BaaS
+url: https://8base.com/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: No-code backend platform with database, API, and auth
+about: 8base is a no-code platform for building scalable applications with a database, GraphQL API, and authentication. Free tier includes 1GB storage and 1M records.
+pricing_url: https://8base.com/pricing
+source: catalog

@@ -1,0 +1,22 @@
+id: future-agi
+name: Future AGI
+kind: AI infrastructure tool
+url: https://futureagi.com/
+aisle: ai-tooling
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Infrastructure to own your intelligence
+about: Future AGI helps teams build, run, evaluate, observe and improve long-running AI agents. Build with Omega, our open-source framework, or your own.
+pricing_url: https://futureagi.com/
+source: catalog

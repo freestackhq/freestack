@@ -1,0 +1,22 @@
+id: mailerlite
+name: MailerLite
+kind: Email marketing
+url: https://www.mailerlite.com/
+aisle: email
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Email marketing platform
+about: MailerLite is an email marketing platform with free tier for newsletters. Free tier includes 1,000 subscribers and 12,000 emails per month.
+pricing_url: https://www.mailerlite.com/pricing
+source: catalog

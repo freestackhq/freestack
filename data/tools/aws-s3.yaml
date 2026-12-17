@@ -1,0 +1,22 @@
+id: aws-s3
+name: AWS S3
+kind: Storage
+url: https://aws.amazon.com/s3/
+aisle: hosting
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Object storage
+about: Amazon S3 is an object storage service with free tier for developers. Free tier includes 5GB storage and 20,000 GET requests per month.
+pricing_url: https://aws.amazon.com/s3/pricing
+source: catalog

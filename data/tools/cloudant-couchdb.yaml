@@ -1,0 +1,22 @@
+id: cloudant-couchdb
+name: Cloudant CouchDB
+kind: Database
+url: https://www.ibm.com/cloud/databases
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Document database
+about: Cloudant CouchDB is a document database with free tier for app development. Free tier includes 1GB storage and 1M operations per month.
+pricing_url: https://www.ibm.com/cloud/databases/pricing
+source: catalog

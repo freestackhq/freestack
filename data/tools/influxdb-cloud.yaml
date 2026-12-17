@@ -1,0 +1,22 @@
+id: influxdb-cloud
+name: InfluxDB Cloud
+kind: Database
+url: https://www.influxdata.com/cloud/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Time series database
+about: InfluxDB Cloud is a time series database with free tier for app development. Free tier includes 10MB storage and 1M write points per month.
+pricing_url: https://www.influxdata.com/cloud/pricing
+source: catalog

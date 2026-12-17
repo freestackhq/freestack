@@ -1,0 +1,22 @@
+id: 3cols
+name: 3cols
+kind: UI toolkit
+url: https://3cols.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: UI component library for faster design
+about: 3cols is a UI component library with pre-built blocks and sections for faster website design. Free tier includes unlimited projects and components.
+pricing_url: https://3cols.com/pricing
+source: catalog

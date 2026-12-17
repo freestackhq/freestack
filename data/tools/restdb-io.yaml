@@ -1,0 +1,22 @@
+id: restdb-io
+name: restdb.io
+kind: Database
+url: https://restdb.io/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: No-code database
+about: restdb.io is a no-code database with free tier for app development. Free tier includes 1GB storage and 1K records per month.
+pricing_url: https://restdb.io/pricing
+source: catalog

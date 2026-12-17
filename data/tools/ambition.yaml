@@ -1,0 +1,22 @@
+id: ambition
+name: Ambition
+kind: Sales productivity
+url: https://ambition.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Sales productivity platform
+about: Ambition is a sales productivity platform that motivates reps with real-time leaderboards and performance tracking. Free tier includes 1 user and 100 activities per month.
+pricing_url: https://ambition.com/pricing
+source: catalog

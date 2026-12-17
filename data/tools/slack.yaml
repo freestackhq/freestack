@@ -1,0 +1,22 @@
+id: slack
+name: Slack
+kind: Chat
+url: https://slack.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Team communication platform
+about: Slack is a team communication platform with free tier for messaging and file sharing. Free tier includes 10,000 messages per month and 5GB file storage.
+pricing_url: https://slack.com/pricing
+source: catalog

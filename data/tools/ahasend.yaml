@@ -1,0 +1,22 @@
+id: ahasend
+name: AhaSend
+kind: Email delivery
+url: https://ahasend.com/
+aisle: email
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Transactional email service
+about: AhaSend is a transactional email service with free tier for sending emails. Free tier includes 300 emails per month and 1 sender.
+pricing_url: https://ahasend.com/pricing
+source: catalog

@@ -119,6 +119,15 @@
   label: free seats
   noun: team tools
 
+- id: homelab
+  group: Build
+  name: Homelab
+  metric: services
+  unit: ""
+  label: free services
+  noun: homelab services
+  seeAlso: { text: "Servers that stay up are in", aisle: servers, name: Always-on servers }
+
 # ---------- AI ----------
 - id: inference
   group: AI
@@ -214,6 +223,56 @@
   unit: ""
   label: free usage
   noun: campus tools
+
+- id: homelab-network
+  group: Homelab
+  name: Network and DNS
+  metric: null
+  unit: ""
+  label: free network services
+  noun: network services
+- id: homelab-monitoring
+  group: Homelab
+  name: Monitoring and Observability
+  metric: null
+  unit: ""
+  label: free monitoring
+  noun: monitoring tools
+- id: homelab-storage
+  group: Homelab
+  name: Storage and Databases
+  metric: storage_gb
+  unit: GB
+  label: free storage
+  noun: storage services
+- id: homelab-vpn
+  group: Homelab
+  name: VPN and Mesh
+  metric: null
+  unit: ""
+  label: free VPN
+  noun: VPN services
+- id: homelab-automation
+  group: Homelab
+  name: Automation and Workflows
+  metric: null
+  unit: ""
+  label: free automation
+  noun: automation tools
+- id: homelab-containers
+  group: Homelab
+  name: Containers and Orchestration
+  metric: null
+  unit: ""
+  label: free container hosts
+  noun: container services
+- id: homelab-selfhost
+  group: Homelab
+  name: Self-Hosted Applications
+  metric: null
+  unit: ""
+  label: free self-hosted apps
+  noun: self-hosted apps
 
 # ---------- Claim Once ----------
 # duration is in months. Program labels show it as "2 yrs" (program.lasts_big).

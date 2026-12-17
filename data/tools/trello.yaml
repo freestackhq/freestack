@@ -1,0 +1,22 @@
+id: trello
+name: Trello
+kind: Project management
+url: https://trello.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Visual project management
+about: Trello is a visual project management tool with free tier for boards and cards. Free tier includes 10 boards and unlimited cards.
+pricing_url: https://trello.com/pricing
+source: catalog

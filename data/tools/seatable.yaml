@@ -1,0 +1,22 @@
+id: seatable
+name: SeaTable
+kind: Database
+url: https://www.seatable.io/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Airtable alternative
+about: SeaTable is an Airtable alternative with free tier for app development. Free tier includes 1GB storage and 1K rows per month.
+pricing_url: https://www.seatable.io/pricing
+source: catalog

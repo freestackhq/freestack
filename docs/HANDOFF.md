@@ -69,3 +69,13 @@ Phases 0 and 1 come first, because every page uses the data and the label. After
 - Is every state and edge case in `docs/SCREENS.md` tested?
 - Does it work at 390px without sideways scroll, with 44px targets and visible focus?
 - Are the boards' sample numbers kept out of the code?
+
+## 6. User Stories and Journeys (mentor request)
+
+The mentor requested comprehensive user stories and journeys covering beginner, student, indie builder, expert, startup founder, DevOps, and designer roles. These are documented in two files:
+
+- **`docs/USER_STORIES.md`** — template with `As a …, I want …, so that …` stories for each role and each core flow (Discover free tools, Build a $0 stack, Check a tool's label). Includes acceptance criteria and a "How to add a new story" section.
+
+- **`docs/user-journeys.md`** — three numbered journeys (Discover a free database, Build a $0 stack, Check a tool's label) with 6‑8 steps each, explicitly mapping roles at each step.
+
+Both files were created on 2026‑12‑18 as part of the audit tracked in `docs/audit-tracking.md`. When implementing new pages or flows, reference these documents to keep the user experience consistent across all roles.

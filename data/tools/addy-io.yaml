@@ -1,0 +1,22 @@
+id: addy-io
+name: addy.io
+kind: Email forwarding
+url: https://addy.io/
+aisle: email
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Email forwarding and aliasing
+about: addy.io is an email forwarding and aliasing service. Free tier includes 3 email aliases and 1GB storage.
+pricing_url: https://addy.io/pricing
+source: catalog

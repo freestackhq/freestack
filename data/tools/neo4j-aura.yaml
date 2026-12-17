@@ -1,0 +1,22 @@
+id: neo4j-aura
+name: Neo4j Aura
+kind: Database
+url: https://neo4j.com/cloud/aura/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Graph database
+about: Neo4j Aura is a graph database with free tier for app development. Free tier includes 1GB storage and 10K read operations per month.
+pricing_url: https://neo4j.com/cloud/aura/pricing
+source: catalog

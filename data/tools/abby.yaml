@@ -1,0 +1,22 @@
+id: abby
+name: Abby
+kind: AI assistant
+url: https://www.tryabby.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: AI assistant for team collaboration
+about: Abby is an AI assistant designed for team collaboration, helping with tasks, answers, and workflow automation. Free tier includes 1,000 messages per month.
+pricing_url: https://www.tryabby.com/
+source: catalog

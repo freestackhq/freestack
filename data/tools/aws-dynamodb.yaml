@@ -1,0 +1,22 @@
+id: aws-dynamodb
+name: AWS DynamoDB
+kind: Database
+url: https://aws.amazon.com/dynamodb/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: NoSQL database
+about: Amazon DynamoDB is a NoSQL database service with free tier for development. Free tier includes 25GB storage and 1M write requests per month.
+pricing_url: https://aws.amazon.com/dynamodb/pricing
+source: catalog

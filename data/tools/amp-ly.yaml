@@ -1,0 +1,22 @@
+id: amp-ly
+name: AMP
+kind: Analytics
+url: https://amp-ly.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Team analytics dashboard
+about: AMP is a team analytics dashboard for tracking metrics, deployment frequency, and DORA metrics. Free tier includes 3 projects and 1 user.
+pricing_url: https://amp-ly.com/pricing
+source: catalog

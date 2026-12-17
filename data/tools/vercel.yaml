@@ -1,0 +1,22 @@
+id: vercel
+name: Vercel
+kind: Hosting
+url: https://vercel.com/
+aisle: hosting
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Frontend hosting platform
+about: Vercel is a frontend cloud platform for static sites and Serverless Functions. Free tier includes 100GB bandwidth and 100GB serverless functions.
+pricing_url: https://vercel.com/pricing
+source: catalog

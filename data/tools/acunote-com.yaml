@@ -1,0 +1,22 @@
+id: acunote-com
+name: acunote.com
+kind: Project management
+url: https://www.acunote.com/
+aisle: team
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Project management tool with Agile boards
+about: acunote.com is a project management tool with Agile boards, backlog management, and team collaboration features. Free tier includes unlimited projects and tasks.
+pricing_url: https://www.acunote.com/pricing
+source: catalog

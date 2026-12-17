@@ -1,0 +1,22 @@
+id: cockroachdb
+name: CockroachDB
+kind: Database
+url: https://www.cockroachlabs.cloud/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Distributed SQL database
+about: CockroachDB is a distributed SQL database with free tier for global deployments. Free tier includes 90 days free storage and 10K write requests per month.
+pricing_url: https://www.cockroachlabs.cloud/pricing
+source: catalog

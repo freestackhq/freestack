@@ -1,0 +1,22 @@
+id: datadog
+name: Datadog
+kind: Monitoring
+url: https://www.datadoghq.com/
+aisle: observability
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Monitoring and analytics platform
+about: Datadog is a monitoring and analytics platform for cloud applications. Free tier includes 1 host and 100 metrics.
+pricing_url: https://www.datadoghq.com/pricing
+source: catalog

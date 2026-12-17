@@ -1,0 +1,22 @@
+id: simperium-com
+name: simperium.com
+kind: Database
+url: https://simperium.com/
+aisle: databases
+metric: null
+metric_note: no limit
+limits: []
+who:
+  - anyone
+region: null
+sell: unknown
+card: unknown
+cost: free
+catches: []
+use_if: []
+skip_if: []
+tags: []
+tagline: Data sync
+about: simperium.com is a data sync service with free tier for app development. Free tier includes 100K events per month.
+pricing_url: https://simperium.com/pricing
+source: catalog
