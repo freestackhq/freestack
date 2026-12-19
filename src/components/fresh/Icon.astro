@@ -19,7 +19,10 @@ export type IconName =
   | "plus"
   | "external"
   | "unknown"
-  | "filter";
+  | "filter"
+  | "calendar"
+  | "location"
+  | "arrow-right";
 
 interface Props {
   name: IconName;
@@ -46,6 +49,9 @@ const W: Record<IconName, number> = {
   external: 2.6,
   unknown: 2.4,
   filter: 2.6,
+  calendar: 2,
+  location: 2.2,
+  "arrow-right": 2.6,
 };
 ---
 
@@ -106,4 +112,18 @@ const W: Record<IconName, number> = {
     </>
   )}
   {name === "filter" && <path d="M4 6h16M7 12h10M10 18h4" />}
+  {name === "calendar" && (
+    <>
+      <rect x="4" y="5" width="16" height="15" rx="2" />
+      <path d="M4 9h16" />
+      <path d="M8 3v3M16 3v3" />
+    </>
+  )}
+  {name === "location" && (
+    <>
+      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+      <circle cx="12" cy="9" r="2.5" />
+    </>
+  )}
+  {name === "arrow-right" && <path d="M5 12h14M12 5l7 7-7 7" />}
 </svg>
