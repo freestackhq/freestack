@@ -31226,6 +31226,59 @@
       }
     },
     {
+      "id": "edu-52it-de",
+      "name": "edu.52it.de Student Resources Hub",
+      "kind": "Student catalog",
+      "url": "https://edu.52it.de/en",
+      "aisle": "student-programs",
+      "metric": null,
+      "metric_note": "317 offers across 9 categories (as of Dec 2026)",
+      "limits": [],
+      "who": [
+        "student_school_email"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "unknown",
+      "cost": "student",
+      "catches": [],
+      "use_if": [
+        "You want a searchable index of official student/teacher offers with verified links",
+        "You're looking for cloud, AI, design, or dev tools with student discounts"
+      ],
+      "skip_if": [],
+      "pricing_url": "https://edu.52it.de/en",
+      "verified_at": null,
+      "verified_by": null,
+      "source": "catalog",
+      "tagline": "Index of 317 official student & teacher offers across 9 categories",
+      "about": "Official student and teacher perks hub with 317 live offers across 9 categories:\nAI Assistants (43), Developer Tools (62), Cloud & Hosting (30), Productivity (61),\nDesign & Creative (31), Learning & Research (39), Security & Privacy (23),\nEntertainment (14), Shopping & Living (14).\n\nNot affiliated with listed brands. Eligibility, pricing and dates are set by each provider.\nLast updated: Dec 5, 2026.\n\nKey featured offers include: GitHub Student Developer Pack (61 partner offers),\nJetBrains Free License for Students, Figma Education, Canva Education,\nNotion Education Edition, Azure for Students ($100 credit/12mo),\nGoogle Gemini Student Plan (12 months), Microsoft 365 Education (50% off).\n\nBrowse by category, benefit type, or teacher eligibility. Sort by popularity or date added.\nSubmit new offers for verification.",
+      "program": {
+        "order": 15,
+        "lasts_big": "?",
+        "lasts_sub": "Not listed",
+        "perks": [
+          "Index of 317 verified student offers",
+          "Category browsing and filtering",
+          "Teacher eligibility options"
+        ],
+        "needs": "A student or teacher email / status",
+        "lasts": "Not listed",
+        "claim_url": "https://edu.52it.de/en"
+      },
+      "tags": [
+        "student-hub",
+        "offers",
+        "catalog",
+        "education",
+        "perks"
+      ],
+      "scale": {
+        "kind": "unknown",
+        "word": "Not listed"
+      }
+    },
+    {
       "id": "figma-education",
       "name": "Figma Education",
       "kind": "Student plan",
