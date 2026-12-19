@@ -75,6 +75,21 @@
       "enum": ["free", "credits", "student", "discount"],
       "description": "free = free forever, credits = trial or signup credit, student = free while a student, discount = paid, cheaper."
     },
+    "free_via": {
+      "enum": ["hosted", "both", "self_host"],
+      "description": "How the tool is free: hosted (vendor free tier), both (hosted + self-host), self_host (only self-hosted, no hosted free tier)."
+    },
+    "self_hosted": {
+      "type": "object",
+      "description": "Self-host details for tools with free_via: both. Only present when both paths exist.",
+      "additionalProperties": false,
+      "properties": {
+        "url": { "type": "string", "format": "uri", "description": "Repository or install URL for self-hosting." },
+        "deploy": { "type": "string", "description": "Deployment method, e.g. 'docker (compose)', 'binary', 'k8s'." },
+        "memory_mb": { "type": "number", "description": "Memory requirement in MB." },
+        "note": { "type": "string", "description": "Plain-language caveat, e.g. 'needs ClickHouse + Postgres'." }
+      }
+    },
     "api": {
       "type": "object",
       "description": "Facts for API entries (open data and AI APIs). Plain strings as the vendor states them.",

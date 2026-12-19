@@ -46,8 +46,17 @@ Top to bottom:
 | Change waiting for review | Light gray with a wrench, "A change is waiting for review" | Someone marked a line "Changed". Lasts until a maintainer applies or rejects it. |
 | Vendor changed | Navy with a yellow wrench, plus a "Recheck this label" link | The weekly scan saw the pricing page change |
 | Unverified | Gray "?" number, "Unverified. From free-for-dev" | Imported, unlabeled. Listed in the aisle, unranked; no filters. |
+| Self-host only | Label shows "No hosted free tier" instead of "?" | `free_via: self_host` — only way to use it is running it yourself. Never suggested. |
 
 Every strip is at least 44px tall, because most of them hold a link.
+
+### Self-hosted as a perk
+
+Self-hosting counts as a perk only when a hosted free tier exists that you can use today. If running it yourself is the only way to get it free, it is not a free tier.
+
+- `free_via: both` — hosted free tier **and** self-host path. The fact line shows "Run it yourself" and the label gets a self-host block with deploy method, RAM, and link.
+- `free_via: self_host` — no hosted free tier. The headline says "No hosted free tier", not "Not listed". Excluded from presets, stack builder, and `suggest_stack`.
+- `free_via: hosted` — default, nothing changes.
 
 ## Aisles
 

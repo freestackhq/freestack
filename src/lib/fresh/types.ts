@@ -91,6 +91,15 @@ export interface Tool {
   tags?: string[];
   /** free forever, signup credit, free while a student, or a discount. */
   cost?: "free" | "credits" | "student" | "discount";
+  /** How the tool is free: hosted (vendor free tier), both (hosted + self-host), self_host (only self-hosted, no hosted free tier). */
+  free_via?: "hosted" | "both" | "self_host";
+  /** Self-host details for tools with free_via: both. Only present when both paths exist. */
+  self_hosted?: {
+    url: string;
+    deploy: string;
+    memory_mb?: number;
+    note?: string;
+  };
   /** Facts for API entries, as the vendor states them. */
   api?: {
     base_url?: string;

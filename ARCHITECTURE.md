@@ -23,10 +23,11 @@ schema/
 - The scale step is computed at build time: `ceil(value / aisle_max * 5)`.
 
 Tool fields (see `schema/tool.schema.json` and `data/tools/neon.yaml`):
-`id, name, kind, url, aisle, metric, limits[], who[], region, sell, card, catches[], use_if[], skip_if[{reason, use}], pricing_url, verified_at, verified_by, source`.
+`id, name, kind, url, aisle, metric, limits[], who[], region, sell, card, catches[], use_if[], skip_if[{reason, use}], pricing_url, verified_at, verified_by, source, free_via?, self_hosted?`.
 
 `who` values: `anyone`, `student_any_id`, `student_school_email`, `startup_proof`.
 `sell` and `card` values: `yes`, `no`, `unknown`.
+`free_via` values: `hosted` (default, vendor free tier), `both` (hosted + self-host), `self_host` (only self-hosted, no hosted free tier). `self_hosted` block (url, deploy, memory_mb, note) only present when `free_via: both`.
 
 ## Rules engine
 

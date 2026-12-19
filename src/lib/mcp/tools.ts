@@ -168,10 +168,11 @@ export function searchTools(args: Record<string, unknown>, ctx: ToolContext) {
   const labeledOnly = Boolean(situation || mustSell || noCard);
 
   // Catalog order: aisle by aisle, Suggested first, then imported entries.
+  // Exclude self_host tools (no hosted free tier).
   const pool: Tool[] = [];
   for (const a of cat.aisles()) {
     if (aisleId && a.id !== aisleId) continue;
-    pool.push(...cat.toolsInAisle(a.id));
+    pool.push(...cat.toolsInAisle(a.id).filter((t) => t.free_via !== "self_host"));
     if (!labeledOnly) pool.push(...cat.unlabeledInAisle(a.id));
   }
 
@@ -264,7 +265,10 @@ export function suggestStack(args: Record<string, unknown>, ctx: ToolContext) {
   const given = (args.parts ?? {}) as Record<string, string>;
   const fill = args.fill !== false;
   const allParts = cat.parts();
-  const options = new Map(allParts.map((p) => [p.key, cat.partOptions(p, at)]));
+  // Exclude self_host tools from part options (no hosted free tier).
+  const options = new Map(
+    allParts.map((p) => [p.key, cat.partOptions(p, at).filter((t) => t.free_via !== "self_host")]),
+  );
   const canFill = (key: string, id: string) => Boolean(options.get(key)?.some((t) => t.id === id));
 
   const picks = new Map<string, { t: Tool; from: From }>();
