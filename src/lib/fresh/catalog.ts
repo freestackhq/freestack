@@ -16,7 +16,6 @@ export interface Snapshot {
   generatedAt: string;
   aisles: Aisle[];
   tools: Tool[];
-  events: Event[];
   lists: {
     id: string;
     name: string;
@@ -27,7 +26,7 @@ export interface Snapshot {
     fetched_at?: string;
     count: number;
   }[];
-  events: Event[];
+  events?: Event[];
   situations: Situation[];
   defaultSituation: SituationId;
   parts: Part[];
