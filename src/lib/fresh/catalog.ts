@@ -9,13 +9,14 @@
  */
 import generated from "../../data/catalog.generated.json" with { type: "json" };
 import { labelState, sortForAisle } from "./label";
-import type { Aisle, AisleGroup, Catch, Part, PresetRow, Situation, SituationId, Tool } from "./types";
+import type { Aisle, AisleGroup, Catch, Event, Part, PresetRow, Situation, SituationId, Tool } from "./types";
 
 export interface Snapshot {
   version: number;
   generatedAt: string;
   aisles: Aisle[];
   tools: Tool[];
+  events: Event[];
   lists: {
     id: string;
     name: string;
