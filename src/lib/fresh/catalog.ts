@@ -16,6 +16,7 @@ export interface Snapshot {
   generatedAt: string;
   aisles: Aisle[];
   tools: Tool[];
+  events: Event[];
   lists: {
     id: string;
     name: string;

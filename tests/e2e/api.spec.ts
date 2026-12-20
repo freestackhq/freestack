@@ -68,6 +68,15 @@ test("CLI endpoints: /api/tools, /api/tools/<id>, /api/claim, /api/health", asyn
   expect(health.tools).toBeGreaterThan(0);
 });
 
+test("event endpoints return a list and a 404 for an unknown event", async ({ request }) => {
+  const res = await request.get("/api/events?status=active&category=hackathon");
+  expect(res.ok()).toBeTruthy();
+  const body = await res.json();
+  expect(Array.isArray(body.events)).toBe(true);
+  expect(body.count).toBe(body.events.length);
+  expect((await request.get("/api/events/not-an-event")).status()).toBe(404);
+});
+
 test("llms.txt and llms-full.txt come from the snapshot", async ({ request }) => {
   const txt = await (await request.get("/llms.txt")).text();
   expect(txt).toContain("## Build");

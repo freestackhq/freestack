@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "generatedAt": "2026-12-07T00:00:00.000Z",
   "aisles": [
     {
       "id": "databases",
@@ -31278,6 +31278,9 @@
         "lasts": "Not listed",
         "claim_url": "https://www.figma.com/education/apply"
       },
+      "review_pending": true,
+      "review_issue": 44,
+      "review_opened": "2026-12-07",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
