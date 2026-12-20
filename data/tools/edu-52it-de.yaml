@@ -40,7 +40,7 @@ about: |-
   Submit new offers for verification.
 
 program:
-  order: 15
+  order: 26
   lasts_big: "?"
   lasts_sub: Not listed
   perks:
