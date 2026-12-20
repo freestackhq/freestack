@@ -31243,7 +31243,7 @@
       ],
       "region": null,
       "sell": "no",
-      "card": "unknown",
+      "card": "no",
       "cost": "student",
       "catches": [
         "Not for client work"
@@ -31258,8 +31258,8 @@
         }
       ],
       "pricing_url": "https://www.figma.com/education/apply",
-      "verified_at": null,
-      "verified_by": null,
+      "verified_at": "2026-12-07",
+      "verified_by": "kuyacarlo",
       "source": "catalog",
       "tagline": "Professional plan free for higher-ed students.",
       "about": "Professional plan free for higher-ed students.",
@@ -31268,19 +31268,16 @@
       ],
       "program": {
         "order": 4,
-        "lasts_big": "?",
-        "lasts_sub": "Not listed",
+        "lasts_big": "1 yr",
+        "lasts_sub": "Yearly reapply",
         "perks": [
           "Figma Professional plan",
-          "Team files"
+          "Team files, unlimited pages and files"
         ],
-        "needs": "Higher-ed verification",
-        "lasts": "Not listed",
+        "needs": "School email + higher-ed enrollment proof (SheerID)",
+        "lasts": "1 year (yearly reapply)",
         "claim_url": "https://www.figma.com/education/apply"
       },
-      "review_pending": true,
-      "review_issue": 44,
-      "review_opened": "2026-12-07",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
