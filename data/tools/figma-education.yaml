@@ -32,11 +32,11 @@ tags:
   - must-claim
 program:
   order: 4
-  lasts_big: "?"
-  lasts_sub: Not listed
+  lasts_big: "1 yr"
+  lasts_sub: "Yearly reapply"
   perks:
     - Figma Professional plan
-    - Team files
-  needs: Higher-ed verification
-  lasts: Not listed
+    - Team files, unlimited pages and files
+  needs: "School email + higher-ed enrollment proof (SheerID)"
+  lasts: "1 year (yearly reapply)"
   claim_url: https://www.figma.com/education/apply
