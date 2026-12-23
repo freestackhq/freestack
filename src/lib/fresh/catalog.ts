@@ -16,7 +16,6 @@ export interface Snapshot {
   generatedAt: string;
   aisles: Aisle[];
   tools: Tool[];
-  events: Event[];
   lists: {
     id: string;
     name: string;
@@ -27,6 +26,7 @@ export interface Snapshot {
     fetched_at?: string;
     count: number;
   }[];
+  events?: Event[];
   situations: Situation[];
   defaultSituation: SituationId;
   parts: Part[];
@@ -212,4 +212,16 @@ export function partOptions(p: Part, at = now()): Tool[] {
 /** Catch pages about a tool. */
 export function catchesForTool(toolId: string): Catch[] {
   return data().catches.filter((c) => c.tool === toolId);
+}
+
+// ---------- Events ----------
+export function events(): Event[] {
+  return SNAPSHOT.events ?? [];
+}
+
+/** Active events, sorted by order then date. */
+export function activeEvents(): Event[] {
+  return events()
+    .filter((e) => e.status === "active")
+    .sort((a, b) => a.order - b.order || a.date_start.localeCompare(b.date_start));
 }

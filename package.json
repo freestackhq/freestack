@@ -42,7 +42,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@axe-core/playwright": "4.14.1",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
@@ -51,7 +51,7 @@
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
-    "wrangler": "^4.175.0",
+    "wrangler": "^4.176.0",
     "yaml": "^2.9.1"
   },
   "pnpm": {
