@@ -360,10 +360,11 @@ const addToCompare = compareHref([t.id]);
   }
 
   /* The tool page shows the label's number bigger than the grid does. */
-  /* Sized to keep "0.5 GB" on one line beside the scale. */
+  /* Keep unknown and imported headlines wrapping instead of widening the page. */
   .label-wrap :global(.label .headline .big) {
     font-size: clamp(80px, 8.5vw, 124px);
-    white-space: nowrap;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
   .label-wrap :global(.label .headline .big.long) {
     font-size: clamp(60px, 6vw, 88px);
@@ -533,11 +534,20 @@ const addToCompare = compareHref([t.id]);
 
   /* ---------- Imported: no label yet ---------- */
   .imported {
+    width: 100%;
+    min-width: 0;
     max-width: 720px;
     padding: 28px 28px 32px;
     display: grid;
     gap: 12px;
     justify-items: start;
+  }
+  .imported > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .imported h1 {
+    overflow-wrap: anywhere;
   }
   .imp-num {
     margin: 0;

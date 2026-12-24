@@ -112,8 +112,20 @@ describe("headline", () => {
     expect(headline(make({ metric: null }), db)).toMatchObject({ big: "?", sub: "Not listed", known: false });
     expect(headline(make({ source: "imported", metric: null }), db)).toMatchObject({ big: "?", known: false });
   });
+  it("shows No hosted free tier for self_host", () => {
+    expect(headline(make({ free_via: "self_host" }), db)).toEqual({
+      big: "No hosted free tier",
+      sub: "Self-host only",
+      known: false,
+    });
+  });
   it("shows No limit", () => {
     expect(headline(make({ metric: null, metric_note: "No limit. Your own disk" }), db).big).toBe("No limit");
+  });
+  it("shows No hosted free tier for self_host even with a local no-limit note", () => {
+    expect(headline(make({ free_via: "self_host", metric: null, metric_note: "No limit. Your own disk" }), db)).toEqual(
+      { big: "No hosted free tier", sub: "Self-host only", known: false },
+    );
   });
 });
 

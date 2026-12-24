@@ -28,4 +28,8 @@ describe("stack parts", () => {
   it("never offers imported entries", () => {
     for (const p of parts()) for (const t of partOptions(p)) expect(t.source).not.toBe("imported");
   });
+
+  it("excludes self_host tools (no hosted free tier)", () => {
+    for (const p of parts()) for (const t of partOptions(p)) expect(t.free_via).not.toBe("self_host");
+  });
 });

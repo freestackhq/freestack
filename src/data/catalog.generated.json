@@ -589,6 +589,7 @@
         "analytics",
         "oss"
       ],
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -801,6 +802,7 @@
         "baas",
         "sqlite"
       ],
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -1841,6 +1843,13 @@
       "tags": [
         "redis"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/valkey-io/valkey",
+        "deploy": "binary or docker",
+        "memory_mb": 256,
+        "note": "Valkey is the Redis-compatible fork"
+      },
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -2518,6 +2527,7 @@
       "tags": [
         "architecture"
       ],
+      "free_via": "self_host",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -4911,6 +4921,7 @@
         "oss",
         "paas"
       ],
+      "free_via": "self_host",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -10442,6 +10453,7 @@
         "datalake",
         "oss"
       ],
+      "free_via": "self_host",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12196,6 +12208,7 @@
         "oss",
         "automation"
       ],
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -13197,6 +13210,13 @@
       "tags": [
         "analytics"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/plausible/analytics",
+        "deploy": "docker (compose)",
+        "memory_mb": 512,
+        "note": "needs ClickHouse + Postgres"
+      },
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -13247,6 +13267,13 @@
       "tags": [
         "analytics"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/PostHog/posthog",
+        "deploy": "docker (compose)",
+        "memory_mb": 2048,
+        "note": "heavy stack, needs ClickHouse, Kafka, Redis"
+      },
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -16689,6 +16716,13 @@
       "tags": [
         "search"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/meilisearch/meilisearch",
+        "deploy": "binary or docker",
+        "memory_mb": 256,
+        "note": "single binary, lightweight"
+      },
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -16735,6 +16769,13 @@
       "tags": [
         "search"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/typesense/typesense",
+        "deploy": "binary or docker",
+        "memory_mb": 256,
+        "note": "single binary, lightweight"
+      },
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17078,6 +17119,13 @@
         "oss",
         "secrets"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/dani-garcia/vaultwarden",
+        "deploy": "docker (compose)",
+        "memory_mb": 256,
+        "note": "Vaultwarden is the lightweight Rust rewrite"
+      },
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -17210,6 +17258,7 @@
         "secrets",
         "oss"
       ],
+      "free_via": "self_host",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17425,6 +17474,13 @@
         "vpn",
         "homelab"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/tailscale/tailscale",
+        "deploy": "binary or k8s",
+        "memory_mb": 512,
+        "note": "Headscale is the OSS control server"
+      },
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
@@ -17471,6 +17527,7 @@
         "secrets",
         "oss"
       ],
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -19068,6 +19125,7 @@
       "source": "catalog",
       "tagline": "Open-source game engine.",
       "about": "Open-source game engine. No student ID needed.",
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -20119,6 +20177,13 @@
       "tags": [
         "ops"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/calcom/cal.com",
+        "deploy": "docker (compose)",
+        "memory_mb": 1024,
+        "note": "needs Postgres + Redis"
+      },
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -25768,6 +25833,7 @@
         "rag",
         "oss"
       ],
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -25810,6 +25876,7 @@
         "postgres",
         "oss"
       ],
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -26028,6 +26095,7 @@
         "self_host": "yes",
         "status": "active"
       },
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -26085,6 +26153,7 @@
         "self_host": "yes",
         "status": "active"
       },
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -26145,6 +26214,7 @@
         "self_host": "yes (it IS self-hosted)",
         "status": "active"
       },
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
@@ -27998,6 +28068,7 @@
         "self_host": "yes (it's a library)",
         "status": "active"
       },
+      "free_via": "self_host",
       "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",

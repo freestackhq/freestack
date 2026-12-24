@@ -83,6 +83,19 @@ describe("entry shape", () => {
       expect(e.imported_from).toBeTruthy();
     }
   });
+
+  it("excludes self_host tools (no hosted free tier)", () => {
+    const all = queryEntries({});
+    for (const e of all.entries) {
+      const tool = snap.tools.find((t) => t.id === e.tool);
+      if (tool) expect(tool.free_via).not.toBe("self_host");
+    }
+  });
+
+  it("includes self_host tools when the caller opts in", () => {
+    const all = queryEntries({ include_self_host: true });
+    expect(all.entries.some((e) => e.tool === "duckdb")).toBe(true);
+  });
 });
 
 describe("old URLs", () => {
@@ -127,6 +140,14 @@ describe("CLI endpoints (@kuyacarlo/freestack 0.1)", () => {
       expect(typeof t.limits).toBe("string");
       expect(t.commercial).toBe("commercial ok");
       expect(t.aisle).toBe("databases");
+    }
+  });
+
+  it("excludes self_host tools (no hosted free tier)", () => {
+    const r = queryTools(new URLSearchParams(""));
+    for (const t of r.tools) {
+      const tool = snap.tools.find((x) => x.id === t.id);
+      if (tool) expect(tool.free_via).not.toBe("self_host");
     }
   });
 

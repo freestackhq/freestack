@@ -1,13 +1,13 @@
 ---
 /**
- * The label's bottom line: who can claim it, selling, card.
+ * The label's bottom line: who can claim it, selling, card, self-host option.
  * A check is always good news. Each item carries one full sentence for
  * screen readers.
  */
 import Icon from "./Icon.astro";
 import type { Tool } from "../../lib/fresh/types";
 
-type Key = "who" | "sell" | "card";
+type Key = "who" | "sell" | "card" | "self_host";
 
 interface Props {
   tool: Tool;
@@ -49,12 +49,21 @@ function card(t: Tool): Item {
   return { icon: "card-unknown", text: "Card unknown", sr: "Not known if it needs a credit card.", muted: true };
 }
 
+function selfHost(t: Tool): Item {
+  if (t.free_via === "both")
+    return { icon: null, text: "Run it yourself", sr: "Can also be self-hosted.", muted: true };
+  if (t.free_via === "self_host")
+    return { icon: null, text: "Self-host only", sr: "Only available by running it yourself.", muted: true };
+  return { icon: null, text: "", sr: "", muted: true };
+}
+
 const skip = new Set<Key>(hideWho ? ["who", ...omit] : omit);
 const items = [
   { ...who(tool), key: "who" as const },
   { ...sell(tool), key: "sell" as const },
   { ...card(tool), key: "card" as const },
-].filter((i) => !skip.has(i.key));
+  { ...selfHost(tool), key: "self_host" as const },
+].filter((i) => !skip.has(i.key) && i.text);
 ---
 
 <p class:list={["facts", cls]}>

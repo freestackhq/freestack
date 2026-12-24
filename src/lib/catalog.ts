@@ -184,6 +184,8 @@ export type EntryQuery = {
   /** Old field filters: { cost: ["free forever"], commercial: ["commercial ok"] }. */
   filters?: Record<string, string[]>;
   limit?: number;
+  /** Opt in to tools with no hosted free tier (`free_via: self_host`). */
+  include_self_host?: boolean;
 };
 
 /** Case-insensitive field lookup. */
@@ -199,7 +201,7 @@ function groupsFor(catalog: string): AisleGroup[] | null {
 }
 
 export function queryEntries(query: EntryQuery) {
-  let rows = snap.tools.map((t) => toEntry(t));
+  let rows = snap.tools.filter((t) => query.include_self_host || t.free_via !== "self_host").map((t) => toEntry(t));
 
   for (const c of [query.catalog, query.group].filter(Boolean) as string[]) {
     const groups = groupsFor(c);
@@ -308,7 +310,7 @@ export function cliTool(t: Tool) {
 }
 
 export function queryTools(p: URLSearchParams) {
-  let list = snap.tools;
+  let list = snap.tools.filter((t) => t.free_via !== "self_host");
   const category = p.get("category");
   if (category) {
     const id = aisleForCategory(category);
