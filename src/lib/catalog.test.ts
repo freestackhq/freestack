@@ -91,6 +91,11 @@ describe("entry shape", () => {
       if (tool) expect(tool.free_via).not.toBe("self_host");
     }
   });
+
+  it("includes self_host tools when the caller opts in", () => {
+    const all = queryEntries({ include_self_host: true });
+    expect(all.entries.some((e) => e.tool === "duckdb")).toBe(true);
+  });
 });
 
 describe("old URLs", () => {

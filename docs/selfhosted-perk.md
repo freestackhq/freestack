@@ -167,7 +167,7 @@ cannot back the badge.
 
 - `pnpm catalog:generate` produces a byte-identical snapshot for unchanged data.
 - `pnpm test` and `pnpm test:e2e` green; `pnpm typecheck`.
-- Spot-check the rendered `/coolify` page and `/ollama`: neither may present itself as a
+- Spot-check the rendered `/servers/coolify` page and `/local-models/ollama`: neither may present itself as a
   claimable free tier.
 - `/databases` still ranks Neon above nothing-changed; the `self_host` entries sort last and
   are not in the compare tray by default.

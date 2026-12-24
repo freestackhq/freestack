@@ -83,6 +83,7 @@
       "type": "object",
       "description": "Self-host details for tools with free_via: both. Only present when both paths exist.",
       "additionalProperties": false,
+      "required": ["url", "deploy"],
       "properties": {
         "url": { "type": "string", "format": "uri", "description": "Repository or install URL for self-hosting." },
         "deploy": { "type": "string", "description": "Deployment method, e.g. 'docker (compose)', 'binary', 'k8s'." },

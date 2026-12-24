@@ -97,6 +97,12 @@ const openapi = {
             in: "query",
             schema: { type: "integer", minimum: 1, maximum: 200 },
           },
+          {
+            name: "include_self_host",
+            in: "query",
+            schema: { type: "boolean" },
+            description: "Include tools with no hosted free tier (free_via: self_host)",
+          },
         ],
         responses: {
           "200": {
