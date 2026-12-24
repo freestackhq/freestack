@@ -25139,29 +25139,6 @@
       "imported_list": "free-for-dev"
     },
     {
-      "id": "onomeo",
-      "name": "Onomeo",
-      "kind": "From an awesome list",
-      "url": "https://onomeo.com/docs",
-      "aisle": "inference",
-      "metric": null,
-      "metric_note": "Not listed",
-      "limits": [],
-      "who": [],
-      "region": null,
-      "sell": "unknown",
-      "card": "unknown",
-      "catches": [],
-      "use_if": [],
-      "skip_if": [],
-      "pricing_url": "https://onomeo.com/docs",
-      "verified_at": null,
-      "verified_by": null,
-      "source": "imported",
-      "imported_from": "Public APIs",
-      "imported_list": "public-apis"
-    },
-    {
       "id": "openclaw-ai",
       "name": "OpenClaw AI",
       "kind": "From an awesome list",
@@ -27621,6 +27598,7 @@
         "agents",
         "rag"
       ],
+      "link_dead": true,
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -33537,7 +33515,7 @@
       "license_url": "https://github.com/public-apis/public-apis/blob/cb581147b5e7c808cc2db43c5c590b51679dd44c/LICENSE",
       "commit": "cb581147b5e7c808cc2db43c5c590b51679dd44c",
       "fetched_at": "2026-11-13T12:18:29.668Z",
-      "count": 14
+      "count": 13
     },
     {
       "id": "stack-on-a-budget",
