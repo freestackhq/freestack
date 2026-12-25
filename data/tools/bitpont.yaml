@@ -1,0 +1,26 @@
+id: bitpont
+name: Bitpont
+kind: DeFi market data API
+url: https://www.bitpont.com/developers/free-access/
+aisle: crypto
+metric: null
+metric_note: Shared request units, no fixed daily calls per user
+limits:
+  - 30 request units per minute per client IP
+  - 300 shared request units per minute per process
+  - 10,000 shared request units per day per process
+who: [anyone]
+region: null
+sell: unknown
+card: no
+catches:
+  - Shared capacity
+  - Transactions can incur fees
+use_if:
+  - Compare base and reward APY by protocol without an API key.
+skip_if:
+  - reason: You need a guaranteed daily call allowance.
+pricing_url: https://www.bitpont.com/api/v1/access-policy
+verified_at: null
+verified_by: null
+source: submitted
