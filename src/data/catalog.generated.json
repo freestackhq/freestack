@@ -27616,6 +27616,43 @@
       }
     },
     {
+      "id": "cubistai",
+      "name": "CubistAI",
+      "kind": "Free AI image generator & photo editor",
+      "url": "https://cubistai.app",
+      "aisle": "ai-tooling",
+      "metric": null,
+      "metric_note": "Not listed",
+      "limits": [
+        "Free plan: 10 credits restored daily; 1 image per generation; 1 concurrent task; 15-day creation history"
+      ],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "unknown",
+      "catches": [
+        "Free tier: 10 credits restored each day"
+      ],
+      "use_if": [
+        "You want to turn text prompts into images or edit photos in a browser without installing anything"
+      ],
+      "skip_if": [
+        {
+          "reason": "You need an API or SDK for programmatic access"
+        }
+      ],
+      "pricing_url": "https://cubistai.app/pricing",
+      "verified_at": null,
+      "verified_by": null,
+      "source": "submitted",
+      "scale": {
+        "kind": "unknown",
+        "word": "Not listed"
+      }
+    },
+    {
       "id": "exa",
       "name": "Exa",
       "kind": "Web search for agents",
