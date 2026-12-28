@@ -1,0 +1,27 @@
+id: health-vietnam
+name: Health Vietnam
+kind: Clinical tools, MCP & facilities
+url: https://healthvietnam.com/
+aisle: reference
+metric: null
+metric_note: "No limit; 60 client-side tools & 12 MCP tools"
+limits:
+  - Read-only Remote MCP at https://healthvietnam.com/mcp (educational reference only)
+  - Never send protected health information (PHI) to remote AI or MCP tools
+  - "Calculators run client-side in the browser; no account or API key required"
+who: [anyone]
+region: null
+sell: unknown
+card: no
+catches:
+  - Educational reference only (no PHI)
+  - Vietnam-only hospital & BHYT directory
+use_if:
+  - You want 60 free browser-private clinical calculators, 52 health quizzes, or a zero-auth MCP server
+  - You need a searchable reference for 134,700+ Vietnam medical & 5,900+ BHYT facilities
+skip_if:
+  - reason: You need patient-level EHR storage, clinical diagnosis, or non-Vietnam facility directories
+pricing_url: https://github.com/healthvietnam/healthvietnam.com
+verified_at: null
+verified_by: null
+source: submitted

@@ -1,6 +1,6 @@
 # @kuyacarlo/freestack
 
-CLI for [freestack](https://freestack.kuyacarlo.dev) claim checklists and tool lookup.
+CLI for [freestack](https://thefreestack.dev) claim checklists and tool lookup.
 
 ```bash
 pnpm dlx @kuyacarlo/freestack claim --student --commercial

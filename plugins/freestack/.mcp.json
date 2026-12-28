@@ -2,7 +2,7 @@
   "mcpServers": {
     "freestack": {
       "type": "http",
-      "url": "https://freestack.kuyacarlo.dev/mcp"
+      "url": "https://thefreestack.dev/mcp"
     }
   }
 }

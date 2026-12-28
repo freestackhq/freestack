@@ -7,7 +7,7 @@
  *   pnpm dlx @kuyacarlo/freestack tool neon
  */
 
-const DEFAULT_API = process.env.FREESTACK_API ?? "https://freestack.kuyacarlo.dev";
+const DEFAULT_API = process.env.FREESTACK_API ?? "https://thefreestack.dev";
 
 function usage() {
   console.log(`freestack — claim checklists & tool lookup

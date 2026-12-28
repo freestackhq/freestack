@@ -1,6 +1,6 @@
 # Talks
 
-Marp decks that accompany [freestack](https://freestack.kuyacarlo.dev).
+Marp decks that accompany [freestack](https://thefreestack.dev).
 
 | Deck | Path | Notes |
 | --- | --- | --- |

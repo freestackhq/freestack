@@ -17,7 +17,14 @@ card: unknown
 cost: free
 catches: []
 use_if:
-  - "You need a battle-tested open-source vector database you can self-host for full data control, with proven scale to billions of vectors and GPU-accelerated indexing. vs Pinecone: Milvus is OSS with no vendor lock-in and unlimited namespaces; Pinecone is easier to start but proprietary and charges for features Milvus gives free. vs pgvector: Milvus is purpose-built for vector workloads with better indexing algorithms (IVF, HNSW, DiskANN) and throughput; pgvector is \"good enough\" when your dataset fits in Postgres and you don't want another dependency."
+  - "You need a battle-tested open-source vector database you can self-host for
+    full data control, with proven scale to billions of vectors and
+    GPU-accelerated indexing. vs Pinecone: Milvus is OSS with no vendor lock-in
+    and unlimited namespaces; Pinecone is easier to start but proprietary and
+    charges for features Milvus gives free. vs pgvector: Milvus is purpose-built
+    for vector workloads with better indexing algorithms (IVF, HNSW, DiskANN)
+    and throughput; pgvector is \"good enough\" when your dataset fits in
+    Postgres and you don't want another dependency."
 skip_if: []
 pricing_url: https://milvus.io
 verified_at: 2026-07-24
@@ -29,3 +36,4 @@ tags:
   - vector
   - rag
   - oss
+free_via: self_host

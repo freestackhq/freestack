@@ -1,0 +1,300 @@
+---
+/**
+ * Organization events page. Displays all events for a specific organization.
+ * Events are filtered by the org parameter and displayed as cards.
+ */
+import Shell from "../../../../layouts/Shell.astro";
+import Icon from "../../../../components/fresh/Icon.astro";
+import { events, tool } from "../../../../lib/fresh/catalog";
+import type { Event } from "../../../../lib/fresh/types";
+
+export function getStaticPaths() {
+  const allEvents = events();
+  // Get unique orgs from events
+  const orgs = [...new Set(allEvents.map((e) => e.org))];
+  return orgs.map((org) => ({
+    params: { org },
+    props: { org },
+  }));
+}
+
+interface Props {
+  org: string;
+}
+
+const { org } = Astro.props;
+
+// Astro decodes the parameter, but spaces may come as +
+const orgName = org.replace(/\+/g, " ");
+
+// Filter events by org
+const orgEvents = events().filter((e) => e.org === orgName);
+
+// Sort by order, then by date_start
+const sortedEvents = orgEvents.sort((a, b) => {
+  if (a.order !== b.order) return a.order - b.order;
+  return a.date_start.localeCompare(b.date_start);
+});
+
+// Format date range
+function formatDateRange(start: string, end: string | null): string {
+  const startDate = new Date(start);
+  const endDate = end ? new Date(end) : null;
+
+  const options: Intl.DateTimeFormatOptions = {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+  };
+
+  const startStr = startDate.toLocaleDateString("en-US", options);
+
+  if (!endDate) {
+    return startStr;
+  }
+
+  const endStr = endDate.toLocaleDateString("en-US", options);
+
+  // If same day, just show the date
+  if (startStr === endStr) {
+    return startStr;
+  }
+
+  // If same year, show "Mon DD - Mon DD"
+  if (startDate.getFullYear() === endDate.getFullYear()) {
+    const startShort = startDate.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+    return `${startShort} - ${endStr}`;
+  }
+
+  return `${startStr} - ${endStr}`;
+}
+
+// Get tool names for featured tools
+function getToolName(toolId: string): string {
+  const t = tool(toolId);
+  return t?.name ?? toolId;
+}
+---
+
+<Shell title={`${orgName} events · freestack`}>
+  <div class="wrap page">
+    <p class="crumbs">
+      <a href="/">Home</a> <span aria-hidden="true">/</span> {orgName}
+    </p>
+    <div class="head">
+      <h1 class="title-xl">{orgName} events</h1>
+      <p class="intro">
+        {sortedEvents.length === 0
+          ? `No events found for ${orgName}.`
+          : `${sortedEvents.length} ${sortedEvents.length === 1 ? "event" : "events"} from ${orgName}.`}
+      </p>
+    </div>
+
+    {sortedEvents.length > 0 ? (
+      <div class="grid">
+        {sortedEvents.map((event) => (
+          <article class="event-card">
+            <div class="event-header">
+              <h2 class="event-title">
+                <a href={event.url} target="_blank" rel="noopener noreferrer">
+                  {event.name}
+                  <span class="sr-only">, opens in a new tab</span>
+                </a>
+              </h2>
+              {event.status === "active" && <span class="tag">Active</span>}
+            </div>
+
+            <p class="event-dates">
+              <Icon name="calendar" size={14} />
+              {formatDateRange(event.date_start, event.date_end)}
+            </p>
+
+            <p class="event-location">
+              <Icon name="location" size={14} />
+              {event.location}
+            </p>
+
+            <p class="event-description">{event.description_short}</p>
+
+            {event.featured_tools && event.featured_tools.length > 0 && (
+              <div class="featured-tools">
+                <span class="featured-label">Featured tools:</span>
+                <ul class="tools-list">
+                  {event.featured_tools.map((toolId) => (
+                    <li>{getToolName(toolId)}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            <a class="event-link" href={event.url} target="_blank" rel="noopener noreferrer">
+              Visit event site
+              <span class="sr-only"> for {event.name}, opens in a new tab</span>
+            </a>
+          </article>
+        ))}
+      </div>
+    ) : (
+      <div class="empty">
+        <p class="empty-title">No events found</p>
+        <p>There are no events listed for {orgName} yet.</p>
+        <div class="empty-actions">
+          <a class="btn btn-outline" href="/">
+            All aisles
+          </a>
+        </div>
+      </div>
+    )}
+  </div>
+</Shell>
+
+<style>
+  .page {
+    padding-block: 40px 96px;
+  }
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: flex-end;
+    margin-bottom: 32px;
+  }
+  .head h1 {
+    flex: 1 1 520px;
+  }
+  .intro {
+    flex: 0 1 400px;
+    margin: 0;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
+    gap: 20px;
+  }
+  .event-card {
+    position: relative;
+    background: var(--label);
+    border-top: 8px solid var(--ink);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .event-header {
+    padding: 16px 18px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .event-title {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 800;
+    flex: 1;
+  }
+  .event-title a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .event-title a:hover {
+    text-decoration: underline;
+  }
+  .tag {
+    background: var(--promo);
+    color: var(--ink);
+    font-weight: 800;
+    font-size: 14px;
+    padding: 6px 10px;
+    white-space: nowrap;
+  }
+  .event-dates,
+  .event-location {
+    margin: 12px 18px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .event-description {
+    margin: 12px 18px 0;
+    font-size: 15px;
+    line-height: 1.4;
+    color: var(--muted);
+  }
+  .featured-tools {
+    margin: 12px 18px 0;
+    padding: 10px 0 0;
+    border-top: 1px solid var(--ink);
+  }
+  .featured-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  .tools-list {
+    margin: 6px 0 0;
+    padding: 0 0 0 18px;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .tools-list li {
+    margin-bottom: 2px;
+  }
+  .event-link {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--target);
+    border-top: 1px solid var(--shelf);
+    font-weight: 700;
+    font-size: 15px;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .event-link:hover {
+    text-decoration: underline;
+  }
+  .event-link:focus-visible {
+    outline-offset: -3px;
+  }
+  .empty {
+    margin-top: 32px;
+    max-width: 640px;
+    background: var(--label);
+    padding: 24px;
+  }
+  .empty p {
+    margin: 0 0 8px;
+  }
+  .empty-title {
+    font-weight: 800;
+    font-size: 19px;
+  }
+  .empty-actions {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  @media (max-width: 640px) {
+    .page {
+      padding-block: 28px 64px;
+    }
+    .head {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .head h1 {
+      flex: 1 1 auto;
+    }
+    .intro {
+      flex: 1 1 auto;
+    }
+  }
+</style>

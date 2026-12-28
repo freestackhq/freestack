@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T00:00:00.000Z",
+  "generatedAt": "2026-12-21T00:00:00.000Z",
   "aisles": [
     {
       "id": "databases",
@@ -574,6 +574,7 @@
       "tags": [
         "baas"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -677,6 +678,7 @@
       "tags": [
         "analytics"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -776,6 +778,7 @@
       "tagline": "Reactive backend with realtime sync for collaborative UIs.",
       "about": "Reactive backend with realtime sync for collaborative UIs.",
       "type": "documents",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -961,6 +964,8 @@
         "analytics",
         "oss"
       ],
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -1292,6 +1297,7 @@
       "tagline": "Classic document store, free forever shared cluster.",
       "about": "Classic document store, free forever shared cluster.",
       "type": "documents",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -1333,6 +1339,7 @@
       "tagline": "DuckDB in the cloud — analytics without a warehouse.",
       "about": "DuckDB in the cloud — analytics without a warehouse.",
       "type": "analytics",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -1438,6 +1445,7 @@
       "tags": [
         "postgres"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -1575,6 +1583,8 @@
         "baas",
         "sqlite"
       ],
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -1909,6 +1919,7 @@
       "about": "Supabase is an Firebase alternative with free tier for databases. Free tier includes 500MB storage and 1GB bandwidth.",
       "pricing_url": "https://supabase.io/pricing",
       "source": "catalog",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unlimited",
         "word": "Your own disk"
@@ -2029,6 +2040,7 @@
         "sqlite",
         "edge"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 3,
@@ -2166,6 +2178,14 @@
       "tags": [
         "redis"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/valkey-io/valkey",
+        "deploy": "binary or docker",
+        "memory_mb": 256,
+        "note": "Valkey is the Redis-compatible fork"
+      },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -2822,6 +2842,7 @@
         "indie",
         "startup"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -2928,6 +2949,7 @@
       "tags": [
         "architecture"
       ],
+      "free_via": "self_host",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -2971,6 +2993,7 @@
       "source": "catalog",
       "tagline": "Prototype ML demos on free CPU Spaces.",
       "about": "Prototype ML demos on free CPU Spaces.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -3012,6 +3035,7 @@
       "source": "catalog",
       "tagline": "WebRTC SFU for voice/video without Coturn ops.",
       "about": "WebRTC SFU for voice/video without Coturn ops.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -3052,6 +3076,7 @@
       "source": "catalog",
       "tagline": "JAMstack hosting + serverless functions.",
       "about": "JAMstack hosting + serverless functions.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -3163,6 +3188,7 @@
       "source": "catalog",
       "tagline": "Next.js-native deploys.",
       "about": "Next.js-native deploys. Personal projects only.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -5277,6 +5303,7 @@
         "oss",
         "paas"
       ],
+      "free_via": "self_host",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -5317,6 +5344,7 @@
       "tags": [
         "hosting"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -5357,6 +5385,7 @@
       "source": "catalog",
       "tagline": "For bots and workers that must never sleep.",
       "about": "Managed containers that stay up 24/7 on free micro.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -5438,6 +5467,7 @@
       "source": "catalog",
       "tagline": "Git-push containers with a small monthly credit.",
       "about": "Git-push containers with a small monthly credit.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -5481,6 +5511,7 @@
       "source": "catalog",
       "tagline": "Web services without a credit card.",
       "about": "Web services without a credit card. Sleeps when idle.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -6123,6 +6154,7 @@
         "auth",
         "oss"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -6170,6 +6202,7 @@
       "tags": [
         "auth"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -6211,6 +6244,7 @@
       "source": "catalog",
       "tagline": "Secrets sync to Vercel, Koyeb, Railway.",
       "about": "Secrets sync to Vercel, Koyeb, Railway.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -6375,6 +6409,7 @@
         "sso",
         "b2b"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -7295,6 +7330,7 @@
       "source": "catalog",
       "tagline": "Marketing + transactional in one forever-free tier.",
       "about": "Marketing + transactional in one forever-free tier.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -7339,6 +7375,7 @@
         "oss",
         "email"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -7378,6 +7415,7 @@
       "source": "catalog",
       "tagline": "Product/lifecycle email for SaaS onboarding.",
       "about": "Product/lifecycle email for SaaS onboarding.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -7454,6 +7492,7 @@
       "tags": [
         "transactional"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -7495,6 +7534,7 @@
       "source": "catalog",
       "tagline": "Transactional email with React Email DX.",
       "about": "Transactional email with React Email DX.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 2,
@@ -7567,6 +7607,7 @@
       "tags": [
         "transactional"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 2,
@@ -7616,6 +7657,7 @@
         "sms",
         "voice"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -9750,6 +9792,7 @@
       "tags": [
         "forms"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -9790,6 +9833,7 @@
       "source": "catalog",
       "tagline": "Drop-in forms without standing up a backend.",
       "about": "Drop-in forms without standing up a backend.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -10794,6 +10838,7 @@
       "source": "catalog",
       "tagline": "On-the-fly image and video transforms.",
       "about": "On-the-fly image and video transforms.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -10837,6 +10882,7 @@
         "datalake",
         "oss"
       ],
+      "free_via": "self_host",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -10881,6 +10927,7 @@
       "source": "catalog",
       "tagline": "S3-compatible object storage with zero egress fees.",
       "about": "S3-compatible object storage with zero egress fees.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -12463,6 +12510,7 @@
       "source": "catalog",
       "tagline": "External cron — ping sleeping Render apps before demos.",
       "about": "External cron — ping sleeping Render apps before demos.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12502,6 +12550,7 @@
       "source": "catalog",
       "tagline": "Webhook ingest with retries and queues.",
       "about": "Webhook ingest with retries and queues.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12541,6 +12590,7 @@
       "source": "catalog",
       "tagline": "Durable functions, retries, cron — no Redis babysitting.",
       "about": "Durable functions, retries, cron — no Redis babysitting.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12587,6 +12637,8 @@
         "oss",
         "automation"
       ],
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12625,6 +12677,7 @@
       "source": "catalog",
       "tagline": "Glue APIs together without writing glue code.",
       "about": "Glue APIs together without writing glue code.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12705,6 +12758,7 @@
       "source": "catalog",
       "tagline": "Long-running Node jobs with observability.",
       "about": "Long-running Node jobs with observability.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12744,6 +12798,7 @@
       "source": "catalog",
       "tagline": "HTTP queue that wakes serverless endpoints.",
       "about": "HTTP queue that wakes serverless endpoints.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -13529,6 +13584,7 @@
       "tags": [
         "uptime"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -13728,6 +13784,14 @@
       "tags": [
         "analytics"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/plausible/analytics",
+        "deploy": "docker (compose)",
+        "memory_mb": 512,
+        "note": "needs ClickHouse + Postgres"
+      },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -13777,6 +13841,14 @@
       "tags": [
         "analytics"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/PostHog/posthog",
+        "deploy": "docker (compose)",
+        "memory_mb": 2048,
+        "note": "heavy stack, needs ClickHouse, Kafka, Redis"
+      },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -13821,6 +13893,7 @@
       "source": "catalog",
       "tagline": "Error tracking with source maps.",
       "about": "Error tracking with source maps. Boosted via Pack.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -13864,6 +13937,7 @@
       "source": "catalog",
       "tagline": "Know when the free PaaS fell asleep.",
       "about": "Know when the free PaaS fell asleep.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17216,6 +17290,14 @@
       "tags": [
         "search"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/meilisearch/meilisearch",
+        "deploy": "binary or docker",
+        "memory_mb": 256,
+        "note": "single binary, lightweight"
+      },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17261,6 +17343,13 @@
       "tags": [
         "search"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/typesense/typesense",
+        "deploy": "binary or docker",
+        "memory_mb": 256,
+        "note": "single binary, lightweight"
+      },
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17662,6 +17751,14 @@
         "oss",
         "secrets"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/dani-garcia/vaultwarden",
+        "deploy": "docker (compose)",
+        "memory_mb": 256,
+        "note": "Vaultwarden is the lightweight Rust rewrite"
+      },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17733,6 +17830,7 @@
       "tags": [
         "bots"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17776,6 +17874,7 @@
         "ids",
         "oss"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17820,6 +17919,7 @@
         "secrets",
         "oss"
       ],
+      "free_via": "self_host",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17862,6 +17962,7 @@
       "tags": [
         "passwords"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17904,6 +18005,7 @@
       "tags": [
         "tls"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17946,6 +18048,7 @@
       "tags": [
         "sca"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -18032,6 +18135,14 @@
         "vpn",
         "homelab"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/tailscale/tailscale",
+        "deploy": "binary or k8s",
+        "memory_mb": 512,
+        "note": "Headscale is the OSS control server"
+      },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -18077,6 +18188,8 @@
         "secrets",
         "oss"
       ],
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -19588,6 +19701,7 @@
       "source": "catalog",
       "tagline": "Anyone can design with free Starter limits.",
       "about": "Anyone can design with free Starter limits.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -19626,6 +19740,8 @@
       "source": "catalog",
       "tagline": "Open-source game engine.",
       "about": "Open-source game engine. No student ID needed.",
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -20850,6 +20966,14 @@
       "tags": [
         "ops"
       ],
+      "free_via": "both",
+      "self_hosted": {
+        "url": "https://github.com/calcom/cal.com",
+        "deploy": "docker (compose)",
+        "memory_mb": 1024,
+        "note": "needs Postgres + Redis"
+      },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -20888,6 +21012,7 @@
       "tags": [
         "support"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -20929,6 +21054,7 @@
       "source": "catalog",
       "tagline": "Link shortener with analytics — no Bitly tax.",
       "about": "Link shortener with analytics — no Bitly tax.",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -20972,6 +21098,7 @@
         "support",
         "anti-reco"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -21039,6 +21166,7 @@
       "tags": [
         "ops"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -21077,6 +21205,7 @@
       "tags": [
         "ops"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -21115,6 +21244,7 @@
       "tags": [
         "ops"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -21235,6 +21365,7 @@
       "tags": [
         "support"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -21304,6 +21435,7 @@
       "tags": [
         "ops"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24593,6 +24725,7 @@
       "tags": [
         "llm"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24802,6 +24935,7 @@
         "voice",
         "tts"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24843,6 +24977,7 @@
       "tags": [
         "llm"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24997,6 +25132,7 @@
         "llm",
         "embeddings"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25092,6 +25228,7 @@
       "tags": [
         "gpu"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25134,6 +25271,7 @@
         "llm",
         "gpu"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25234,6 +25372,7 @@
         "self_host": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25275,6 +25414,7 @@
       "tags": [
         "ml"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25317,6 +25457,7 @@
         "image",
         "diffusion"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25357,6 +25498,7 @@
       "tags": [
         "llm"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26204,6 +26346,7 @@
         "embeddings",
         "rerank"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26261,6 +26404,7 @@
         "self_host": "no (but models are open-weight)",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26367,6 +26511,7 @@
         "self_host": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26407,6 +26552,7 @@
         "rag",
         "oss"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26448,6 +26594,8 @@
         "rag",
         "oss"
       ],
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26489,6 +26637,8 @@
         "postgres",
         "oss"
       ],
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26528,6 +26678,7 @@
         "vector",
         "rag"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26569,6 +26720,7 @@
         "vector",
         "rag"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 4,
@@ -26612,6 +26764,7 @@
         "rag",
         "oss"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26652,6 +26805,7 @@
         "rag",
         "milvus"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -26702,6 +26856,8 @@
         "self_host": "yes",
         "status": "active"
       },
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26758,6 +26914,8 @@
         "self_host": "yes",
         "status": "active"
       },
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26817,6 +26975,8 @@
         "self_host": "yes (it IS self-hosted)",
         "status": "active"
       },
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26973,6 +27133,7 @@
       "tags": [
         "ide"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -27040,6 +27201,7 @@
       "tags": [
         "ide"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -27110,6 +27272,7 @@
         "ide",
         "agents"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28265,6 +28428,7 @@
         "browser",
         "agents"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28333,6 +28497,7 @@
         "agents",
         "search"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28511,6 +28676,7 @@
         "self_host": "yes",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28549,6 +28715,7 @@
         "observability",
         "agents"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28588,6 +28755,7 @@
         "rag",
         "oss"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28642,6 +28810,7 @@
         "self_host": "yes (open source)",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28680,6 +28849,7 @@
         "agents",
         "search"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28775,6 +28945,8 @@
         "self_host": "yes (it's a library)",
         "status": "active"
       },
+      "free_via": "self_host",
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -29032,6 +29204,7 @@
         "openapi": "yes",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -29081,6 +29254,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -29252,6 +29426,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -29300,6 +29475,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -30593,6 +30769,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -30692,6 +30869,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31120,6 +31298,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31245,6 +31424,47 @@
       "imported_list": "free-for-dev"
     },
     {
+      "id": "health-vietnam",
+      "name": "Health Vietnam",
+      "kind": "Clinical tools, MCP & facilities",
+      "url": "https://healthvietnam.com/",
+      "aisle": "reference",
+      "metric": null,
+      "metric_note": "No limit; 60 client-side tools & 12 MCP tools",
+      "limits": [
+        "Read-only Remote MCP at https://healthvietnam.com/mcp (educational reference only)",
+        "Never send protected health information (PHI) to remote AI or MCP tools",
+        "Calculators run client-side in the browser; no account or API key required"
+      ],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "no",
+      "catches": [
+        "Educational reference only (no PHI)",
+        "Vietnam-only hospital & BHYT directory"
+      ],
+      "use_if": [
+        "You want 60 free browser-private clinical calculators, 52 health quizzes, or a zero-auth MCP server",
+        "You need a searchable reference for 134,700+ Vietnam medical & 5,900+ BHYT facilities"
+      ],
+      "skip_if": [
+        {
+          "reason": "You need patient-level EHR storage, clinical diagnosis, or non-Vietnam facility directories"
+        }
+      ],
+      "pricing_url": "https://github.com/healthvietnam/healthvietnam.com",
+      "verified_at": null,
+      "verified_by": null,
+      "source": "submitted",
+      "scale": {
+        "kind": "unlimited",
+        "word": "Your own disk"
+      }
+    },
+    {
       "id": "open-library",
       "name": "Open Library",
       "kind": "Reference data API",
@@ -31288,6 +31508,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31337,6 +31558,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31386,6 +31608,7 @@
         "openapi": "yes",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31558,6 +31781,7 @@
         "campus",
         "oss"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31645,6 +31869,7 @@
         "campus",
         "email"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31687,6 +31912,7 @@
       "tags": [
         "campus"
       ],
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31766,6 +31992,7 @@
         "lasts": "1 year free via Pack",
         "claim_url": "https://1password.com"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 3,
@@ -31922,6 +32149,7 @@
         "lasts": "Not listed",
         "claim_url": "https://azure.microsoft.com/en-us/free/students/starter/"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31973,6 +32201,7 @@
         "lasts": "Renews while enrolled",
         "claim_url": "https://azure.microsoft.com/en-us/free/students/"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 3,
@@ -32083,10 +32312,64 @@
         "lasts": "~2 years via Pack (offer rotates)",
         "claim_url": "https://www.datadoghq.com"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
         "word": "Biggest"
+      }
+    },
+    {
+      "id": "edu-52it-de",
+      "name": "edu.52it.de Student Resources Hub",
+      "kind": "Student catalog",
+      "url": "https://edu.52it.de/en",
+      "aisle": "student-programs",
+      "metric": null,
+      "metric_note": "317 offers across 9 categories (as of Dec 2026)",
+      "limits": [],
+      "who": [
+        "student_school_email"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "unknown",
+      "cost": "student",
+      "catches": [],
+      "use_if": [
+        "You want a searchable index of official student/teacher offers with verified links",
+        "You're looking for cloud, AI, design, or dev tools with student discounts"
+      ],
+      "skip_if": [],
+      "pricing_url": "https://edu.52it.de/en",
+      "verified_at": null,
+      "verified_by": null,
+      "source": "catalog",
+      "tagline": "Index of 317 official student & teacher offers across 9 categories",
+      "about": "Official student and teacher perks hub with 317 live offers across 9 categories:\nAI Assistants (43), Developer Tools (62), Cloud & Hosting (30), Productivity (61),\nDesign & Creative (31), Learning & Research (39), Security & Privacy (23),\nEntertainment (14), Shopping & Living (14).\n\nNot affiliated with listed brands. Eligibility, pricing and dates are set by each provider.\nLast updated: Dec 5, 2026.\n\nKey featured offers include: GitHub Student Developer Pack (61 partner offers),\nJetBrains Free License for Students, Figma Education, Canva Education,\nNotion Education Edition, Azure for Students ($100 credit/12mo),\nGoogle Gemini Student Plan (12 months), Microsoft 365 Education (50% off).\n\nBrowse by category, benefit type, or teacher eligibility. Sort by popularity or date added.\nSubmit new offers for verification.",
+      "program": {
+        "order": 26,
+        "lasts_big": "?",
+        "lasts_sub": "Not listed",
+        "perks": [
+          "Index of 317 verified student offers",
+          "Category browsing and filtering",
+          "Teacher eligibility options"
+        ],
+        "needs": "A student or teacher email / status",
+        "lasts": "Not listed",
+        "claim_url": "https://edu.52it.de/en"
+      },
+      "tags": [
+        "student-hub",
+        "offers",
+        "catalog",
+        "education",
+        "perks"
+      ],
+      "scale": {
+        "kind": "unknown",
+        "word": "Not listed"
       }
     },
     {
@@ -32107,7 +32390,7 @@
       ],
       "region": null,
       "sell": "no",
-      "card": "unknown",
+      "card": "no",
       "cost": "student",
       "catches": [
         "Not for client work"
@@ -32122,8 +32405,8 @@
         }
       ],
       "pricing_url": "https://www.figma.com/education/apply",
-      "verified_at": null,
-      "verified_by": null,
+      "verified_at": "2026-12-07",
+      "verified_by": "kuyacarlo",
       "source": "catalog",
       "tagline": "Professional plan free for higher-ed students.",
       "about": "Professional plan free for higher-ed students.",
@@ -32132,19 +32415,16 @@
       ],
       "program": {
         "order": 4,
-        "lasts_big": "?",
-        "lasts_sub": "Not listed",
+        "lasts_big": "1 yr",
+        "lasts_sub": "Yearly reapply",
         "perks": [
           "Figma Professional plan",
-          "Team files"
+          "Team files, unlimited pages and files"
         ],
-        "needs": "Higher-ed verification",
-        "lasts": "Not listed",
+        "needs": "School email + higher-ed enrollment proof (SheerID)",
+        "lasts": "1 year (yearly reapply)",
         "claim_url": "https://www.figma.com/education/apply"
       },
-      "review_pending": true,
-      "review_issue": 44,
-      "review_opened": "2026-12-07",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -32239,6 +32519,7 @@
         "lasts": "While verified",
         "claim_url": "https://docs.github.com/en/copilot"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -32339,6 +32620,7 @@
         "lasts": "About 2 years, then re-verify",
         "claim_url": "https://education.github.com/pack"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -32438,6 +32720,7 @@
         "lasts": "Not listed",
         "claim_url": "https://localstack.cloud"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -32722,6 +33005,7 @@
         "lasts": "~1 year Starter via Pack",
         "claim_url": "https://simpleanalytics.com"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 3,
@@ -32774,6 +33058,7 @@
         "lasts": "Not listed",
         "claim_url": "https://stripe.com"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -32916,6 +33201,7 @@
         "lasts": "While Pack active",
         "claim_url": "https://workingcopy.app"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -32970,6 +33256,7 @@
         "lasts": "Not listed",
         "claim_url": "https://www.zyte.com"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -33098,6 +33385,7 @@
         "lasts": "Not listed",
         "claim_url": "https://www.digitalocean.com"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -33147,6 +33435,7 @@
         "lasts": "",
         "claim_url": "https://www.heroku.com"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -33197,6 +33486,7 @@
         "lasts": "Not listed",
         "claim_url": "https://www.mongodb.com/cloud/atlas"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -33246,6 +33536,7 @@
         "lasts": "3 months full membership",
         "claim_url": "https://www.boot.dev"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 3,
@@ -33350,6 +33641,7 @@
         "lasts": "6 months",
         "claim_url": "https://www.educative.io"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -33400,6 +33692,7 @@
         "lasts": "6 months via Pack",
         "claim_url": "https://frontendmasters.com"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -34033,6 +34326,7 @@
         "lasts": "Not listed",
         "claim_url": "https://cloud.google.com/startup"
       },
+      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -34097,7 +34391,7 @@
       "license": "CC0-1.0",
       "license_url": "https://github.com/amardeeplakshkar/awesome-free-llm-apis/blob/91863d8e7fa9a6dfe5092c7c1cd2f2cf846eccc5/LICENSE",
       "commit": "91863d8e7fa9a6dfe5092c7c1cd2f2cf846eccc5",
-      "fetched_at": "2026-12-17T17:57:50.294Z",
+      "fetched_at": "2026-11-13T12:18:29.668Z",
       "count": 6
     },
     {
@@ -34107,7 +34401,7 @@
       "license": "CC0-1.0",
       "license_url": "https://github.com/mnfst/awesome-free-llm-apis/blob/7fccf7d57bc96331f1f3cd7918e03363227608c7/license",
       "commit": "7fccf7d57bc96331f1f3cd7918e03363227608c7",
-      "fetched_at": "2026-12-17T17:57:50.294Z",
+      "fetched_at": "2026-11-13T12:18:29.668Z",
       "count": 8
     },
     {
@@ -34117,7 +34411,7 @@
       "license": "MIT",
       "license_url": "https://github.com/open-free-llm-api/awesome-freellm-apis/blob/ce5332685c9c078cdd58636e649a331ef9ef1e4c/LICENSE",
       "commit": "ce5332685c9c078cdd58636e649a331ef9ef1e4c",
-      "fetched_at": "2026-12-17T17:57:50.294Z",
+      "fetched_at": "2026-11-13T12:18:29.668Z",
       "count": 10
     },
     {
@@ -34147,7 +34441,7 @@
       "license": "MIT",
       "license_url": "https://github.com/wdhdev/free-for-life/blob/697b8d92db259ab25256b72daf50920dc5935b9c/LICENSE",
       "commit": "697b8d92db259ab25256b72daf50920dc5935b9c",
-      "fetched_at": "2026-12-17T17:57:50.294Z",
+      "fetched_at": "2026-11-13T12:18:29.668Z",
       "count": 16
     },
     {
@@ -34167,7 +34461,7 @@
       "license": "MIT",
       "license_url": "https://github.com/marcelscruz/public-apis/blob/38b654cb00a4b42e54b5e2a85b193a4ad3eff989/LICENSE",
       "commit": "38b654cb00a4b42e54b5e2a85b193a4ad3eff989",
-      "fetched_at": "2026-12-17T17:57:50.294Z",
+      "fetched_at": "2026-11-13T12:18:29.668Z",
       "count": 7
     },
     {
@@ -34177,7 +34471,7 @@
       "license": "MIT",
       "license_url": "https://github.com/public-apis/public-apis/blob/cb581147b5e7c808cc2db43c5c590b51679dd44c/LICENSE",
       "commit": "cb581147b5e7c808cc2db43c5c590b51679dd44c",
-      "fetched_at": "2026-12-17T17:57:50.294Z",
+      "fetched_at": "2026-11-13T12:18:29.668Z",
       "count": 14
     },
     {
@@ -34187,7 +34481,7 @@
       "license": "MIT",
       "license_url": "https://github.com/255kb/stack-on-a-budget/blob/81bcbd445b4dc00eaa190a7b27a1bdc072aadbbd/LICENSE.md",
       "commit": "81bcbd445b4dc00eaa190a7b27a1bdc072aadbbd",
-      "fetched_at": "2026-12-17T17:57:50.294Z",
+      "fetched_at": "2026-11-13T12:18:29.668Z",
       "count": 49
     }
   ],
