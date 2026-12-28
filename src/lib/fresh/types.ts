@@ -10,7 +10,7 @@
 export type Who = "anyone" | "student_any_id" | "student_school_email" | "startup_proof";
 export type YesNoUnknown = "yes" | "no" | "unknown";
 export type Source = "catalog" | "submitted" | "imported";
-export type AisleGroup = "Build" | "AI" | "Free and Open Data" | "Claim Once";
+export type AisleGroup = "Build" | "AI" | "Free and Open Data" | "Claim Once" | "Homelab";
 export type SituationId = "school" | "student" | "indie" | "startup";
 
 export interface Aisle {

@@ -229,24 +229,27 @@ export function queryEntries(query: EntryQuery) {
     });
   }
   // Filter by who can claim the tool.
-  if (query.who && query.who.length > 0) {
+  const who = query.who;
+  if (who?.length) {
     rows = rows.filter((r) => {
       const toolWho: string[] = r.who ?? [];
-      return query.who.some((w) => toolWho.includes(w));
+      return who.some((w) => toolWho.includes(w));
     });
   }
   // Filter by card requirement.
-  if (query.card && query.card.length > 0) {
+  const card = query.card;
+  if (card?.length) {
     rows = rows.filter((r) => {
       const toolCard = r.card ?? "unknown";
-      return query.card.includes(toolCard);
+      return card.includes(toolCard);
     });
   }
   // Filter by sell permission.
-  if (query.sell && query.sell.length > 0) {
+  const sell = query.sell;
+  if (sell?.length) {
     rows = rows.filter((r) => {
       const toolSell = r.sell ?? "unknown";
-      return query.sell.includes(toolSell);
+      return sell.includes(toolSell);
     });
   }
   if (query.q) {

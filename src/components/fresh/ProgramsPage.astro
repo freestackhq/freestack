@@ -108,9 +108,9 @@ const countText = (n: number) => `${n} ${n === 1 ? "program" : "programs"} you c
                   .join(", ")}
               </p>
             ) : null}
-            {p.limits.length > 0 ? (
+            {t.limits.length > 0 ? (
               <ul class="limits">
-                {p.limits.map((l) => (
+                {t.limits.map((l) => (
                   <li>{l}</li>
                 ))}
               </ul>
