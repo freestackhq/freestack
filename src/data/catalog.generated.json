@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T00:00:00.000Z",
+  "generatedAt": "2026-12-28T00:00:00.000Z",
   "aisles": [
     {
       "id": "databases",
@@ -402,7 +402,7 @@
       "tags": [
         "baas"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -590,7 +590,6 @@
         "oss"
       ],
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -674,7 +673,7 @@
       "tagline": "DuckDB in the cloud — analytics without a warehouse.",
       "about": "DuckDB in the cloud — analytics without a warehouse.",
       "type": "analytics",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -751,7 +750,7 @@
       "tags": [
         "postgres"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -803,7 +802,6 @@
         "sqlite"
       ],
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -899,7 +897,7 @@
         "postgres",
         "baas"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 1,
@@ -2571,7 +2569,7 @@
       "source": "catalog",
       "tagline": "Prototype ML demos on free CPU Spaces.",
       "about": "Prototype ML demos on free CPU Spaces.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -2613,7 +2611,7 @@
       "source": "catalog",
       "tagline": "WebRTC SFU for voice/video without Coturn ops.",
       "about": "WebRTC SFU for voice/video without Coturn ops.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -5129,7 +5127,7 @@
       "source": "catalog",
       "tagline": "Web services without a credit card.",
       "about": "Web services without a credit card. Sleeps when idle.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -5772,7 +5770,7 @@
         "auth",
         "oss"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -6935,7 +6933,7 @@
         "oss",
         "email"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -7023,7 +7021,7 @@
       "tags": [
         "transactional"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -10409,7 +10407,7 @@
       "source": "catalog",
       "tagline": "On-the-fly image and video transforms.",
       "about": "On-the-fly image and video transforms.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12081,7 +12079,7 @@
       "source": "catalog",
       "tagline": "External cron — ping sleeping Render apps before demos.",
       "about": "External cron — ping sleeping Render apps before demos.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12121,7 +12119,7 @@
       "source": "catalog",
       "tagline": "Webhook ingest with retries and queues.",
       "about": "Webhook ingest with retries and queues.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12161,7 +12159,7 @@
       "source": "catalog",
       "tagline": "Durable functions, retries, cron — no Redis babysitting.",
       "about": "Durable functions, retries, cron — no Redis babysitting.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12209,7 +12207,6 @@
         "automation"
       ],
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -12248,7 +12245,7 @@
       "source": "catalog",
       "tagline": "Glue APIs together without writing glue code.",
       "about": "Glue APIs together without writing glue code.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -13217,7 +13214,7 @@
         "memory_mb": 512,
         "note": "needs ClickHouse + Postgres"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -13274,7 +13271,7 @@
         "memory_mb": 2048,
         "note": "heavy stack, needs ClickHouse, Kafka, Redis"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -13319,7 +13316,7 @@
       "source": "catalog",
       "tagline": "Error tracking with source maps.",
       "about": "Error tracking with source maps. Boosted via Pack.",
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -16723,7 +16720,7 @@
         "memory_mb": 256,
         "note": "single binary, lightweight"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17301,7 +17298,7 @@
       "tags": [
         "passwords"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17387,7 +17384,7 @@
       "tags": [
         "sca"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -17528,7 +17525,6 @@
         "oss"
       ],
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -19126,7 +19122,6 @@
       "tagline": "Open-source game engine.",
       "about": "Open-source game engine. No student ID needed.",
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -20309,7 +20304,7 @@
         "support",
         "anti-reco"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -20547,7 +20542,7 @@
       "tags": [
         "support"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24174,7 +24169,7 @@
         "voice",
         "tts"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24216,7 +24211,7 @@
       "tags": [
         "llm"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24467,7 +24462,7 @@
       "tags": [
         "gpu"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24611,7 +24606,7 @@
         "self_host": "no",
         "status": "active"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24653,7 +24648,7 @@
       "tags": [
         "ml"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -24737,7 +24732,7 @@
       "tags": [
         "llm"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25585,7 +25580,7 @@
         "embeddings",
         "rerank"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25643,7 +25638,7 @@
         "self_host": "no (but models are open-weight)",
         "status": "active"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25750,7 +25745,7 @@
         "self_host": "no",
         "status": "active"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25834,7 +25829,6 @@
         "oss"
       ],
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25877,7 +25871,6 @@
         "oss"
       ],
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -25959,7 +25952,7 @@
         "vector",
         "rag"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 4,
@@ -26044,7 +26037,7 @@
         "rag",
         "milvus"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -26096,7 +26089,6 @@
         "status": "active"
       },
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26154,7 +26146,6 @@
         "status": "active"
       },
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -26215,7 +26206,6 @@
         "status": "active"
       },
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -27649,7 +27639,7 @@
         "agents",
         "search"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -27799,7 +27789,7 @@
         "self_host": "yes",
         "status": "active"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -27972,7 +27962,7 @@
         "agents",
         "search"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28069,7 +28059,6 @@
         "status": "active"
       },
       "free_via": "self_host",
-      "vendor_changed_at": "2026-12-21",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -28373,7 +28362,7 @@
         "openapi": "yes",
         "status": "active"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -30417,6 +30406,7 @@
         "openapi": "no",
         "status": "active"
       },
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -30467,7 +30457,7 @@
         "openapi": "no",
         "status": "active"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -30677,7 +30667,7 @@
         "openapi": "no",
         "status": "active"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -30727,7 +30717,7 @@
         "openapi": "no",
         "status": "active"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31038,7 +31028,7 @@
         "campus",
         "email"
       ],
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -31756,7 +31746,7 @@
         "lasts": "About 2 years, then re-verify",
         "claim_url": "https://education.github.com/pack"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -32392,7 +32382,7 @@
         "lasts": "Not listed",
         "claim_url": "https://www.zyte.com"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -32521,7 +32511,7 @@
         "lasts": "Not listed",
         "claim_url": "https://www.digitalocean.com"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
@@ -32571,7 +32561,7 @@
         "lasts": "",
         "claim_url": "https://www.heroku.com"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -32672,7 +32662,7 @@
         "lasts": "3 months full membership",
         "claim_url": "https://www.boot.dev"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 3,
@@ -32777,7 +32767,7 @@
         "lasts": "6 months",
         "claim_url": "https://www.educative.io"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -32828,7 +32818,7 @@
         "lasts": "6 months via Pack",
         "claim_url": "https://frontendmasters.com"
       },
-      "vendor_changed_at": "2026-12-21",
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "step",
         "step": 5,
@@ -33412,6 +33402,7 @@
         "lasts": "Not listed",
         "claim_url": "https://aws.amazon.com/activate/"
       },
+      "vendor_changed_at": "2026-12-28",
       "scale": {
         "kind": "unknown",
         "word": "Not listed"
