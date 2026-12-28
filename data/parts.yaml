@@ -8,3 +8,6 @@
 - { key: email, label: Email, aisle: email }
 - { key: storage, label: Storage, aisle: storage }
 - { key: ai, label: AI, aisle: inference }
+- { key: passwordmanager, label: Password manager, aisle: security }
+- { key: creativesuite, label: Creative suite, aisle: design }
+- { key: cloudcredits, label: Cloud credits, aisle: servers }

@@ -183,6 +183,13 @@ export type EntryQuery = {
   group?: string;
   /** Old field filters: { cost: ["free forever"], commercial: ["commercial ok"] }. */
   filters?: Record<string, string[]>;
+  /** Filter by who can claim the tool: "anyone", "student_any_id", "student_school_email". */
+  who?: string[];
+  /** Filter by card requirement: "yes", "no", "unknown". */
+  card?: string[];
+  /** Filter by sell permission: "yes", "no", "unknown". */
+  sell?: string[];
+  /** Maximum number of entries to return. */
   limit?: number;
   /** Opt in to tools with no hosted free tier (`free_via: self_host`). */
   include_self_host?: boolean;
@@ -219,6 +226,27 @@ export function queryEntries(query: EntryQuery) {
         .split(",")
         .map((t) => t.trim());
       return wanted.some((w) => tokens.includes(w.toLowerCase()));
+    });
+  }
+  // Filter by who can claim the tool.
+  if (query.who && query.who.length > 0) {
+    rows = rows.filter((r) => {
+      const toolWho: string[] = r.who ?? [];
+      return query.who.some((w) => toolWho.includes(w));
+    });
+  }
+  // Filter by card requirement.
+  if (query.card && query.card.length > 0) {
+    rows = rows.filter((r) => {
+      const toolCard = r.card ?? "unknown";
+      return query.card.includes(toolCard);
+    });
+  }
+  // Filter by sell permission.
+  if (query.sell && query.sell.length > 0) {
+    rows = rows.filter((r) => {
+      const toolSell = r.sell ?? "unknown";
+      return query.sell.includes(toolSell);
     });
   }
   if (query.q) {
