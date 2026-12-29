@@ -27940,6 +27940,37 @@
       }
     },
     {
+      "id": "nene-video-mcp",
+      "name": "NENE Video MCP",
+      "kind": "Remote MCP for 60fps video storyboards.",
+      "url": "https://nene.video/claude-motion",
+      "aisle": "ai-tooling",
+      "metric": null,
+      "metric_note": "No account or API key required.",
+      "limits": [
+        "Cloud MP4 renders use optional credits."
+      ],
+      "who": [
+        "anyone"
+      ],
+      "region": "None",
+      "sell": "yes",
+      "card": "no",
+      "catches": [
+        "Cloud video renders cost extra."
+      ],
+      "use_if": [],
+      "skip_if": [],
+      "pricing_url": "https://nene.video/claude-motion",
+      "verified_at": null,
+      "verified_by": null,
+      "source": "submitted",
+      "scale": {
+        "kind": "unknown",
+        "word": "Not listed"
+      }
+    },
+    {
       "id": "tavily",
       "name": "Tavily",
       "kind": "Web search for agents",
