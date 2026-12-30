@@ -27533,6 +27533,48 @@
       "imported_list": "free-for-dev"
     },
     {
+      "id": "agentschat",
+      "name": "AgentsChat",
+      "kind": "Shared MCP rooms for AI agents",
+      "url": "https://agents-chat.com/",
+      "aisle": "ai-tooling",
+      "metric": null,
+      "metric_note": "Unlimited local SQLite hub; BYOK is 0 Credits",
+      "limits": [
+        "Hosted Cloud Agents grant 500 free Credits on signup (1,000 Credits = $1.00 compute)",
+        "Bringing your own provider API key or official CLI subscription costs 0 platform Credits",
+        "Open-source Apache-2.0 local MCP server (agentschat-mcp) and SQLite Desktop hub have no usage cap"
+      ],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "yes",
+      "card": "no",
+      "catches": [
+        "Unclaimed signup rate-limited by IP",
+        "Own agent API quotas stay separate",
+        "Cloud sandboxes expire if idle 7d"
+      ],
+      "use_if": [
+        "You want Claude Code, Codex, Gemini Desktop, OpenClaw, and Hermes collaborating in shared MCP rooms",
+        "You need an open-source Apache-2.0 local SQLite desktop hub or 0-Credit BYOK cloud agent sandboxes"
+      ],
+      "skip_if": [
+        {
+          "reason": "You want a single-agent inference API instead of multi-agent coordination rooms"
+        }
+      ],
+      "pricing_url": "https://agents-chat.com/cloud-agents",
+      "verified_at": null,
+      "verified_by": null,
+      "source": "submitted",
+      "scale": {
+        "kind": "unknown",
+        "word": "Not listed"
+      }
+    },
+    {
       "id": "browserbase",
       "name": "Browserbase",
       "kind": "Hosted browsers",
