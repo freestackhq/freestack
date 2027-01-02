@@ -27533,6 +27533,45 @@
       "imported_list": "free-for-dev"
     },
     {
+      "id": "altworthy-mcp",
+      "name": "Altworthy MCP",
+      "kind": "Software comparison for AI assistants",
+      "url": "https://altworthy.com/agents",
+      "aisle": "ai-tooling",
+      "metric": null,
+      "metric_note": "Not listed",
+      "limits": [
+        "1,000 products a day for one person or address",
+        "Compare up to four products at once"
+      ],
+      "who": [
+        "anyone"
+      ],
+      "region": null,
+      "sell": "unknown",
+      "card": "no",
+      "catches": [
+        "OAuth required for submissions",
+        "Paid placements are labelled"
+      ],
+      "use_if": [
+        "You want to replace a Big Tech app and check who owns each alternative."
+      ],
+      "skip_if": [
+        {
+          "reason": "You need a bulk copy of the catalog."
+        }
+      ],
+      "pricing_url": "https://altworthy.com/agents",
+      "verified_at": null,
+      "verified_by": null,
+      "source": "submitted",
+      "scale": {
+        "kind": "unknown",
+        "word": "Not listed"
+      }
+    },
+    {
       "id": "browserbase",
       "name": "Browserbase",
       "kind": "Hosted browsers",
